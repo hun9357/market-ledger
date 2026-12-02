@@ -1,0 +1,139 @@
+[
+  {
+    "id": "2026-11-27-premarket",
+    "date": "2026.11.27 FRI",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "demo",
+    "updatedAt": "2026-11-27T07:30:00-06:00",
+    "readMinutes": 4,
+    "title": "금리 5%의 벽, AI 실적은 아직 버티고 있다",
+    "dek": "지수보다 신용시장과 현금흐름을 먼저 볼 때다. AI 수요는 살아 있지만 자금조달 비용이 종목 간 격차를 벌리고 있다.",
+    "stance": "중립 · 선택적 위험선호",
+    "stanceTone": "warning",
+    "scenarios": [
+      { "label": "기본", "probability": 55, "tone": "neutral", "condition": "10년물 5% 부근, AI 실적은 유지되나 멀티플 확장은 제한" },
+      { "label": "상방", "probability": 20, "tone": "positive", "condition": "금리 안정과 하이퍼스케일러 FCF 개선이 동시 확인" },
+      { "label": "하방", "probability": 25, "tone": "negative", "condition": "신용 스프레드 확대와 AI CAPEX 하향이 동반" }
+    ],
+    "market": [
+      { "label": "S&P 500", "value": "7,297.49", "change": "최근 고점 대비 -6.7%", "tone": "negative", "series": [92, 96, 99, 97, 95, 90, 88, 91, 89, 86] },
+      { "label": "QQQ", "value": "$650.99", "change": "최근 고점 대비 -14.3%", "tone": "negative", "series": [99, 96, 94, 92, 89, 87, 84, 82, 86, 83] },
+      { "label": "US 10Y", "value": "4.94%", "change": "10월 고점 5.31%", "tone": "warning", "series": [72, 74, 78, 83, 88, 95, 91, 87, 84, 86] },
+      { "label": "Fed Range", "value": "3.75–4.00%", "change": "다음 인상은 전망일 뿐", "tone": "neutral", "series": [74, 74, 74, 74, 74, 74, 74, 74, 74, 74] }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "신용",
+        "title": "AI의 문제는 수요보다 자본비용이다",
+        "detail": "하이퍼스케일러의 투자 증가율은 둔화하고 네오클라우드는 외부자본 의존도가 높아졌다. GPU 사용량보다 회사채·CDS가 먼저 흔들리는 구간이다.",
+        "impact": "CRWV · ORCL 주의",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "실적",
+        "title": "수주잔고는 크지만 매출 전환 속도가 다르다",
+        "detail": "MSFT·GOOGL은 상대적으로 짧은 매출 인식 구간과 기존 현금창출력을 갖췄다. ORCL과 장기 AWS 계약은 같은 숫자로 비교하면 안 된다.",
+        "impact": "MSFT · GOOGL 우위",
+        "tone": "positive"
+      },
+      {
+        "rank": 3,
+        "label": "병목",
+        "title": "칩보다 전력·냉각·광 연결의 숫자가 선명하다",
+        "detail": "데이터센터 증설이 이어지는 동안 변압·배전과 열관리 주문은 실제 실적으로 확인되고 있다. 테마보다 수주와 마진을 본다.",
+        "impact": "ETN · VRT 관찰",
+        "tone": "positive"
+      }
+    ],
+    "events": [
+      { "time": "07:30 CT", "title": "장전 리스크 체크", "detail": "10년물 5% 재돌파 여부와 나스닥 선물의 동행을 확인한다.", "importance": "high" },
+      { "time": "08:30 CT", "title": "미국 현물장 준비", "detail": "금리 상승에도 반도체 상대강도가 유지되는지 본다.", "importance": "medium" },
+      { "time": "15:00 CT", "title": "종가 구조 확인", "detail": "장중 반등보다 종가 기준 시장 폭과 크레딧 스프레드를 우선한다.", "importance": "low" }
+    ],
+    "sectors": [
+      { "name": "전력기기", "move": "+2.4%", "tone": "positive", "driver": "데이터센터 전력 병목" },
+      { "name": "하이퍼스케일", "move": "+0.8%", "tone": "positive", "driver": "RPO의 매출 전환 기대" },
+      { "name": "반도체", "move": "-1.7%", "tone": "negative", "driver": "이익 추정치와 멀티플 재조정" },
+      { "name": "네오클라우드", "move": "-3.8%", "tone": "negative", "driver": "조달비용과 고객 집중" },
+      { "name": "철탑 리츠", "move": "+0.3%", "tone": "neutral", "driver": "C-band 경매 기대와 고금리 상쇄" }
+    ],
+    "watchlist": [
+      { "ticker": "ETN", "name": "Eaton", "stance": "constructive", "thesis": "AI 모델 승자와 무관하게 전력분배 병목의 수혜를 받는다.", "trigger": "전기부문 수주잔고와 마진 유지", "invalidation": "데이터센터 발주 취소와 수주 성장 급감" },
+      { "ticker": "MSFT", "name": "Microsoft", "stance": "constructive", "thesis": "클라우드·업무도구·보안을 한 계약으로 묶을 수 있는 현금창출형 AX 수혜주다.", "trigger": "Azure AI 매출과 RPO 전환 지속", "invalidation": "CAPEX 증가가 클라우드 성장률을 계속 상회" },
+      { "ticker": "NVDA", "name": "NVIDIA", "stance": "watch", "thesis": "실적은 강하지만 추론 단가 하락과 고객 CAPEX 감속을 함께 봐야 한다.", "trigger": "Vera Rubin 출하와 마진 방어", "invalidation": "고객사 CAPEX 하향과 데이터센터 성장 둔화" },
+      { "ticker": "CRWV", "name": "CoreWeave", "stance": "caution", "thesis": "주식보다 채권시장이 먼저 위험을 말하는 고레버리지 AI 인프라 종목이다.", "trigger": "조달비용 하락과 FCF 개선", "invalidation": "CDS·회사채 수익률 추가 급등" }
+    ],
+    "risks": [
+      "10년물이 5.1% 위에서 재차 안착할 수 있다.",
+      "AI RPO가 해지·지연 없이 매출로 전환된다는 가정이 틀릴 수 있다.",
+      "높은 선행 EPS가 하향되면 반도체의 저평가 논리가 사라진다."
+    ],
+    "bottomLine": "AI를 버릴 구간은 아니지만, 빚으로 증설하는 기업보다 현금으로 투자하고 병목을 해결하는 기업을 우선한다.",
+    "sources": [
+      { "label": "2027 미국주식 전망 — AI-Ready, Set, Go!", "publisher": "KB증권", "url": "https://kbthink.com/securities-view.html?docId=20261027165250757K" },
+      { "label": "Daily Treasury Par Yield Curve Rates", "publisher": "U.S. Treasury", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates" },
+      { "label": "FY2027 Q1 Earnings", "publisher": "Microsoft IR", "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast" }
+    ]
+  },
+  {
+    "id": "2026-11-27-close",
+    "date": "2026.11.27 FRI",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "demo",
+    "updatedAt": "2026-11-27T16:15:00-06:00",
+    "readMinutes": 5,
+    "title": "반등의 질은 약했다 — 대형주보다 시장 폭을 보자",
+    "dek": "지수는 버텼지만 반도체와 고베타 AI 인프라가 여전히 무겁다. 종가 기준으로는 방어적 성장과 전력기기가 상대우위를 유지했다.",
+    "stance": "방어적 · 확인 우선",
+    "stanceTone": "neutral",
+    "scenarios": [
+      { "label": "기본", "probability": 50, "tone": "neutral", "condition": "시장 폭은 약하지만 대형 플랫폼 실적이 지수를 방어" },
+      { "label": "상방", "probability": 20, "tone": "positive", "condition": "10년물 안정과 반도체 상대강도 회복" },
+      { "label": "하방", "probability": 30, "tone": "negative", "condition": "반도체 EPS 하향과 크레딧 스트레스 확산" }
+    ],
+    "market": [
+      { "label": "S&P 500", "value": "7,297.49", "change": "주간 변동성 확대", "tone": "neutral", "series": [90, 92, 89, 91, 88, 86, 89, 87, 90, 89] },
+      { "label": "QQQ", "value": "$650.99", "change": "60거래일 -8.1%", "tone": "negative", "series": [98, 96, 94, 91, 88, 85, 87, 83, 84, 82] },
+      { "label": "SOXX", "value": "$134.07", "change": "60거래일 -19.7%", "tone": "negative", "series": [99, 94, 96, 89, 84, 80, 77, 73, 76, 71] },
+      { "label": "US 10Y", "value": "4.94%", "change": "금리 부담 지속", "tone": "warning", "series": [78, 82, 86, 91, 88, 92, 89, 87, 91, 93] }
+    ],
+    "keyPoints": [
+      { "rank": 1, "label": "시장 폭", "title": "지수 반등만으로 위험선호 회복을 말하기 이르다", "detail": "대형 플랫폼이 지수를 방어해도 반도체와 고베타 인프라의 상대약세가 이어지면 랠리의 내구성은 낮다.", "impact": "추격보다 종가 확인", "tone": "warning" },
+      { "rank": 2, "label": "섹터", "title": "전력기기와 현금흐름형 플랫폼이 방어했다", "detail": "AI 투자 논리는 유지됐지만 자금조달 민감도가 낮고 실물 수주가 확인되는 기업으로 수급이 압축됐다.", "impact": "ETN · MSFT", "tone": "positive" },
+      { "rank": 3, "label": "다음 장", "title": "금리 안정 없이는 멀티플 반등이 제한된다", "detail": "다음 거래일 핵심은 10년물과 반도체의 동반 안정이다. 둘 중 하나만 회복하면 반등 신뢰도는 낮다.", "impact": "10Y · SOXX", "tone": "neutral" }
+    ],
+    "events": [
+      { "time": "15:00 CT", "title": "현물장 마감", "detail": "지수보다 상승 종목 수와 반도체 종가 구조를 확인한다.", "importance": "high" },
+      { "time": "15:30 CT", "title": "크레딧 체크", "detail": "AI 인프라 회사채와 CDS의 위험 확산 여부를 점검한다.", "importance": "medium" },
+      { "time": "16:15 CT", "title": "리포트 발행", "detail": "다음 거래일 확인 조건과 무효화 조건을 고정한다.", "importance": "low" }
+    ],
+    "sectors": [
+      { "name": "소프트웨어", "move": "+1.1%", "tone": "positive", "driver": "현금흐름과 방어적 성장" },
+      { "name": "전력기기", "move": "+0.9%", "tone": "positive", "driver": "수주잔고 가시성" },
+      { "name": "인터넷 플랫폼", "move": "+0.4%", "tone": "neutral", "driver": "대형주 지수 방어" },
+      { "name": "반도체", "move": "-2.3%", "tone": "negative", "driver": "EPS 기대치 정상화" },
+      { "name": "광 인터커넥트", "move": "-3.1%", "tone": "negative", "driver": "고베타 포지션 축소" }
+    ],
+    "watchlist": [
+      { "ticker": "GOOGL", "name": "Alphabet", "stance": "constructive", "thesis": "검색 현금흐름과 Cloud 백로그를 함께 가진 상대적 방어형 AI 플랫폼이다.", "trigger": "Cloud 성장과 광고 마진 동시 방어", "invalidation": "AI 검색이 광고 수익성을 빠르게 잠식" },
+      { "ticker": "VRT", "name": "Vertiv", "stance": "watch", "thesis": "냉각과 전력의 직접 수혜지만 기대치와 변동성이 높다.", "trigger": "주문 증가와 조정마진 유지", "invalidation": "수주 지연·취소 또는 마진 급락" },
+      { "ticker": "COHR", "name": "Coherent", "stance": "watch", "thesis": "독립 광학 공급자로 추론 트래픽 증가의 직접 노출을 갖는다.", "trigger": "데이터센터 매출과 InP 가동률 상승", "invalidation": "재고 증가와 광모듈 가격 경쟁" },
+      { "ticker": "ORCL", "name": "Oracle", "stance": "caution", "thesis": "RPO는 크지만 단기 매출 인식과 자금조달의 간극이 크다.", "trigger": "OCI 매출 전환과 FCF 개선", "invalidation": "추가 차입 속도가 매출 성장을 상회" }
+    ],
+    "risks": [
+      "소수 대형주가 지수 약세를 가리고 있을 수 있다.",
+      "반도체의 낮아진 선행 P/E가 EPS 하향으로 다시 높아질 수 있다.",
+      "저유동성 휴일 거래가 가격 신호를 왜곡했을 수 있다."
+    ],
+    "bottomLine": "반등 자체보다 폭과 신용을 확인한다. 다음 장에서 10년물과 반도체가 함께 안정되지 않으면 현금 비중을 서둘러 줄일 이유가 없다.",
+    "sources": [
+      { "label": "2027 글로벌 기업분석 전망", "publisher": "KB증권", "url": "https://rdata.kbsec.com/pdf_data/20261105170940543K.pdf" },
+      { "label": "Q2 FY2027 Results", "publisher": "NVIDIA IR", "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx" },
+      { "label": "S&P 500 Market Data", "publisher": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EGSPC/" }
+    ]
+  }
+]
