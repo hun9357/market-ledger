@@ -1,5 +1,536 @@
 [
   {
+    "id": "2026-12-02-close",
+    "date": "2026.12.02 WED",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-02T16:54:02-06:00",
+    "readMinutes": 6,
+    "title": "지수는 보합, 내부는 회전 — 반도체에서 헬스케어로",
+    "dek": "S&P 500은 거의 제자리였지만 Nasdaq 100과 SOXX는 밀렸다. 상승 종목이 더 많고 VIX는 하락해 전면적 위험회피가 아니라 고금리 아래 AI·반도체 집중도를 줄인 섹터 회전으로 해석한다.",
+    "stance": "중립 · 추격보다 분산 확인",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "10년물 5.00% 위 부담 속 헬스케어·유틸리티 우위와 기술주 선별 장세 지속"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "10년물이 5.00% 아래로 내려가고 SOXX가 12월 2일 고가 $143.68을 회복"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "10년물 재상승과 SOXX의 12월 2일 저가 $139.15 이탈이 동반"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,401.26",
+        "change": "-0.04%",
+        "tone": "neutral",
+        "series": [
+          100,
+          98,
+          94.4,
+          98.8,
+          98.3,
+          98.1,
+          99.6,
+          100.3,
+          101.1,
+          101.1
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "27,367.55",
+        "change": "-0.57%",
+        "tone": "negative",
+        "series": [
+          100,
+          97.8,
+          92.3,
+          98.6,
+          96.7,
+          96.1,
+          98.6,
+          99.8,
+          101.5,
+          100.9
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$141.16",
+        "change": "-2.55%",
+        "tone": "negative",
+        "series": [
+          100,
+          97.3,
+          87,
+          98.9,
+          90.7,
+          90.2,
+          94.5,
+          97.2,
+          102.1,
+          99.5
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.076%",
+        "change": "+2.2bp",
+        "tone": "warning",
+        "series": [
+          100,
+          99.7,
+          97,
+          97.1,
+          96.8,
+          95.7,
+          97.4,
+          97.2,
+          99.8,
+          100.2
+        ]
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "헤드라인 보합 아래 기술주 집중 매도가 있었다",
+        "detail": "S&P 500은 7,401.26으로 0.04% 내렸지만 Nasdaq 100은 0.57%, SOXX는 2.55% 하락했다. 반면 S&P 500 구성종목 약 3분의 2가 상승해 지수 약세가 시장 전체 붕괴를 뜻하지는 않았다.",
+        "impact": "SOXX 약세 · 폭은 양호",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "5%대 금리와 엔비디아 리스크가 방어주 회전을 자극했다",
+        "detail": "10년물은 5.076%로 2.2bp 올랐고 달러지수는 104.826으로 0.10% 상승했다. NVDA가 3.16% 내린 가운데 XLV +1.69%, XLU +1.39%, XLP +1.27%로 자금이 방어 섹터에 몰렸다. VIX는 18.38로 4.57% 내려 공포 급등이 아닌 포지션 재배치에 가깝다.",
+        "impact": "헬스케어·유틸리티 우위",
+        "tone": "neutral"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일",
+        "title": "금리와 반도체가 같은 방향으로 안정되는지 확인한다",
+        "detail": "07:30 CT 실업수당 청구와 09:00 CT ISM 서비스업이 금리를 다시 흔들 수 있다. 10년물 5.00% 하회와 SOXX $143.68 회복이 함께 나와야 기술주 반등의 질을 인정한다.",
+        "impact": "10Y · SOXX 동시 확인",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:15 CT",
+        "title": "ADP 민간고용",
+        "detail": "11월 민간고용은 76,000명 증가했다. 고용은 늘었지만 강한 위험선호를 만들 만큼 일방적인 신호는 아니었다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 -0.04%, Nasdaq 100 -0.57%, SOXX -2.55%; 상승 종목 우세 속 기술주만 상대약세였다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:05 CT",
+        "title": "Salesforce·Snowflake 실적",
+        "detail": "CRM은 분기 실적이 예상치를 웃돌았지만 4분기 가이던스가 시장 기대에 못 미쳤다. SNOW는 제품 매출 45% 성장과 연간 제품 매출 가이던스 상향을 발표했다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 07:30·09:00 CT",
+        "title": "실업수당·ISM 서비스업",
+        "detail": "초기 실업수당 청구와 ISM 서비스업 발표 뒤 10년물 5.00% 및 SOXX $139.15–$143.68 범위 이탈을 본다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+1.69%",
+        "tone": "positive",
+        "driver": "AMGN +3.38%, UNH +2.47%가 방어 회전을 주도"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+1.39%",
+        "tone": "positive",
+        "driver": "지수 변동성 하락 속 방어 수요"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+1.27%",
+        "tone": "positive",
+        "driver": "고금리 환경의 저베타 선호"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.65%",
+        "tone": "positive",
+        "driver": "장기금리 상승과 가치주 회전"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-0.89%",
+        "tone": "negative",
+        "driver": "NVDA 약세와 AI 집중도 축소"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-2.55%",
+        "tone": "negative",
+        "driver": "NVDA·QCOM 등 칩 종목 동반 매도"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "정책·의회 불확실성이 AI 리더십 프리미엄을 흔들며 종가 $151.72로 3.16% 하락했다.",
+        "trigger": "$153.43 회복과 SOXX $143.68 상향 돌파가 동시에 확인",
+        "invalidation": "12월 2일 저가 $149.22 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "AMGN",
+        "name": "Amgen",
+        "stance": "constructive",
+        "thesis": "헬스케어 회전의 대표 강세주로 $482.40, +3.38%에 마감했다.",
+        "trigger": "12월 2일 고가 $485.94를 종가로 돌파",
+        "invalidation": "12월 2일 저가 $471.78 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce",
+        "stance": "caution",
+        "thesis": "3분기 매출과 조정 EPS는 기대를 웃돌았지만 4분기 매출·이익 가이던스가 기대에 미달해 시간외 압력이 발생했다.",
+        "trigger": "다음 정규장에서 $192.37를 회복하고 4분기 cRPO 성장 전망을 소화",
+        "invalidation": "약한 가이던스가 추가 추정치 하향으로 이어지면 저가매수 논리 무효"
+      },
+      {
+        "ticker": "SNOW",
+        "name": "Snowflake",
+        "stance": "constructive",
+        "thesis": "제품 매출 45% 성장과 FY27 제품 매출 가이던스 $6.232B 상향으로 소비 기반 성장 재가속을 확인했다.",
+        "trigger": "다음 정규장에서 갭 상승을 지키고 $298.75 위에서 마감",
+        "invalidation": "RPO 21% 성장보다 높은 제품 성장의 지속성이 훼손되거나 $298.75 아래로 되밀림"
+      }
+    ],
+    "risks": [
+      "10년물 5%대 고착과 달러 강세가 장기 듀레이션 기술주의 멀티플을 추가 압박할 수 있다.",
+      "NVDA 관련 정책·의회 뉴스가 반도체 전반으로 확산하면 양호한 시장 폭도 지수 하락을 막지 못할 수 있다.",
+      "CRM·SNOW 시간외 반응은 유동성이 얕아 다음 정규장 가격발견 과정에서 크게 뒤집힐 수 있다."
+    ],
+    "bottomLine": "시장은 무너진 게 아니라 갈아탔다. 다음 장에서 10년물 5.00% 하회와 SOXX $143.68 회복이 함께 나오기 전까지 반도체 추격보다 헬스케어·방어주의 상대강도를 우선한다.",
+    "sources": [
+      {
+        "label": "How major US stock indexes fared Wednesday 12/2/2026",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e"
+      },
+      {
+        "label": "Nasdaq-100 Index History",
+        "publisher": "Nasdaq",
+        "url": "https://indexes.nasdaq.com/Index/History/NDX"
+      },
+      {
+        "label": "SOXX Historical Data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SOXX/history/"
+      },
+      {
+        "label": "Daily Treasury Par Yield Curve Rates",
+        "publisher": "U.S. Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_par_yield_curve_rates"
+      },
+      {
+        "label": "VIX Volatility Products",
+        "publisher": "Cboe",
+        "url": "https://www.cboe.com/tradable-products/vix/"
+      },
+      {
+        "label": "ICE U.S. Dollar Index",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+      },
+      {
+        "label": "ADP National Employment Report",
+        "publisher": "ADP Research",
+        "url": "https://adpemploymentreport.com/Default.aspx"
+      },
+      {
+        "label": "Salesforce Q3 FY2027 Results",
+        "publisher": "Salesforce Investor Relations",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+      },
+      {
+        "label": "Snowflake Q3 FY2027 Results — Exhibit 99.1",
+        "publisher": "U.S. SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+      },
+      {
+        "label": "December 2026 Economic Indicators Calendar",
+        "publisher": "Federal Reserve Bank of New York",
+        "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27-close",
+    "date": "2026.11.27 FRI",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "demo",
+    "updatedAt": "2026-11-27T16:15:00-06:00",
+    "readMinutes": 5,
+    "title": "반등의 질은 약했다 — 대형주보다 시장 폭을 보자",
+    "dek": "지수는 버텼지만 반도체와 고베타 AI 인프라가 여전히 무겁다. 종가 기준으로는 방어적 성장과 전력기기가 상대우위를 유지했다.",
+    "stance": "방어적 · 확인 우선",
+    "stanceTone": "neutral",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "시장 폭은 약하지만 대형 플랫폼 실적이 지수를 방어"
+      },
+      {
+        "label": "상방",
+        "probability": 20,
+        "tone": "positive",
+        "condition": "10년물 안정과 반도체 상대강도 회복"
+      },
+      {
+        "label": "하방",
+        "probability": 30,
+        "tone": "negative",
+        "condition": "반도체 EPS 하향과 크레딧 스트레스 확산"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,297.49",
+        "change": "주간 변동성 확대",
+        "tone": "neutral",
+        "series": [
+          90,
+          92,
+          89,
+          91,
+          88,
+          86,
+          89,
+          87,
+          90,
+          89
+        ]
+      },
+      {
+        "label": "QQQ",
+        "value": "$650.99",
+        "change": "60거래일 -8.1%",
+        "tone": "negative",
+        "series": [
+          98,
+          96,
+          94,
+          91,
+          88,
+          85,
+          87,
+          83,
+          84,
+          82
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$134.07",
+        "change": "60거래일 -19.7%",
+        "tone": "negative",
+        "series": [
+          99,
+          94,
+          96,
+          89,
+          84,
+          80,
+          77,
+          73,
+          76,
+          71
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.94%",
+        "change": "금리 부담 지속",
+        "tone": "warning",
+        "series": [
+          78,
+          82,
+          86,
+          91,
+          88,
+          92,
+          89,
+          87,
+          91,
+          93
+        ]
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "시장 폭",
+        "title": "지수 반등만으로 위험선호 회복을 말하기 이르다",
+        "detail": "대형 플랫폼이 지수를 방어해도 반도체와 고베타 인프라의 상대약세가 이어지면 랠리의 내구성은 낮다.",
+        "impact": "추격보다 종가 확인",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "섹터",
+        "title": "전력기기와 현금흐름형 플랫폼이 방어했다",
+        "detail": "AI 투자 논리는 유지됐지만 자금조달 민감도가 낮고 실물 수주가 확인되는 기업으로 수급이 압축됐다.",
+        "impact": "ETN · MSFT",
+        "tone": "positive"
+      },
+      {
+        "rank": 3,
+        "label": "다음 장",
+        "title": "금리 안정 없이는 멀티플 반등이 제한된다",
+        "detail": "다음 거래일 핵심은 10년물과 반도체의 동반 안정이다. 둘 중 하나만 회복하면 반등 신뢰도는 낮다.",
+        "impact": "10Y · SOXX",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "15:00 CT",
+        "title": "현물장 마감",
+        "detail": "지수보다 상승 종목 수와 반도체 종가 구조를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:30 CT",
+        "title": "크레딧 체크",
+        "detail": "AI 인프라 회사채와 CDS의 위험 확산 여부를 점검한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "16:15 CT",
+        "title": "리포트 발행",
+        "detail": "다음 거래일 확인 조건과 무효화 조건을 고정한다.",
+        "importance": "low"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "소프트웨어",
+        "move": "+1.1%",
+        "tone": "positive",
+        "driver": "현금흐름과 방어적 성장"
+      },
+      {
+        "name": "전력기기",
+        "move": "+0.9%",
+        "tone": "positive",
+        "driver": "수주잔고 가시성"
+      },
+      {
+        "name": "인터넷 플랫폼",
+        "move": "+0.4%",
+        "tone": "neutral",
+        "driver": "대형주 지수 방어"
+      },
+      {
+        "name": "반도체",
+        "move": "-2.3%",
+        "tone": "negative",
+        "driver": "EPS 기대치 정상화"
+      },
+      {
+        "name": "광 인터커넥트",
+        "move": "-3.1%",
+        "tone": "negative",
+        "driver": "고베타 포지션 축소"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "stance": "constructive",
+        "thesis": "검색 현금흐름과 Cloud 백로그를 함께 가진 상대적 방어형 AI 플랫폼이다.",
+        "trigger": "Cloud 성장과 광고 마진 동시 방어",
+        "invalidation": "AI 검색이 광고 수익성을 빠르게 잠식"
+      },
+      {
+        "ticker": "VRT",
+        "name": "Vertiv",
+        "stance": "watch",
+        "thesis": "냉각과 전력의 직접 수혜지만 기대치와 변동성이 높다.",
+        "trigger": "주문 증가와 조정마진 유지",
+        "invalidation": "수주 지연·취소 또는 마진 급락"
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent",
+        "stance": "watch",
+        "thesis": "독립 광학 공급자로 추론 트래픽 증가의 직접 노출을 갖는다.",
+        "trigger": "데이터센터 매출과 InP 가동률 상승",
+        "invalidation": "재고 증가와 광모듈 가격 경쟁"
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "stance": "caution",
+        "thesis": "RPO는 크지만 단기 매출 인식과 자금조달의 간극이 크다.",
+        "trigger": "OCI 매출 전환과 FCF 개선",
+        "invalidation": "추가 차입 속도가 매출 성장을 상회"
+      }
+    ],
+    "risks": [
+      "소수 대형주가 지수 약세를 가리고 있을 수 있다.",
+      "반도체의 낮아진 선행 P/E가 EPS 하향으로 다시 높아질 수 있다.",
+      "저유동성 휴일 거래가 가격 신호를 왜곡했을 수 있다."
+    ],
+    "bottomLine": "반등 자체보다 폭과 신용을 확인한다. 다음 장에서 10년물과 반도체가 함께 안정되지 않으면 현금 비중을 서둘러 줄일 이유가 없다.",
+    "sources": [
+      {
+        "label": "2027 글로벌 기업분석 전망",
+        "publisher": "KB증권",
+        "url": "https://rdata.kbsec.com/pdf_data/20261105170940543K.pdf"
+      },
+      {
+        "label": "Q2 FY2027 Results",
+        "publisher": "NVIDIA IR",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx"
+      },
+      {
+        "label": "S&P 500 Market Data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+      }
+    ]
+  },
+  {
     "id": "2026-11-27-premarket",
     "date": "2026.11.27 FRI",
     "type": "premarket",
@@ -12,15 +543,98 @@
     "stance": "중립 · 선택적 위험선호",
     "stanceTone": "warning",
     "scenarios": [
-      { "label": "기본", "probability": 55, "tone": "neutral", "condition": "10년물 5% 부근, AI 실적은 유지되나 멀티플 확장은 제한" },
-      { "label": "상방", "probability": 20, "tone": "positive", "condition": "금리 안정과 하이퍼스케일러 FCF 개선이 동시 확인" },
-      { "label": "하방", "probability": 25, "tone": "negative", "condition": "신용 스프레드 확대와 AI CAPEX 하향이 동반" }
+      {
+        "label": "기본",
+        "probability": 55,
+        "tone": "neutral",
+        "condition": "10년물 5% 부근, AI 실적은 유지되나 멀티플 확장은 제한"
+      },
+      {
+        "label": "상방",
+        "probability": 20,
+        "tone": "positive",
+        "condition": "금리 안정과 하이퍼스케일러 FCF 개선이 동시 확인"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "신용 스프레드 확대와 AI CAPEX 하향이 동반"
+      }
     ],
     "market": [
-      { "label": "S&P 500", "value": "7,297.49", "change": "최근 고점 대비 -6.7%", "tone": "negative", "series": [92, 96, 99, 97, 95, 90, 88, 91, 89, 86] },
-      { "label": "QQQ", "value": "$650.99", "change": "최근 고점 대비 -14.3%", "tone": "negative", "series": [99, 96, 94, 92, 89, 87, 84, 82, 86, 83] },
-      { "label": "US 10Y", "value": "4.94%", "change": "10월 고점 5.31%", "tone": "warning", "series": [72, 74, 78, 83, 88, 95, 91, 87, 84, 86] },
-      { "label": "Fed Range", "value": "3.75–4.00%", "change": "다음 인상은 전망일 뿐", "tone": "neutral", "series": [74, 74, 74, 74, 74, 74, 74, 74, 74, 74] }
+      {
+        "label": "S&P 500",
+        "value": "7,297.49",
+        "change": "최근 고점 대비 -6.7%",
+        "tone": "negative",
+        "series": [
+          92,
+          96,
+          99,
+          97,
+          95,
+          90,
+          88,
+          91,
+          89,
+          86
+        ]
+      },
+      {
+        "label": "QQQ",
+        "value": "$650.99",
+        "change": "최근 고점 대비 -14.3%",
+        "tone": "negative",
+        "series": [
+          99,
+          96,
+          94,
+          92,
+          89,
+          87,
+          84,
+          82,
+          86,
+          83
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.94%",
+        "change": "10월 고점 5.31%",
+        "tone": "warning",
+        "series": [
+          72,
+          74,
+          78,
+          83,
+          88,
+          95,
+          91,
+          87,
+          84,
+          86
+        ]
+      },
+      {
+        "label": "Fed Range",
+        "value": "3.75–4.00%",
+        "change": "다음 인상은 전망일 뿐",
+        "tone": "neutral",
+        "series": [
+          74,
+          74,
+          74,
+          74,
+          74,
+          74,
+          74,
+          74,
+          74,
+          74
+        ]
+      }
     ],
     "keyPoints": [
       {
@@ -49,22 +663,90 @@
       }
     ],
     "events": [
-      { "time": "07:30 CT", "title": "장전 리스크 체크", "detail": "10년물 5% 재돌파 여부와 나스닥 선물의 동행을 확인한다.", "importance": "high" },
-      { "time": "08:30 CT", "title": "미국 현물장 준비", "detail": "금리 상승에도 반도체 상대강도가 유지되는지 본다.", "importance": "medium" },
-      { "time": "15:00 CT", "title": "종가 구조 확인", "detail": "장중 반등보다 종가 기준 시장 폭과 크레딧 스프레드를 우선한다.", "importance": "low" }
+      {
+        "time": "07:30 CT",
+        "title": "장전 리스크 체크",
+        "detail": "10년물 5% 재돌파 여부와 나스닥 선물의 동행을 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 준비",
+        "detail": "금리 상승에도 반도체 상대강도가 유지되는지 본다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "종가 구조 확인",
+        "detail": "장중 반등보다 종가 기준 시장 폭과 크레딧 스프레드를 우선한다.",
+        "importance": "low"
+      }
     ],
     "sectors": [
-      { "name": "전력기기", "move": "+2.4%", "tone": "positive", "driver": "데이터센터 전력 병목" },
-      { "name": "하이퍼스케일", "move": "+0.8%", "tone": "positive", "driver": "RPO의 매출 전환 기대" },
-      { "name": "반도체", "move": "-1.7%", "tone": "negative", "driver": "이익 추정치와 멀티플 재조정" },
-      { "name": "네오클라우드", "move": "-3.8%", "tone": "negative", "driver": "조달비용과 고객 집중" },
-      { "name": "철탑 리츠", "move": "+0.3%", "tone": "neutral", "driver": "C-band 경매 기대와 고금리 상쇄" }
+      {
+        "name": "전력기기",
+        "move": "+2.4%",
+        "tone": "positive",
+        "driver": "데이터센터 전력 병목"
+      },
+      {
+        "name": "하이퍼스케일",
+        "move": "+0.8%",
+        "tone": "positive",
+        "driver": "RPO의 매출 전환 기대"
+      },
+      {
+        "name": "반도체",
+        "move": "-1.7%",
+        "tone": "negative",
+        "driver": "이익 추정치와 멀티플 재조정"
+      },
+      {
+        "name": "네오클라우드",
+        "move": "-3.8%",
+        "tone": "negative",
+        "driver": "조달비용과 고객 집중"
+      },
+      {
+        "name": "철탑 리츠",
+        "move": "+0.3%",
+        "tone": "neutral",
+        "driver": "C-band 경매 기대와 고금리 상쇄"
+      }
     ],
     "watchlist": [
-      { "ticker": "ETN", "name": "Eaton", "stance": "constructive", "thesis": "AI 모델 승자와 무관하게 전력분배 병목의 수혜를 받는다.", "trigger": "전기부문 수주잔고와 마진 유지", "invalidation": "데이터센터 발주 취소와 수주 성장 급감" },
-      { "ticker": "MSFT", "name": "Microsoft", "stance": "constructive", "thesis": "클라우드·업무도구·보안을 한 계약으로 묶을 수 있는 현금창출형 AX 수혜주다.", "trigger": "Azure AI 매출과 RPO 전환 지속", "invalidation": "CAPEX 증가가 클라우드 성장률을 계속 상회" },
-      { "ticker": "NVDA", "name": "NVIDIA", "stance": "watch", "thesis": "실적은 강하지만 추론 단가 하락과 고객 CAPEX 감속을 함께 봐야 한다.", "trigger": "Vera Rubin 출하와 마진 방어", "invalidation": "고객사 CAPEX 하향과 데이터센터 성장 둔화" },
-      { "ticker": "CRWV", "name": "CoreWeave", "stance": "caution", "thesis": "주식보다 채권시장이 먼저 위험을 말하는 고레버리지 AI 인프라 종목이다.", "trigger": "조달비용 하락과 FCF 개선", "invalidation": "CDS·회사채 수익률 추가 급등" }
+      {
+        "ticker": "ETN",
+        "name": "Eaton",
+        "stance": "constructive",
+        "thesis": "AI 모델 승자와 무관하게 전력분배 병목의 수혜를 받는다.",
+        "trigger": "전기부문 수주잔고와 마진 유지",
+        "invalidation": "데이터센터 발주 취소와 수주 성장 급감"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "constructive",
+        "thesis": "클라우드·업무도구·보안을 한 계약으로 묶을 수 있는 현금창출형 AX 수혜주다.",
+        "trigger": "Azure AI 매출과 RPO 전환 지속",
+        "invalidation": "CAPEX 증가가 클라우드 성장률을 계속 상회"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "실적은 강하지만 추론 단가 하락과 고객 CAPEX 감속을 함께 봐야 한다.",
+        "trigger": "Vera Rubin 출하와 마진 방어",
+        "invalidation": "고객사 CAPEX 하향과 데이터센터 성장 둔화"
+      },
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "stance": "caution",
+        "thesis": "주식보다 채권시장이 먼저 위험을 말하는 고레버리지 AI 인프라 종목이다.",
+        "trigger": "조달비용 하락과 FCF 개선",
+        "invalidation": "CDS·회사채 수익률 추가 급등"
+      }
     ],
     "risks": [
       "10년물이 5.1% 위에서 재차 안착할 수 있다.",
@@ -73,67 +755,21 @@
     ],
     "bottomLine": "AI를 버릴 구간은 아니지만, 빚으로 증설하는 기업보다 현금으로 투자하고 병목을 해결하는 기업을 우선한다.",
     "sources": [
-      { "label": "2027 미국주식 전망 — AI-Ready, Set, Go!", "publisher": "KB증권", "url": "https://kbthink.com/securities-view.html?docId=20261027165250757K" },
-      { "label": "Daily Treasury Par Yield Curve Rates", "publisher": "U.S. Treasury", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates" },
-      { "label": "FY2027 Q1 Earnings", "publisher": "Microsoft IR", "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast" }
-    ]
-  },
-  {
-    "id": "2026-11-27-close",
-    "date": "2026.11.27 FRI",
-    "type": "close",
-    "edition": "CLOSING TAPE / NASDAQ",
-    "status": "demo",
-    "updatedAt": "2026-11-27T16:15:00-06:00",
-    "readMinutes": 5,
-    "title": "반등의 질은 약했다 — 대형주보다 시장 폭을 보자",
-    "dek": "지수는 버텼지만 반도체와 고베타 AI 인프라가 여전히 무겁다. 종가 기준으로는 방어적 성장과 전력기기가 상대우위를 유지했다.",
-    "stance": "방어적 · 확인 우선",
-    "stanceTone": "neutral",
-    "scenarios": [
-      { "label": "기본", "probability": 50, "tone": "neutral", "condition": "시장 폭은 약하지만 대형 플랫폼 실적이 지수를 방어" },
-      { "label": "상방", "probability": 20, "tone": "positive", "condition": "10년물 안정과 반도체 상대강도 회복" },
-      { "label": "하방", "probability": 30, "tone": "negative", "condition": "반도체 EPS 하향과 크레딧 스트레스 확산" }
-    ],
-    "market": [
-      { "label": "S&P 500", "value": "7,297.49", "change": "주간 변동성 확대", "tone": "neutral", "series": [90, 92, 89, 91, 88, 86, 89, 87, 90, 89] },
-      { "label": "QQQ", "value": "$650.99", "change": "60거래일 -8.1%", "tone": "negative", "series": [98, 96, 94, 91, 88, 85, 87, 83, 84, 82] },
-      { "label": "SOXX", "value": "$134.07", "change": "60거래일 -19.7%", "tone": "negative", "series": [99, 94, 96, 89, 84, 80, 77, 73, 76, 71] },
-      { "label": "US 10Y", "value": "4.94%", "change": "금리 부담 지속", "tone": "warning", "series": [78, 82, 86, 91, 88, 92, 89, 87, 91, 93] }
-    ],
-    "keyPoints": [
-      { "rank": 1, "label": "시장 폭", "title": "지수 반등만으로 위험선호 회복을 말하기 이르다", "detail": "대형 플랫폼이 지수를 방어해도 반도체와 고베타 인프라의 상대약세가 이어지면 랠리의 내구성은 낮다.", "impact": "추격보다 종가 확인", "tone": "warning" },
-      { "rank": 2, "label": "섹터", "title": "전력기기와 현금흐름형 플랫폼이 방어했다", "detail": "AI 투자 논리는 유지됐지만 자금조달 민감도가 낮고 실물 수주가 확인되는 기업으로 수급이 압축됐다.", "impact": "ETN · MSFT", "tone": "positive" },
-      { "rank": 3, "label": "다음 장", "title": "금리 안정 없이는 멀티플 반등이 제한된다", "detail": "다음 거래일 핵심은 10년물과 반도체의 동반 안정이다. 둘 중 하나만 회복하면 반등 신뢰도는 낮다.", "impact": "10Y · SOXX", "tone": "neutral" }
-    ],
-    "events": [
-      { "time": "15:00 CT", "title": "현물장 마감", "detail": "지수보다 상승 종목 수와 반도체 종가 구조를 확인한다.", "importance": "high" },
-      { "time": "15:30 CT", "title": "크레딧 체크", "detail": "AI 인프라 회사채와 CDS의 위험 확산 여부를 점검한다.", "importance": "medium" },
-      { "time": "16:15 CT", "title": "리포트 발행", "detail": "다음 거래일 확인 조건과 무효화 조건을 고정한다.", "importance": "low" }
-    ],
-    "sectors": [
-      { "name": "소프트웨어", "move": "+1.1%", "tone": "positive", "driver": "현금흐름과 방어적 성장" },
-      { "name": "전력기기", "move": "+0.9%", "tone": "positive", "driver": "수주잔고 가시성" },
-      { "name": "인터넷 플랫폼", "move": "+0.4%", "tone": "neutral", "driver": "대형주 지수 방어" },
-      { "name": "반도체", "move": "-2.3%", "tone": "negative", "driver": "EPS 기대치 정상화" },
-      { "name": "광 인터커넥트", "move": "-3.1%", "tone": "negative", "driver": "고베타 포지션 축소" }
-    ],
-    "watchlist": [
-      { "ticker": "GOOGL", "name": "Alphabet", "stance": "constructive", "thesis": "검색 현금흐름과 Cloud 백로그를 함께 가진 상대적 방어형 AI 플랫폼이다.", "trigger": "Cloud 성장과 광고 마진 동시 방어", "invalidation": "AI 검색이 광고 수익성을 빠르게 잠식" },
-      { "ticker": "VRT", "name": "Vertiv", "stance": "watch", "thesis": "냉각과 전력의 직접 수혜지만 기대치와 변동성이 높다.", "trigger": "주문 증가와 조정마진 유지", "invalidation": "수주 지연·취소 또는 마진 급락" },
-      { "ticker": "COHR", "name": "Coherent", "stance": "watch", "thesis": "독립 광학 공급자로 추론 트래픽 증가의 직접 노출을 갖는다.", "trigger": "데이터센터 매출과 InP 가동률 상승", "invalidation": "재고 증가와 광모듈 가격 경쟁" },
-      { "ticker": "ORCL", "name": "Oracle", "stance": "caution", "thesis": "RPO는 크지만 단기 매출 인식과 자금조달의 간극이 크다.", "trigger": "OCI 매출 전환과 FCF 개선", "invalidation": "추가 차입 속도가 매출 성장을 상회" }
-    ],
-    "risks": [
-      "소수 대형주가 지수 약세를 가리고 있을 수 있다.",
-      "반도체의 낮아진 선행 P/E가 EPS 하향으로 다시 높아질 수 있다.",
-      "저유동성 휴일 거래가 가격 신호를 왜곡했을 수 있다."
-    ],
-    "bottomLine": "반등 자체보다 폭과 신용을 확인한다. 다음 장에서 10년물과 반도체가 함께 안정되지 않으면 현금 비중을 서둘러 줄일 이유가 없다.",
-    "sources": [
-      { "label": "2027 글로벌 기업분석 전망", "publisher": "KB증권", "url": "https://rdata.kbsec.com/pdf_data/20261105170940543K.pdf" },
-      { "label": "Q2 FY2027 Results", "publisher": "NVIDIA IR", "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx" },
-      { "label": "S&P 500 Market Data", "publisher": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EGSPC/" }
+      {
+        "label": "2027 미국주식 전망 — AI-Ready, Set, Go!",
+        "publisher": "KB증권",
+        "url": "https://kbthink.com/securities-view.html?docId=20261027165250757K"
+      },
+      {
+        "label": "Daily Treasury Par Yield Curve Rates",
+        "publisher": "U.S. Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+      },
+      {
+        "label": "FY2027 Q1 Earnings",
+        "publisher": "Microsoft IR",
+        "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
+      }
     ]
   }
 ]
