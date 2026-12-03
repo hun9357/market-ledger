@@ -1,5 +1,368 @@
 [
   {
+    "id": "2026-12-03-close",
+    "date": "2026.12.03 THU",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-03T16:18:27-06:00",
+    "readMinutes": 7,
+    "title": "지수는 버텼지만 속은 양극화 — 반도체·보안 급등, 금융·암호화 급락",
+    "dek": "사실: S&P 500은 +0.06%에 그쳤지만 Nasdaq 100은 +0.89%, SOXX는 +4.35% 올랐고, PANW는 $461.91에 마감한 반면 COIN은 -9.92% 하락했다. 해석: 강한 서비스 수요와 5%대 장기금리에도 AI·반도체와 보안으로 자금이 집중된 좁고 거친 위험선호였다.",
+    "stance": "선별적 공격 · 고용 전 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "07:30 CT 고용보고서 소화 뒤 10년물 5.10% 부근과 SOXX $141.79–$148.45 범위 안에서 업종별 양극화 지속"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "임금 압력이 완화되고 10년물이 5.00% 아래로 내려가며 Nasdaq 100이 27,747.08을 돌파"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "고용·임금이 예상보다 강해 10년물이 5.10% 위로 뛰고 SOXX가 $141.79 아래로 반락"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,405.98",
+        "change": "+0.06%",
+        "tone": "neutral",
+        "series": [
+          100,
+          99.2,
+          100.3,
+          100.06
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "27,610.99",
+        "change": "+0.89%",
+        "tone": "positive",
+        "series": [
+          100,
+          99.61,
+          101.39,
+          100.89
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$147.30",
+        "change": "+4.35%",
+        "tone": "positive",
+        "series": [
+          100,
+          100.45,
+          105.16,
+          104.35
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.86%",
+        "change": "+2bp",
+        "tone": "warning",
+        "series": [
+          100,
+          100.41
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.09%",
+        "change": "약 +1bp",
+        "tone": "warning",
+        "series": [
+          100,
+          100.28
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.04",
+        "change": "+0.19%",
+        "tone": "warning",
+        "series": [
+          100,
+          100.19
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "18.46",
+        "change": "+0.44%",
+        "tone": "neutral",
+        "series": [
+          100,
+          100.44
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "공식 종가 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "장중 급락을 되돌렸지만 상승은 반도체·보안에 집중됐다",
+        "detail": "S&P 500은 장중 약 0.8% 하락을 지우고 7,405.98(+0.06%)에 마감했다. Nasdaq 100은 27,610.99(+0.89%), SOXX는 $147.30(+4.35%)로 더 강했다. 다만 NYSE·Nasdaq 전체 상승·하락 종목 수는 신뢰 가능한 공식 종가 집계를 확인하지 못해 데이터 없음으로 처리한다.",
+        "impact": "SOXX↑ · 지수 보합 · 폭 미확인",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "보안 경고와 메모리 강세가 5%대 금리 부담을 눌렀다",
+        "detail": "CISA 등 미국 기관의 암호·사이버보안 공동 경고 뒤 보안주가 급등했고, MU 강세가 반도체 반등을 이끌었다. 반대로 COIN은 $97.38(-9.92%)로 밀렸다. ISM 서비스업은 55.8로 확장했지만 고용지수는 48.9로 위축돼 성장과 고용 신호가 갈렸다.",
+        "impact": "보안·반도체↑ · 암호화 연계↓",
+        "tone": "neutral"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "07:30 CT 고용·임금이 금리와 기술주 랠리의 판정대다",
+        "detail": "BLS의 11월 고용보고서는 12월 4일 07:30 CT 발표된다. Nasdaq 100의 27,747.08 돌파와 SOXX $148.45 돌파가 이어지면서 10년물이 5.00% 아래로 내려가야 상승의 질을 인정한다. 반대로 금리 5.10% 상회와 SOXX $141.79 이탈이 겹치면 오늘의 반등은 무효다.",
+        "impact": "고용 · 10Y · SOXX",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "주간 신규 실업수당 청구",
+        "detail": "신규 청구는 181,000건으로 전주 수정치 191,000건보다 10,000건 감소했다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:45 CT",
+        "title": "S&P Global 미국 서비스업 PMI",
+        "detail": "11월 최종치는 53.8로 확장 국면을 유지했다.",
+        "importance": "medium"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "ISM 서비스업·NVIDIA 상원 청문회",
+        "detail": "ISM 서비스업은 55.8, 신규주문은 61.9, 고용은 48.9였다. 같은 시각 Jensen Huang CEO의 수출통제 청문회가 시작돼 NVDA 변동성을 키웠다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 +0.06%, Nasdaq 100 +0.89%, SOXX +4.35%. VIX는 18.46으로 공포 급등은 없었다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 07:30 CT",
+        "title": "11월 미국 고용보고서",
+        "detail": "비농업 고용·실업률·시간당 임금을 함께 확인한다. 숫자 자체보다 2년·10년 금리와 Nasdaq 100의 첫 30분 반응이 핵심이다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "기술 (XLK)",
+        "move": "+1.49%",
+        "tone": "positive",
+        "driver": "반도체 급반등과 사이버보안 재평가"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "+1.19%",
+        "tone": "positive",
+        "driver": "경기민감 업종 내 상대강도"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+0.83%",
+        "tone": "positive",
+        "driver": "강한 서비스 수요와 경기 확장 신호"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "-1.73%",
+        "tone": "negative",
+        "driver": "대형 플랫폼 약세로 기술주 내부 분화"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-1.27%",
+        "tone": "negative",
+        "driver": "유가 약세와 경기민감 자금 이탈"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-1.09%",
+        "tone": "negative",
+        "driver": "장중 위험회피와 업종 회전"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.75%",
+        "tone": "negative",
+        "driver": "전일 방어주 강세의 일부 되돌림"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+4.35%",
+        "tone": "positive",
+        "driver": "MU 강세와 AI·메모리 매수 집중"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "CEO의 상원 수출통제 청문회 속에서도 $150.63에 마감했지만, 장중 범위 $146.10–$152.33에서 방향성은 확정되지 않았다.",
+        "trigger": "$152.33 돌파와 Nasdaq 100 27,747.08 돌파가 동시에 확인",
+        "invalidation": "$146.10 이탈 시 청문회 불확실성 소화 가설 무효"
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "stance": "watch",
+        "thesis": "미국 기관의 암호·사이버보안 경고를 계기로 $461.91에 마감해 보안주 리레이팅을 주도했다.",
+        "trigger": "$465 위 안착과 보안 동종주의 동반 강세 지속",
+        "invalidation": "$438 아래 종가 시 이벤트성 급등 지속 가설 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "constructive",
+        "thesis": "메모리 수급 기대와 투자의견 상향 속 $761.10에 마감하며 SOXX 급등을 이끌었다.",
+        "trigger": "$761.10 위 유지와 SOXX $148.45 돌파",
+        "invalidation": "SOXX $141.79 이탈 시 반도체 상대강도 가설 무효"
+      },
+      {
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "stance": "caution",
+        "thesis": "암호화 보안 우려로 $97.38, -9.92%에 마감했고 장중 범위는 $95.43–$101.69였다.",
+        "trigger": "$101.69 회복과 암호화폐 시장 안정이 동시에 확인",
+        "invalidation": "$95.43 이탈 시 갭 반등 가설 무효"
+      }
+    ],
+    "risks": [
+      "고용·임금이 강하면 2년·10년 금리와 달러가 함께 올라 오늘의 반도체 멀티플 확장을 빠르게 되돌릴 수 있다.",
+      "사이버보안 급등은 장기 PQC 전환 수요와 하루짜리 헤드라인 매수를 섞고 있어 PANW 등 고점 추격의 손익비가 나쁘다.",
+      "공식 전체 시장 폭 데이터가 없어 지수 반등이 실제 종목 확산을 동반했는지 확인되지 않았다. 지수 강세만으로 광범위한 위험선호를 단정하면 안 된다."
+    ],
+    "bottomLine": "지수는 살아났지만 건강한 전면 상승은 아니다. 다음 장은 07:30 CT 고용 뒤 10년물 5.00% 하회와 SOXX $148.45 돌파가 함께 나올 때만 기술주 강세를 신뢰한다.",
+    "sources": [
+      {
+        "label": "Stock market news for Dec. 3, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "How major US stock indexes fared Thursday 12/3/2026",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
+      },
+      {
+        "label": "Wall Street ends mixed after senators grill Nvidia CEO",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+      },
+      {
+        "label": "Nasdaq-100 Index History",
+        "publisher": "Nasdaq",
+        "url": "https://indexes.nasdaq.com/Index/History/NDX"
+      },
+      {
+        "label": "SOXX detailed quote",
+        "publisher": "Wedbush",
+        "url": "https://investor.wedbush.com/wedbush/quote/detailedquote?Symbol=NQ%3ASOXX"
+      },
+      {
+        "label": "US ETF and sector performance",
+        "publisher": "FMchart",
+        "url": "https://fmchart.com/markets/etfs/"
+      },
+      {
+        "label": "Daily Treasury Rates",
+        "publisher": "U.S. Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView"
+      },
+      {
+        "label": "Joint statement on cryptographic and cybersecurity capabilities",
+        "publisher": "CISA",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "label": "Protecting America’s AI Advantage hearing",
+        "publisher": "U.S. Senate Banking Committee",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      },
+      {
+        "label": "Unemployment Insurance Weekly Claims",
+        "publisher": "U.S. Department of Labor",
+        "url": "https://oui.doleta.gov/press/2026/120326.pdf"
+      },
+      {
+        "label": "ISM Services PMI November 2026",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-services/"
+      },
+      {
+        "label": "S&P Global US Services PMI",
+        "publisher": "S&P Global",
+        "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/c2c72bbfae2a430b97691b7ac7607707"
+      },
+      {
+        "label": "BLS December 2026 release schedule",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      },
+      {
+        "label": "VIX close Dec. 3, 2026",
+        "publisher": "Portfolio Terminal / Cboe data",
+        "url": "https://portfolio-terminal.com/markets/vix"
+      },
+      {
+        "label": "US Dollar Index close Dec. 3, 2026",
+        "publisher": "Portfolio Terminal / market data",
+        "url": "https://portfolio-terminal.com/markets/us-dollar-index"
+      },
+      {
+        "label": "NVIDIA price and range",
+        "publisher": "YCharts",
+        "url": "https://ycharts.com/companies/NVDA"
+      },
+      {
+        "label": "Palo Alto Networks close",
+        "publisher": "Public",
+        "url": "https://public.com/stocks/panw/after-hours"
+      },
+      {
+        "label": "Coinbase historical data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/COIN/history/"
+      },
+      {
+        "label": "Micron close",
+        "publisher": "Public",
+        "url": "https://public.com/stocks/mu/after-hours"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-premarket",
     "date": "2026.12.03 THU",
     "type": "premarket",
