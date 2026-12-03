@@ -1,5 +1,432 @@
 [
   {
+    "id": "2026-12-03-premarket",
+    "date": "2026.12.03 THU",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-03T07:32:29-06:00",
+    "readMinutes": 6,
+    "title": "금리는 내려도 위험은 안 풀렸다 — 암호화 충격과 AI 정책 리스크",
+    "dek": "사실: 07:21–07:32 CT 기준 S&P 500·Nasdaq 100 선물은 약 1% 내리고 VIX는 20을 넘었다. 해석: 2년·10년 금리 하락만으로는 암호화 보안 충격, CRM 가이던스 실망, NVDA 청문회가 만든 기술주 디레이팅을 상쇄하기 어렵다.",
+    "stance": "방어적 · 첫 반등 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "07:30 CT 실업수당과 09:00 CT ISM 소화 후 SPY $729.20–$738.86 범위 안에서 높은 변동성 지속"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "10년물 5.00% 하회, SPY 전일 종가 $738.86 회복, VIX 20 하회가 동시에 확인"
+      },
+      {
+        "label": "하방",
+        "probability": 30,
+        "tone": "negative",
+        "condition": "SPY 장전 저가 $729.20 이탈과 VIX 22 상향 돌파가 동반되고 NVDA·CRM 약세가 확산"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,338.50",
+        "change": "-1.03% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          7325.5,
+          7319.5,
+          7317.5,
+          7325.5,
+          7333.75,
+          7340.25,
+          7347.25,
+          7338.5
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "27,145.50",
+        "change": "-0.98% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          27065.75,
+          27023,
+          27027.5,
+          27068.75,
+          27141.75,
+          27180.75,
+          27190.5,
+          27145.5
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$732.48",
+        "change": "-0.86% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          729.4,
+          730.14,
+          731,
+          731.67,
+          732.35,
+          731.51,
+          731.92,
+          732.48
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$661.45",
+        "change": "-0.72% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          656.9,
+          657.89,
+          659.69,
+          660.64,
+          660.87,
+          659.93,
+          661,
+          661.45
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$275.02",
+        "change": "-0.70% · 07:30 CT",
+        "tone": "negative",
+        "series": [
+          274.65,
+          274.64,
+          274.82,
+          275.04,
+          275.16,
+          275.4,
+          275.07,
+          275.02
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.814%",
+        "change": "-5.2bp · 장전",
+        "tone": "positive",
+        "series": [
+          4.866,
+          4.855,
+          4.846,
+          4.832,
+          4.814
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.028%",
+        "change": "-4.8bp · 장전",
+        "tone": "warning",
+        "series": [
+          5.076,
+          5.065,
+          5.052,
+          5.04,
+          5.028
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.994",
+        "change": "+0.15% · 07:21 CT",
+        "tone": "warning",
+        "series": [
+          104.866,
+          104.869,
+          104.843,
+          104.884,
+          104.908,
+          104.933,
+          105.004,
+          104.994
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "20.65",
+        "change": "+12.33% · 07:16 CT",
+        "tone": "negative",
+        "series": [
+          21.58,
+          21.52,
+          21.79,
+          21.86,
+          21.56,
+          21.34,
+          21.03,
+          20.65
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$84.96",
+        "change": "-2.33% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          85.57,
+          85.36,
+          85.29,
+          85.18,
+          85.3,
+          85.16,
+          84.92,
+          84.96
+        ]
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "리스크 오프",
+        "title": "금리 하락이 아니라 암호화 보안 충격이 가격을 지배한다",
+        "detail": "사실: 주가지수 선물은 약 1% 하락했고 VIX는 20.65로 전일 대비 12.33% 올랐으며, 2년물 4.814%와 10년물 5.028%는 각각 약 5bp 내렸다. 해석: 오늘 장전은 전형적인 금리발 기술주 매도가 아니라 보안·정책·실적 리스크를 동시에 줄이는 디레이팅이다.",
+        "impact": "선물↓ · 금리↓ · VIX↑",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "극단적 분화",
+        "title": "사이버보안은 급등하고 암호화폐·구독 소프트웨어는 급락했다",
+        "detail": "사실: 07:32 CT 부근 PANW는 장전 약 8.5% 상승한 반면 COIN은 약 10.7%, CRM은 약 9.3% 하락했고 SNOW는 약 3.4% 올랐다. 해석: '기술주 전체'가 아니라 보안 지출의 수혜와 가이던스 신뢰도를 분리해 거래해야 한다.",
+        "impact": "PANW↑ · COIN/CRM↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "오늘의 관문",
+        "title": "09:00 CT ISM과 NVDA 청문회가 두 번째 가격발견을 만든다",
+        "detail": "사실: 07:30 CT 실업수당, 08:45 CT S&P 서비스업 PMI, 09:00 CT ISM 서비스업·공장주문과 NVIDIA CEO의 상원 은행위 청문회가 예정돼 있다. 해석: 개장 직후 반등보다 09:00 CT 이후 SPY $729.20 방어와 VIX 20 하회 여부가 더 중요하다. 장전 NYSE·Nasdaq 전체 상승/하락 종목 수는 신뢰 가능한 공식 집계가 없어 데이터 없음으로 처리한다.",
+        "impact": "09:00 CT 재평가",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "주간 신규 실업수당 청구",
+        "detail": "발표 직후 수치는 원문 업데이트 확인 전이라 데이터 없음. 2년물 4.814%와 지수선물 반응을 함께 본다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:45 CT",
+        "title": "S&P 서비스업·종합 PMI 최종치",
+        "detail": "서비스 물가와 고용 세부항목이 금리 하락의 지속성을 지지하는지 확인한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "ISM 서비스업·공장주문",
+        "detail": "ISM 서비스업은 세 번째 영업일 09:00 CT 발표. 헤드라인보다 가격·고용지수와 10년물 5.00% 반응이 핵심이다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "NVIDIA CEO 상원 은행위 청문회",
+        "detail": "미국 AI 우위와 수출통제 감독 청문회. 중국향 칩 수출·컴플라이언스 발언이 NVDA와 반도체 변동성을 좌우한다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "장전 저점 방어, VIX 20 하회, 사이버보안 강세의 종가 유지와 실제 시장 폭을 확인한다.",
+        "importance": "medium"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "사이버보안",
+        "move": "+6~11% 장전",
+        "tone": "positive",
+        "driver": "PQC 전환 경고 뒤 PANW·CRWD·NET 등 동반 강세"
+      },
+      {
+        "name": "암호화폐 연계",
+        "move": "-7~-15% 장전",
+        "tone": "negative",
+        "driver": "암호화 보안 우려와 비트코인 급락으로 COIN·HOOD 압박"
+      },
+      {
+        "name": "소프트웨어",
+        "move": "혼조",
+        "tone": "warning",
+        "driver": "CRM 약 -9.3% 대 SNOW 약 +3.4% — 가이던스 차별화"
+      },
+      {
+        "name": "반도체",
+        "move": "SOXX -0.2% 장전",
+        "tone": "warning",
+        "driver": "NVDA 약 -2.6%와 09:00 CT 청문회 리스크"
+      },
+      {
+        "name": "에너지",
+        "move": "WTI -2.3%",
+        "tone": "negative",
+        "driver": "유가 하락이 업스트림·서비스 종목의 장전 부담"
+      },
+      {
+        "name": "필수소비재",
+        "move": "선별 약세",
+        "tone": "neutral",
+        "driver": "KR·DG 실적은 이익 방어에도 매출·가이던스의 질을 따지는 흐름"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT 장전 약 $147.72, -2.6%; 09:00 CT 상원 청문회가 수출통제 리스크를 재가격화한다.",
+        "trigger": "$151.72 전일 종가 회복과 SOXX $141.16 회복이 동시에 확인",
+        "invalidation": "장전 저가 $145.11 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "stance": "watch",
+        "thesis": "사실: PQC 전환 이슈로 장전 약 $438.98, +8.5%; 동종 보안주가 함께 올라 단일 종목 뉴스보다 섹터 리레이팅 성격이다.",
+        "trigger": "정규장 첫 30분 뒤 $438 위 유지와 CRWD·NET 동반 강세",
+        "invalidation": "$412.04 장전 저가 이탈 시 테마 지속 가설 무효"
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce",
+        "stance": "caution",
+        "thesis": "사실: 분기 실적은 예상치를 웃돌았지만 4분기 가이던스 실망으로 장전 약 $174.46, -9.3%다.",
+        "trigger": "$177.25 장전 고가 회복 뒤 매도 거래량 둔화",
+        "invalidation": "$170.80 장전 저가 이탈 시 갭 반등 가설 무효"
+      },
+      {
+        "ticker": "SNOW",
+        "name": "Snowflake",
+        "stance": "constructive",
+        "thesis": "사실: FY27 제품 매출 가이던스 상향 뒤 장전 약 $309.00, +3.4%로 소프트웨어 내 상대강도가 확인된다.",
+        "trigger": "전일 종가 $298.75 위 유지와 $327.00 장전 고가 재돌파",
+        "invalidation": "$298.75 아래 종가 또는 CRM 약세 전염 시 상대강도 가설 무효"
+      }
+    ],
+    "risks": [
+      "PQC 전환의 장기 필요성과 오늘의 즉각적 매도 충격을 혼동하면 사이버보안 급등주를 고점 추격할 위험이 있다.",
+      "09:00 CT ISM 서비스업이 강하면 하락하던 2년·10년물이 재상승해 기술주 반등을 다시 꺾을 수 있다.",
+      "장전 호가는 유동성이 얕고 공식 전체 시장 폭 데이터가 없어, 개장 전 상승·하락률을 정규장 체결 강도로 오인할 수 있다."
+    ],
+    "bottomLine": "금리가 내려도 선물이 약한 날은 싸 보인다는 이유로 사는 날이 아니다. SPY $738.86 회복·VIX 20 하회·10년물 5.00% 하회 중 최소 두 가지가 확인되기 전까지 현금과 방어를 우선한다.",
+    "sources": [
+      {
+        "label": "Wall St futures fall as investors await Huang hearing",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+      },
+      {
+        "label": "E-mini S&P 500 Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES=F/"
+      },
+      {
+        "label": "Nasdaq 100 Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NQ=F/"
+      },
+      {
+        "label": "SPY premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SPY/"
+      },
+      {
+        "label": "QQQ premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/QQQ/"
+      },
+      {
+        "label": "IWM premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/IWM/"
+      },
+      {
+        "label": "VIX Volatility Index",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EVIX/"
+      },
+      {
+        "label": "ICE U.S. Dollar Index",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+      },
+      {
+        "label": "WTI Crude Oil Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL=F/"
+      },
+      {
+        "label": "Treasury yields ease ahead of jobs data",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+      },
+      {
+        "label": "Protecting America's AI Advantage — hearing notice",
+        "publisher": "U.S. Senate Banking Committee",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      },
+      {
+        "label": "Post-Quantum Cryptography",
+        "publisher": "NIST",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+      },
+      {
+        "label": "2026 ISM PMI release calendar",
+        "publisher": "Institute for Supply Management",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+      },
+      {
+        "label": "Weekly unemployment claims release",
+        "publisher": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf"
+      },
+      {
+        "label": "Manufacturers' orders release schedule",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/manufacturing/m3/release_schedule.html"
+      },
+      {
+        "label": "Salesforce Q3 FY2027 Results",
+        "publisher": "Salesforce Investor Relations",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+      },
+      {
+        "label": "Snowflake Q3 FY2027 Results",
+        "publisher": "U.S. SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+      },
+      {
+        "label": "Kroger Q3 2026 Results",
+        "publisher": "Kroger Investor Relations",
+        "url": "https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Third-Quarter-2026-Results-and-Updates-Guidance-for-2026/default.aspx"
+      },
+      {
+        "label": "Dollar General Q3 2026 Results",
+        "publisher": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20261203296835/en/Dollar-General-Corporation-Reports-Third-Quarter-2026-Results"
+      },
+      {
+        "label": "Premarket movers — Dec. 3, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-close",
     "date": "2026.12.02 WED",
     "type": "close",
