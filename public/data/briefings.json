@@ -1,5 +1,394 @@
 [
   {
+    "id": "2026-12-04-close",
+    "date": "2026.12.04 FRI",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-04T16:17:19-06:00",
+    "readMinutes": 7,
+    "title": "금리 하락도 못 막은 AI 신뢰 쇼크 — 반도체 붕괴, 방어주 피난",
+    "dek": "사실: S&P 500은 7,297.07(-1.47%), Nasdaq 100은 26,895.39(-2.59%), SOXX는 $137.60(-6.59%)에 마감했고 VIX는 21.67(+17.39%)로 뛰었다. 2년물과 10년물은 각각 4.806%, 5.016%로 하락했다. 해석: 약한 고용이 금리를 눌렀지만 OpenAI 매출 목표 미달 보도와 NVIDIA 10-Q 지연 우려가 AI 투자 회수에 대한 신뢰를 더 크게 훼손했다.",
+    "stance": "방어적 · AI 낙폭만 보고 추격매수 금지",
+    "stanceTone": "negative",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "월요일 SOXX $136.39–$140.28, QQQ $652.06–$663.90 안에서 변동성이 이어지고 헬스케어·필수소비재 상대강도가 유지"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "SOXX $140.28과 QQQ $663.90을 회복하고 10년물이 5.00% 아래에 머물며 VIX가 20 아래로 복귀"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "SOXX $136.39와 QQQ $652.06이 이탈하고 VIX가 22.42를 돌파하며 NVDA가 $136.51 아래로 하락"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,297.07",
+        "change": "-1.47%",
+        "tone": "negative",
+        "series": [
+          100,
+          100.28,
+          98.62,
+          98.53
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "26,895.39",
+        "change": "-2.59%",
+        "tone": "negative",
+        "series": [
+          100,
+          100.56,
+          97.03,
+          97.41
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$137.60",
+        "change": "-6.59%",
+        "tone": "negative",
+        "series": [
+          100,
+          100.95,
+          92.59,
+          93.41
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.806%",
+        "change": "-5.6bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.862,
+          4.806
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.016%",
+        "change": "-6.0bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          5.076,
+          5.016
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.945",
+        "change": "-0.09%",
+        "tone": "neutral",
+        "series": [
+          100,
+          99.91
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "21.67",
+        "change": "+17.39%",
+        "tone": "warning",
+        "series": [
+          100,
+          116.41,
+          102.82,
+          117.39
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "신뢰 가능한 공식 종가 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "AI·반도체가 지수를 끌어내리고 자금은 방어주로 피했다",
+        "detail": "사실: S&P 500 -1.47%, Nasdaq 100 -2.59%, SOXX -6.59%로 성장주일수록 낙폭이 컸다. NVDA는 -7.81%, AVGO는 -7.82%였고, 반대로 헬스케어 XLV는 +1.57%, 필수소비재 XLP는 +1.00%, 부동산 XLRE는 +1.07%였다. 공식 전체 시장 폭은 확인하지 못해 데이터 없음으로 처리한다.",
+        "impact": "SOXX/NDX↓ · XLV/XLP/XLRE↑",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "고용 쇼크의 금리 호재보다 AI 매출·공시 신뢰 훼손이 더 셌다",
+        "detail": "사실: 11월 비농업 고용은 6천명 감소했고 이전 두 달은 합계 7.8만명 하향 수정됐다. 이에 2년물은 4.806%, 10년물은 5.016%로 각각 5.6bp, 6.0bp 하락했다. 그러나 OpenAI가 내부 4분기 매출 목표에 뒤처졌다는 보도와 NVIDIA의 10-Q 제출 지연 가능성 보도가 겹쳤다. 해석: 할인율 완화보다 AI 투자 회수와 회계 공시의 신뢰 프리미엄 축소가 가격을 지배했다.",
+        "impact": "금리↓에도 NVDA/AVGO/SOXX 급락",
+        "tone": "negative"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "월요일은 반도체 저점 방어와 VIX 20 복귀 여부가 첫 판정대다",
+        "detail": "12월 7일 09:00 CT 미국 Census 분기 재무보고서, 12:00 CT 3년물 국채 입찰, 14:00 CT 소비자신용이 예정돼 있다. 다만 더 큰 주간 촉매는 12월 8–9일 FOMC다. SOXX $140.28·QQQ $663.90 회복과 10년물 5.00% 하회 중 최소 두 가지가 확인돼야 반등의 질을 인정한다. SOXX $136.39·QQQ $652.06 이탈은 매도 연장 신호다.",
+        "impact": "SOXX · QQQ · 10Y · VIX",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "11월 미국 고용보고서",
+        "detail": "비농업 고용 -6천명, 실업률 4.0%, 시간당 임금 전월 대비 +0.2%·전년 대비 +3.0%. 이전 두 달 고용은 합계 7.8만명 하향 수정됐다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "미시간대 12월 소비심리 예비치",
+        "detail": "소비심리는 55.7로 11월 51.5에서 상승했다. 강한 심리에도 AI 신뢰 우려가 기술주 가격을 지배했다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 -1.47%, Nasdaq 100 -2.59%, SOXX -6.59%. VIX는 21.67, NVDA는 $138.81(-7.81%)에 마감했다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 09:00 CT",
+        "title": "미 Census 분기 재무보고서",
+        "detail": "2026년 3분기 제조·광업·도매·일부 서비스와 소매업 분기 재무보고서가 예정돼 있다.",
+        "importance": "low"
+      },
+      {
+        "time": "다음 장 12:00 CT",
+        "title": "미국 3년물 국채 입찰",
+        "detail": "입찰 수요와 낙찰금리가 고용 이후 내려온 단기·중기 금리의 지속성을 시험한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "다음 장 14:00 CT",
+        "title": "10월 소비자신용",
+        "detail": "연준 G.19 소비자신용 발표. 수치보다 12월 8–9일 FOMC를 앞둔 2년물 반응을 우선 확인한다.",
+        "importance": "medium"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+1.57%",
+        "tone": "positive",
+        "driver": "고용 둔화와 AI 회피에 따른 방어 수요"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "+1.07%",
+        "tone": "positive",
+        "driver": "국채금리 하락의 직접 수혜"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+1.00%",
+        "tone": "positive",
+        "driver": "기술주 변동성 확대 속 방어 회전"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "+0.75%",
+        "tone": "positive",
+        "driver": "대형 기술주와 무관한 경기민감 분산"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.13%",
+        "tone": "neutral",
+        "driver": "방어 회전과 경기 둔화 우려가 상쇄"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-0.27%",
+        "tone": "neutral",
+        "driver": "장단기 금리 하락과 신용 둔화 경계"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "-0.55%",
+        "tone": "negative",
+        "driver": "대형 플랫폼 약세"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-0.68%",
+        "tone": "negative",
+        "driver": "TSLA 약세와 성장 우려"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-0.96%",
+        "tone": "negative",
+        "driver": "고용 감소에 따른 경기민감 압박"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-3.76%",
+        "tone": "negative",
+        "driver": "AI 매출 회수·NVIDIA 공시 우려"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-6.59%",
+        "tone": "negative",
+        "driver": "NVDA·AVGO 동반 급락과 AI 신뢰 프리미엄 축소"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "$138.81(-7.81%) 마감. 10-Q 제출 지연 가능성 보도가 기존 AI 매출 회수 우려를 증폭했다.",
+        "trigger": "$141.18 장중 고가 회복과 SOXX $140.28 돌파가 동시에 확인",
+        "invalidation": "$136.51 장중 저가 이탈 시 단기 바닥 가설 무효"
+      },
+      {
+        "ticker": "S",
+        "name": "SentinelOne",
+        "stance": "constructive",
+        "thesis": "실적 발표 뒤 $31.89(+19.98%)에 마감해 약한 시장에서 독립적 상대강도를 입증했다.",
+        "trigger": "$32.30 돌파 뒤 $31.89 위 유지",
+        "invalidation": "$28.65 장중 저가 이탈 시 실적 갭 유지 가설 무효"
+      },
+      {
+        "ticker": "DOCU",
+        "name": "Docusign",
+        "stance": "watch",
+        "thesis": "매출·ARR·영업마진 연간 가이던스 상향 뒤 $88.28(+15.07%)에 마감했다.",
+        "trigger": "$93.34 장중 고가 돌파와 거래량 유지",
+        "invalidation": "$86.21 장중 저가 이탈 시 가이던스 리레이팅 가설 무효"
+      },
+      {
+        "ticker": "PATH",
+        "name": "UiPath",
+        "stance": "caution",
+        "thesis": "분기 발표 뒤 $10.44(-8.50%)로 마감해 소프트웨어 실적 반응의 약한 축이었다.",
+        "trigger": "$11.27 장중 고가 회복과 소프트웨어 동종주 강세 동반",
+        "invalidation": "$10.04 장중 저가 이탈 시 갭 반등 가설 무효"
+      }
+    ],
+    "risks": [
+      "NVIDIA 10-Q 지연 가능성은 보도 단계이며 회사의 최종 제출 여부와 설명이 확인되기 전까지 불확실성이 크다. 확인되지 않은 이유를 회계 문제로 단정하면 안 된다.",
+      "금리 하락에도 AI·반도체가 급락했다. 10년물 5.00% 하회만으로 성장주 매도를 끝났다고 판단하면 신뢰 프리미엄 축소의 두 번째 파동에 노출된다.",
+      "공식 전체 시장 폭 데이터가 없어 방어주 강세가 광범위한 내부 개선인지 확인되지 않았다. 월요일 첫 반등은 SOXX·QQQ·VIX를 함께 확인해야 한다."
+    ],
+    "bottomLine": "고용 쇼크로 금리는 내려갔지만 AI 신뢰 쇼크가 더 셌다. 월요일 SOXX $140.28 회복·QQQ $663.90 회복·VIX 20 하회 중 최소 두 가지가 나오기 전까지 기술주 낙폭 매수보다 방어와 현금을 우선한다.",
+    "sources": [
+      {
+        "label": "Stock market news for Dec. 4, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "Wall Street ends sharply lower as AI concerns return",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+      },
+      {
+        "label": "Employment Situation — November 2026",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/empsit.htm"
+      },
+      {
+        "label": "Surveys of Consumers",
+        "publisher": "University of Michigan",
+        "url": "https://data.sca.isr.umich.edu/"
+      },
+      {
+        "label": "S&P 500 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "Nasdaq 100 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "SOXX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "VIX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. Dollar Index historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. 2-year Treasury quote",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "U.S. 10-year Treasury quote",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "ETF and equity historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "SentinelOne Q3 FY2027 results",
+        "publisher": "SentinelOne Investor Relations",
+        "url": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+      },
+      {
+        "label": "Docusign Q3 FY2027 results",
+        "publisher": "Docusign Investor Relations",
+        "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx"
+      },
+      {
+        "label": "UiPath Q3 FY2027 results",
+        "publisher": "UiPath Investor Relations",
+        "url": "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results"
+      },
+      {
+        "label": "2026 economic indicator release schedule",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      },
+      {
+        "label": "December 2026 Federal Reserve calendar",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "label": "FOMC meeting calendars",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "Treasury auction schedule",
+        "publisher": "TreasuryDirect",
+        "url": "https://treasurydirect.gov/auctions/when-auctions-happen/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-premarket",
     "date": "2026.12.04 FRI",
     "type": "premarket",
