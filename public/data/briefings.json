@@ -1,5 +1,458 @@
 [
   {
+    "id": "2026-12-04-premarket",
+    "date": "2026.12.04 FRI",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-04T07:38:31-06:00",
+    "readMinutes": 7,
+    "title": "고용 쇼크가 금리를 눌렀지만 AI 매도는 못 멈췄다",
+    "dek": "사실: 07:34 CT 기준 11월 비농업 고용은 6,000명 감소했고 실업률은 4.0%로 내려갔다. 2년물은 4.798%, 10년물은 5.028%로 급락했지만 Nasdaq 100 선물은 -1.70%, SOXX는 장전 -4.00%였다. 해석: 약한 고용이 만든 금리 완화보다 OpenAI 성장 우려가 촉발한 AI·반도체 디레이팅이 더 강하다.",
+    "stance": "방어적 · 금리 하락만 보고 기술주 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "09:00 CT 소비심리 소화 후 SPY $729.69–$737.43, QQQ $654.83–$672.66 장전 범위 안에서 기술주 약세와 방어주 강세가 병존"
+      },
+      {
+        "label": "상방",
+        "probability": 30,
+        "tone": "positive",
+        "condition": "10년물 5.00% 하회가 유지되고 QQQ $672.66 회복, SOXX $141.76 돌파, VIX 20 하회가 함께 확인"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $654.83와 SOXX $139.10이 이탈하고 VIX가 장전 고점 21.53을 돌파"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,371.25",
+        "change": "-0.60% · 07:24 CT",
+        "tone": "negative",
+        "series": [
+          7371.75,
+          7370.25,
+          7375,
+          7373.25,
+          7369.25,
+          7371.5,
+          7372.25,
+          7371.25
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "27,187.25",
+        "change": "-1.70% · 07:24 CT",
+        "tone": "negative",
+        "series": [
+          27183.25,
+          27189.75,
+          27225.5,
+          27218.25,
+          27186.75,
+          27195,
+          27189,
+          27187.25
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "51,290",
+        "change": "+0.10% · 07:24 CT",
+        "tone": "positive",
+        "series": [
+          51275,
+          51243,
+          51286,
+          51278,
+          51276,
+          51282,
+          51293,
+          51290
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$736.72",
+        "change": "-0.33% · 07:34 CT",
+        "tone": "negative",
+        "series": [
+          734.78,
+          735.03,
+          735.01,
+          735.13,
+          734.7,
+          736.29,
+          736.4,
+          736.72
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$663.40",
+        "change": "-1.30% · 07:34 CT",
+        "tone": "negative",
+        "series": [
+          661.05,
+          661.17,
+          661.03,
+          661.33,
+          661.54,
+          663.01,
+          663,
+          663.4
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$276.87",
+        "change": "+0.06% · 07:34 CT",
+        "tone": "neutral",
+        "series": [
+          275.61,
+          275.65,
+          275.67,
+          275.77,
+          275.66,
+          276.66,
+          276.62,
+          276.87
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.798%",
+        "change": "-6.4bp · 07:34 CT",
+        "tone": "positive",
+        "series": [
+          4.894,
+          4.862,
+          4.798
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.028%",
+        "change": "-4.8bp · 07:34 CT",
+        "tone": "warning",
+        "series": [
+          5.109,
+          5.076,
+          5.028
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.176",
+        "change": "+0.13% · 07:24 CT",
+        "tone": "warning",
+        "series": [
+          105.209,
+          105.194,
+          105.211,
+          105.207,
+          105.201,
+          105.183,
+          105.189,
+          105.176
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "19.94",
+        "change": "+8.02% · 07:19 CT",
+        "tone": "warning",
+        "series": [
+          20.06,
+          20.08,
+          20.05,
+          20.05,
+          20.11,
+          19.95,
+          19.97,
+          19.94
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$82.27",
+        "change": "-2.48% · 07:24 CT",
+        "tone": "negative",
+        "series": [
+          82.43,
+          82.42,
+          82.49,
+          82.41,
+          82.23,
+          82.34,
+          82.35,
+          82.27
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "고용 쇼크",
+        "title": "11월 고용은 -6천명, 이전 두 달도 합계 7.8만명 하향됐다",
+        "detail": "사실: BLS 시계열에서 총 비농업 고용은 10월 159,215천명에서 11월 159,209천명으로 6천명 감소했다. 9월 증가분은 3천명, 10월은 14.4만명으로 수정돼 이전 발표치 대비 합계 7.8만명 줄었다. 실업률은 4.0%, 시간당 임금은 $38.10으로 전월 대비 약 0.2%, 전년 대비 약 3.0% 올랐다. 해석: 헤드라인과 하향 수정은 연준 긴축 부담을 낮추지만, 참가율도 61.8%로 내려가 실업률 하락만으로 노동시장이 강하다고 볼 수 없다.",
+        "impact": "2Y↓ · 10Y↓ · 경기민감 경계",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "AI 디레이팅",
+        "title": "금리 급락에도 Nasdaq 선물과 반도체는 더 약하다",
+        "detail": "사실: 07:34 CT 부근 Nasdaq 100 선물은 -1.70%, QQQ는 -1.30%, SOXX는 -4.00%인 반면 Dow 선물은 +0.10%, IWM은 +0.06%였다. Reuters는 OpenAI의 내부 4분기 매출 목표 미달 보도가 AI 투자수익 우려를 되살렸다고 전했다. 해석: 오늘은 금리 민감도보다 AI 매출 가시성과 포지션 쏠림 해소가 가격을 지배하는 회전장이다.",
+        "impact": "SOXX/QQQ↓ · Dow/IWM 상대강도",
+        "tone": "negative"
+      },
+      {
+        "rank": 3,
+        "label": "실적 분화",
+        "title": "보안·문서 소프트웨어는 실적이 방어하고 자동화는 가이던스가 압박한다",
+        "detail": "사실: SentinelOne은 매출 22% 성장과 연간 전망 상향·3억달러 자사주 매입을 발표했고 장전 +11.54%, Docusign은 매출·ARR·마진 전망을 높인 뒤 +8.42%였다. 반면 UiPath는 장전 -9.87%였다. 해석: 소프트웨어 전체 베타보다 실적과 가이던스가 검증된 종목만 살아남는 장이다. 장전 전체 시장 폭은 신뢰 가능한 공식 집계가 없어 데이터 없음이다.",
+        "impact": "S/DOCU↑ · PATH↓",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "11월 미국 고용보고서",
+        "detail": "비농업 고용 -6천명, 실업률 4.0%, 시간당 임금 $38.10. 발표 직후 2년물 4.798%, 10년물 5.028%로 하락했다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "장전 저점 SPY $729.69, QQQ $654.83, SOXX $139.10 방어와 금융·헬스케어·필수소비재 상대강도의 실제 거래량을 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "미시간대 12월 소비심리 예비치",
+        "detail": "시장 예상 53.0 부근 대비 결과와 1년·장기 기대인플레이션을 함께 본다. 고용 충격 뒤 금리의 두 번째 방향 결정 이벤트다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "QQQ·SOXX의 장전 저점 방어, VIX 20 하회, 방어주 우위가 종가까지 이어지는지 확인한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "장 마감 후",
+        "title": "주요 대형주 실적",
+        "detail": "확인된 대형주 핵심 실적 일정 데이터 없음. 전일 발표한 S·DOCU·PATH의 갭 유지가 실적 반응의 핵심이다.",
+        "importance": "low"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-4.00% 장전",
+        "tone": "negative",
+        "driver": "OpenAI 성장 우려와 AI 투자수익 재평가"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-2.23% 장전",
+        "tone": "negative",
+        "driver": "반도체·AI 대형주 매도 집중"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+1.22% 장전",
+        "tone": "positive",
+        "driver": "고용 둔화와 기술주 회피 속 방어 수요"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+1.11% 장전",
+        "tone": "positive",
+        "driver": "경기·고용 불확실성에 방어주 선호"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+1.08% 장전",
+        "tone": "positive",
+        "driver": "전일 급락 뒤 반등; 금리 하락 지속 시 은행 마진 부담 재확인 필요"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+0.74% 장전",
+        "tone": "positive",
+        "driver": "국채금리 하락의 직접 수혜"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.19% 장전",
+        "tone": "neutral",
+        "driver": "주식 상대강도와 WTI -2.48%가 충돌"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-0.17% 장전",
+        "tone": "neutral",
+        "driver": "약한 고용과 Dow 상대강도가 상쇄"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "사실: 07:34 CT 장전 $144.17, -4.25%; OpenAI 성장 우려와 전일 청문회 후속 부담이 겹쳤다.",
+        "trigger": "$145.35 장전 고가 회복과 SOXX $141.76 돌파가 동시에 확인",
+        "invalidation": "$142.27 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "S",
+        "name": "SentinelOne",
+        "stance": "constructive",
+        "thesis": "사실: 매출 22% 성장, FY2027 전망 상향, 3억달러 자사주 매입 발표 뒤 장전 $29.65, +11.54%다.",
+        "trigger": "$30.48 장전 고가 돌파 뒤 첫 30분 $30 위 유지",
+        "invalidation": "$29.06 장전 저가 이탈 시 실적 갭 유지 가설 무효"
+      },
+      {
+        "ticker": "DOCU",
+        "name": "Docusign",
+        "stance": "constructive",
+        "thesis": "사실: FY2027 매출·ARR·영업마진 전망 상향 뒤 장전 $83.18, +8.42%다.",
+        "trigger": "$83.80 장전 고가 돌파와 거래량 유지",
+        "invalidation": "$78.60 장전 저가 이탈 시 가이던스 재평가 가설 무효"
+      },
+      {
+        "ticker": "PATH",
+        "name": "UiPath",
+        "stance": "caution",
+        "thesis": "사실: 분기 발표 뒤 장전 $10.28, -9.87%로 소프트웨어 내 약세가 두드러진다.",
+        "trigger": "$10.40 장전 고가 회복 뒤 DOCU·S 강세와 동조",
+        "invalidation": "$9.93 장전 저가 이탈 시 갭 반등 가설 무효"
+      }
+    ],
+    "risks": [
+      "고용 -6천명과 이전 두 달 7.8만명 하향 수정은 단순한 금리 호재가 아니라 기업 매출·이익의 경기 둔화 신호로 재해석될 수 있다.",
+      "AI 관련 매도는 금리 하락에도 지속되고 있어 QQQ·SOXX의 첫 반등을 기계적으로 매수하면 쏠림 해소의 두 번째 파동에 맞을 수 있다.",
+      "장전 유동성은 얕고 공식 전체 시장 폭 데이터가 없다. ETF와 소수 대형주의 장전 등락을 정규장 전반의 확산으로 오인하면 안 된다."
+    ],
+    "bottomLine": "고용 쇼크로 금리는 내려갔지만 AI 매도는 멈추지 않았다. QQQ $672.66 회복·SOXX $141.76 돌파·10년물 5.00% 하회 중 최소 두 가지가 확인되기 전까지 기술주 반등 추격보다 방어와 현금을 우선한다.",
+    "sources": [
+      {
+        "label": "Employment Situation Summary — November 2026",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "label": "BLS total nonfarm payroll series",
+        "publisher": "U.S. Bureau of Labor Statistics API",
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001?startyear=2026&endyear=2026"
+      },
+      {
+        "label": "BLS unemployment rate series",
+        "publisher": "U.S. Bureau of Labor Statistics API",
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2026&endyear=2026"
+      },
+      {
+        "label": "BLS average hourly earnings series",
+        "publisher": "U.S. Bureau of Labor Statistics API",
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000003?startyear=2025&endyear=2026"
+      },
+      {
+        "label": "Nasdaq futures slide as OpenAI report rekindles AI concerns",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+      },
+      {
+        "label": "E-mini S&P 500 Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES=F/"
+      },
+      {
+        "label": "Nasdaq 100 Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NQ=F/"
+      },
+      {
+        "label": "SPY premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SPY/"
+      },
+      {
+        "label": "QQQ premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/QQQ/"
+      },
+      {
+        "label": "IWM premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/IWM/"
+      },
+      {
+        "label": "VIX Volatility Index",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EVIX/"
+      },
+      {
+        "label": "ICE U.S. Dollar Index",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+      },
+      {
+        "label": "WTI Crude Oil Futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL=F/"
+      },
+      {
+        "label": "Real-time U.S. 2-year Treasury quote",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "Real-time U.S. 10-year Treasury quote",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "Premarket movers — Dec. 4, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+      },
+      {
+        "label": "SentinelOne Q3 FY2027 Results",
+        "publisher": "SentinelOne Investor Relations",
+        "url": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+      },
+      {
+        "label": "Docusign Q3 FY2027 Results",
+        "publisher": "Docusign Investor Relations",
+        "url": "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx"
+      },
+      {
+        "label": "UiPath Q3 FY2027 Results",
+        "publisher": "UiPath Investor Relations",
+        "url": "https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-close",
     "date": "2026.12.03 THU",
     "type": "close",
