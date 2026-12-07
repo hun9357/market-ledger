@@ -1,5 +1,385 @@
 [
   {
+    "id": "2026-12-07-close",
+    "date": "2026.12.07 MON",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-07T16:16:55-06:00",
+    "readMinutes": 7,
+    "title": "AI 신뢰 균열이 이틀째 번졌다 — 반도체·Tesla가 Nasdaq을 압박",
+    "dek": "사실: S&P 500은 7,222.54(-1.02%), Nasdaq 100은 26,454.18(-1.64%), SOXX는 $131.86(-4.17%)에 마감했고 VIX는 23.26(+7.34%)로 올랐다. 2년물은 4.796%, 10년물은 5.000%로 소폭 하락했다. 해석: 금리 완화보다 NVIDIA 공시 통제 우려, Tesla의 SpaceX 합병 협상 종료, AI·메모리 종목의 연쇄 매도가 위험 프리미엄을 더 크게 밀어 올렸다.",
+    "stance": "방어적 · 반도체 저점 확인 전 낙폭매수 금지",
+    "stanceTone": "negative",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "다음 장 QQQ $641.28–$648.66, SOXX $129.72–$132.95 범위에서 변동성이 이어지고 XLV·XLP가 기술주 대비 상대강도를 유지"
+      },
+      {
+        "label": "상방",
+        "probability": 20,
+        "tone": "positive",
+        "condition": "QQQ $648.66과 SOXX $132.95를 회복하고 VIX가 21.33 아래로 내려가며 NVDA가 $132.46 위에 안착"
+      },
+      {
+        "label": "하방",
+        "probability": 30,
+        "tone": "negative",
+        "condition": "QQQ $641.28과 SOXX $129.72가 이탈하고 VIX가 24.71을 돌파하며 NVDA가 $126.54 아래로 하락"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,222.54",
+        "change": "-1.02%",
+        "tone": "negative",
+        "series": [
+          100,
+          99.57,
+          98.22,
+          98.98
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "26,454.18",
+        "change": "-1.64%",
+        "tone": "negative",
+        "series": [
+          100,
+          100.26,
+          99.16,
+          99.58
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$131.86",
+        "change": "-4.17%",
+        "tone": "negative",
+        "series": [
+          100,
+          100.59,
+          98.14,
+          99.76
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.796%",
+        "change": "-1.0bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.806,
+          4.796
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.000%",
+        "change": "-2.2bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          5.022,
+          5
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.643",
+        "change": "-0.24%",
+        "tone": "positive",
+        "series": [
+          100,
+          99.76
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "23.26",
+        "change": "+7.34%",
+        "tone": "warning",
+        "series": [
+          100,
+          114.03,
+          98.43,
+          107.34
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "신뢰 가능한 공식 종가 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "반도체 투매와 Tesla 급락이 성장주 매도를 이끌었다",
+        "detail": "사실: S&P 500 -1.02%, Nasdaq 100 -1.64%, SOXX -4.17%로 기술주 낙폭이 컸다. NVDA는 -5.72%, TSLA는 -10.36%, SNDK는 -11.35%, MU는 -6.73%였고 커뮤니케이션 XLC(+1.74%)만 뚜렷한 방어력을 보였다. 공식 전체 시장 폭은 확인하지 못해 데이터 없음으로 처리한다.",
+        "impact": "SOXX/NDX↓ · VIX↑ · XLC 상대강도",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "금리 하락보다 AI 공시·기업 고유 악재가 더 강했다",
+        "detail": "사실: NVIDIA는 10-Q 지연 통지에서 재무보고 내부통제의 중대한 약점과 관련 조사를 공개했고, Tesla와 SpaceX는 가치평가 등 조건에 합의하지 못해 합병 협상을 끝냈다. 2년물은 4.796%, 10년물은 5.000%로 내려왔지만 성장주는 반등하지 못했다. 해석: 할인율보다 AI 투자 회수와 공시 신뢰, 기업 고유 이벤트의 위험 프리미엄이 가격을 지배했다.",
+        "impact": "금리↓에도 NVDA/TSLA/SOXX↓",
+        "tone": "negative"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "FOMC 첫날, 반도체 저점과 VIX 24.71이 첫 판정대다",
+        "detail": "사실: 12월 8일 FOMC 이틀 회의가 시작되고 Toll Brothers는 07:30 CT에 실적 컨퍼런스콜을 예고했다. 해석: QQQ $648.66·SOXX $132.95 회복과 VIX 21.33 하회 중 최소 두 가지가 확인돼야 반등의 질을 인정한다. QQQ $641.28·SOXX $129.72 이탈과 VIX 24.71 돌파가 겹치면 매도 연장 신호다.",
+        "impact": "QQQ · SOXX · VIX · TOL",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "장전부터 약했던 NVDA·TSLA가 반등에 실패하면서 Nasdaq 100과 SOXX가 종일 음의 영역에 머물렀다.",
+        "importance": "high"
+      },
+      {
+        "time": "12:00 CT",
+        "title": "미국 3년물 국채 입찰",
+        "detail": "5.8백억달러 입찰의 응찰률은 2.74배로 최근 10회 평균 2.62배를 웃돌았고, 국채 수요를 지지했다.",
+        "importance": "medium"
+      },
+      {
+        "time": "14:00 CT",
+        "title": "연준 10월 소비자신용",
+        "detail": "소비자신용은 계절조정 연율 1.4% 증가했고 회전신용은 2.6% 감소, 비회전신용은 2.8% 증가했다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 -1.02%, Nasdaq 100 -1.64%, SOXX -4.17%; VIX는 23.26, NVDA는 $130.87, TSLA는 $368.12에 마감했다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 07:30 CT",
+        "title": "Toll Brothers 실적 컨퍼런스콜",
+        "detail": "회사는 FY2026 4분기 실적 발표 뒤 경영진 컨퍼런스콜을 예고했다. 수주·마진·2027 회계연도 전망을 확인한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "다음 장",
+        "title": "FOMC 회의 첫날",
+        "detail": "12월 8–9일 회의가 시작된다. 정책 결정은 9일 13:00 CT, 기자회견은 13:30 CT로 예정돼 있다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+1.74%",
+        "tone": "positive",
+        "driver": "대형 플랫폼의 독립적 상대강도"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.02%",
+        "tone": "positive",
+        "driver": "성장주 회피 속 방어 수요"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.18%",
+        "tone": "neutral",
+        "driver": "지수 하락 대비 방어적 상대강도"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-0.35%",
+        "tone": "neutral",
+        "driver": "금리 하락과 위험회피가 상쇄"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "-0.38%",
+        "tone": "neutral",
+        "driver": "국채금리 하락 수혜에도 광범위한 매도"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "-0.56%",
+        "tone": "neutral",
+        "driver": "금리 하락에도 위험회피 수혜 제한"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-0.67%",
+        "tone": "neutral",
+        "driver": "유가 하락과 경기 경계"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "-1.65%",
+        "tone": "negative",
+        "driver": "경기민감주 위험 축소"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-2.18%",
+        "tone": "negative",
+        "driver": "Tesla 급락의 지수 압박"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-2.19%",
+        "tone": "negative",
+        "driver": "경기민감 노출 축소"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-2.23%",
+        "tone": "negative",
+        "driver": "AI·반도체 매도 지속"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-4.17%",
+        "tone": "negative",
+        "driver": "NVDA·MU·SNDK 동반 급락"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "$130.87(-5.72%) 마감. 내부통제의 중대한 약점과 10-Q 지연 통지가 공시 신뢰 위험을 높였다.",
+        "trigger": "$132.46 장중 고가 회복과 SOXX $132.95 돌파가 동시에 확인",
+        "invalidation": "$126.54 장중 저가 이탈 시 단기 바닥 가설 무효"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "stance": "caution",
+        "thesis": "$368.12(-10.36%) 마감. SpaceX와의 합병 협상 종료가 기업 고유 매도를 촉발했다.",
+        "trigger": "$371.60 장중 고가 회복 뒤 QQQ $648.66 상회 동반",
+        "invalidation": "$357.70 장중 저가 이탈 시 갭 반등 가설 무효"
+      },
+      {
+        "ticker": "SNDK",
+        "name": "Sandisk",
+        "stance": "caution",
+        "thesis": "$90.83(-11.35%) 마감해 반도체·메모리 매도의 가장 약한 축이었다.",
+        "trigger": "$93.87 장중 고가 회복과 SOXX $132.95 돌파 동반",
+        "invalidation": "$88.29 장중 저가 이탈 시 단기 바닥 가설 무효"
+      },
+      {
+        "ticker": "TOL",
+        "name": "Toll Brothers",
+        "stance": "watch",
+        "thesis": "$144.64(-0.63%) 마감. 장 마감 후 FY2026 4분기 실적 발표와 다음 날 07:30 CT 컨퍼런스콜이 예정됐다.",
+        "trigger": "실적 반응 뒤 $146.83 장중 고가 회복과 거래량 확인",
+        "invalidation": "$143.44 장중 저가 이탈 시 실적 전 지지 가설 무효"
+      }
+    ],
+    "risks": [
+      "NVIDIA의 내부통제 중대한 약점과 10-Q 지연은 공식 공시다. 다만 과거 재무제표의 실제 오류가 확인됐다고 확대 해석하면 안 되며 조사와 후속 10-Q를 기다려야 한다.",
+      "SOXX가 이틀 연속 급락했어도 VIX는 23.26이고 FOMC가 임박했다. 첫 숏커버를 추세 반전으로 오인하면 $129.72 재이탈에 노출된다.",
+      "공식 전체 시장 폭 데이터가 없고 Toll Brothers 실적 결과는 작성 시점에 확인되지 않았다. 방어 ETF 상대강도나 시간외 초기 체결만으로 시장 내부 개선을 단정하면 안 된다."
+    ],
+    "bottomLine": "금리는 내려왔지만 AI 공시 신뢰와 Tesla 고유 악재가 더 셌다. 다음 장 QQQ $648.66 회복·SOXX $132.95 돌파·VIX 21.33 하회 중 최소 두 가지가 확인되기 전까지 반도체 낙폭매수보다 방어와 현금을 우선한다.",
+    "sources": [
+      {
+        "label": "Stock market news for Dec. 7, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "Stocks settle sharply lower as tech weakness weighs",
+        "publisher": "Barchart",
+        "url": "https://www.barchart.com/story/news/9175615/stocks-settle-sharply-lower-as-tech-weakness-weighs"
+      },
+      {
+        "label": "NASDAQ-100 index history",
+        "publisher": "Nasdaq",
+        "url": "https://indexes.nasdaq.com/Index/History/NDX"
+      },
+      {
+        "label": "S&P 500 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "Nasdaq 100 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "SOXX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "VIX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. Dollar Index historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "ETF and equity historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "NVIDIA Form 12b-25 late filing notification",
+        "publisher": "U.S. SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      },
+      {
+        "label": "Tesla and SpaceX terminate merger talks",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+      },
+      {
+        "label": "Consumer Credit — October 2026",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/releases/g19/current/"
+      },
+      {
+        "label": "December 2026 Federal Reserve calendar",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "label": "Treasury auction results",
+        "publisher": "U.S. Treasury",
+        "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/announcement-results-press-releases/auction-results/"
+      },
+      {
+        "label": "Toll Brothers press releases and earnings schedule",
+        "publisher": "Toll Brothers Investor Relations",
+        "url": "https://investors.tollbrothers.com/news-and-events/press-releases"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-premarket",
     "date": "2026.12.07 MON",
     "type": "premarket",
