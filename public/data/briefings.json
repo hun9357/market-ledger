@@ -1,5 +1,442 @@
 [
   {
+    "id": "2026-12-07-premarket",
+    "date": "2026.12.07 MON",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-07T07:35:00-06:00",
+    "readMinutes": 7,
+    "title": "AI 신뢰 균열이 2차 매도를 불렀다 — 방어주만 버틴다",
+    "dek": "사실: 07:32 CT 부근 S&P 500 선물은 -0.39%, Nasdaq 100 선물은 -1.06%, Dow 선물은 +0.01%였고 QQQ와 SOXX는 각각 직전 정규장 종가 대비 -0.88%, -3.31%였다. 2년물 4.794%, 10년물 5.012%로 금리는 소폭 하락했지만 VIX는 22.61로 상승했다. 해석: 금리 완화보다 NVIDIA 공시 통제 우려와 Tesla 고유 악재가 성장주 위험 프리미엄을 다시 높이는 장이다.",
+    "stance": "방어적 · AI 반등 확인 전 낙폭매수 금지",
+    "stanceTone": "negative",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $647.40–$655.25, SOXX $132.68–$136.32의 장전 범위 안에서 기술주 약세와 XLV·XLP·XLE 상대강도가 병존"
+      },
+      {
+        "label": "상방",
+        "probability": 20,
+        "tone": "positive",
+        "condition": "QQQ $655.25와 SOXX $136.32를 회복하고 VIX가 21.33 아래로 내려가며 10년물이 5.00% 아래에 안착"
+      },
+      {
+        "label": "하방",
+        "probability": 30,
+        "tone": "negative",
+        "condition": "QQQ $647.40과 SOXX $132.68이 이탈하고 VIX가 22.86을 돌파하며 NVDA가 $130.61 아래로 하락"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,276.50",
+        "change": "-0.39% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          7276,
+          7277,
+          7276.5,
+          7274.75,
+          7274.75,
+          7276.25,
+          7275.25,
+          7276.5
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,652.75",
+        "change": "-1.06% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          26651.25,
+          26660.25,
+          26658.5,
+          26640,
+          26641.25,
+          26650.25,
+          26642.5,
+          26652.75
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "50,815",
+        "change": "+0.01% · 07:22 CT",
+        "tone": "neutral",
+        "series": [
+          50812,
+          50820,
+          50806,
+          50802,
+          50806,
+          50809,
+          50813,
+          50815
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$725.21",
+        "change": "-0.31% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          725.56,
+          725.4,
+          725.42,
+          725.32,
+          725.37,
+          725.45,
+          725.22,
+          725.21
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$647.55",
+        "change": "-0.88% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          647.86,
+          647.82,
+          647.91,
+          647.72,
+          647.82,
+          647.74,
+          647.64,
+          647.55
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$275.00",
+        "change": "-0.24% · 07:32 CT",
+        "tone": "neutral",
+        "series": [
+          275,
+          274.98,
+          274.95,
+          275.03,
+          275.07,
+          275.03,
+          274.98,
+          275
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.794%",
+        "change": "-1.2bp · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          4.806,
+          4.794
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.012%",
+        "change": "-1.0bp · 07:32 CT",
+        "tone": "warning",
+        "series": [
+          5.022,
+          5.012
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.649",
+        "change": "-0.27% · 07:22 CT",
+        "tone": "positive",
+        "series": [
+          104.65,
+          104.648,
+          104.651,
+          104.658,
+          104.652,
+          104.652,
+          104.648,
+          104.649
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "22.61",
+        "change": "+3.81% · 07:18 CT",
+        "tone": "warning",
+        "series": [
+          22.61,
+          22.71,
+          22.69,
+          22.69,
+          22.73,
+          22.7,
+          22.64,
+          22.61
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$83.13",
+        "change": "-0.08% · 07:23 CT",
+        "tone": "neutral",
+        "series": [
+          83.31,
+          83.26,
+          83.23,
+          83.18,
+          83.19,
+          83.21,
+          83.14,
+          83.13
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "AI 2차 매도",
+        "title": "금리가 내려도 NVIDIA·반도체 매도는 더 강해졌다",
+        "detail": "사실: 07:32 CT 부근 NVDA는 직전 정규장 종가 대비 -5.36%, SOXX -3.31%, QQQ -0.88%였다. NVIDIA는 10-Q 지연 통지에서 재무보고 내부통제의 중대한 약점과 관련 조사를 공개했으며, 과거 재무제표 자체의 오류가 발생했다고 밝힌 것은 아니다. 해석: 단순 밸류에이션 조정보다 공시 신뢰 리스크가 붙어 있어 첫 반등의 신뢰도는 낮다.",
+        "impact": "NVDA/SOXX/QQQ↓ · VIX↑",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "좁은 방어 회전",
+        "title": "지수는 약하지만 헬스케어·필수소비재·에너지는 버틴다",
+        "detail": "사실: XLV +0.54%, XLP +0.79%, XLE +0.77%, XLF +0.43%인 반면 XLK는 -1.52%, SOXX는 -3.31%였다. Dow 선물도 +0.01%로 Nasdaq 100 선물 -1.06%보다 강했다. 공식 전체 시장 폭은 확인하지 못해 데이터 없음으로 처리한다. 해석: 광범위한 위험선호가 아니라 기술주 집중 매도에 대한 방어 회전이다.",
+        "impact": "XLV/XLP/XLE↑ · XLK/SOXX↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "이벤트 리스크",
+        "title": "오늘 소비자신용·Toll Brothers, 수요일 FOMC가 대기한다",
+        "detail": "사실: 09:00 CT Census 3분기 분기 재무보고서, 12:00 CT 미국 3년물 국채 입찰, 14:00 CT 연준 소비자신용이 예정돼 있고 TOL은 장 마감 후 4분기 및 연간 실적 발표를 예고했다. 연준의 12월 회의는 8–9일이다. 해석: 오늘 반등이 나와도 FOMC 전 포지션 축소와 금리 변동성 때문에 추세 전환으로 단정하기 이르다.",
+        "impact": "2Y/10Y · TOL · 성장주 변동성",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $647.40, SOXX $132.68, NVDA $130.61의 장전 저점 방어와 XLV·XLP 상대강도의 정규장 거래량을 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "Census 2026년 3분기 분기 재무보고서",
+        "detail": "제조·광업·도매·일부 서비스 및 소매기업 재무 상태를 확인한다. 시장 영향은 제한적일 수 있으므로 수치보다 금리 반응을 우선한다.",
+        "importance": "low"
+      },
+      {
+        "time": "12:00 CT",
+        "title": "미국 3년물 국채 입찰",
+        "detail": "낙찰금리와 응찰률이 FOMC 전 단기·중기물 수요를 시험한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "14:00 CT",
+        "title": "연준 10월 소비자신용 G.19",
+        "detail": "가계 신용 증가 속도와 2년물 반응을 확인한다. 연준 공식 12월 달력 기준 발표 시각은 15:00 ET다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT 이후",
+        "title": "Toll Brothers 4분기·FY2026 실적",
+        "detail": "회사 발표 예고 기준 장 마감 후 결과, 다음 날 07:30 CT 컨퍼런스콜이 예정돼 있다.",
+        "importance": "medium"
+      },
+      {
+        "time": "12월 9일 13:00 CT",
+        "title": "FOMC 결정",
+        "detail": "12월 8–9일 이틀 회의 후 정책 결정과 13:30 CT 기자회견이 예정돼 있다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-3.31% 장전",
+        "tone": "negative",
+        "driver": "NVIDIA 내부통제·공시 신뢰 우려의 2차 파급"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-1.52% 장전",
+        "tone": "negative",
+        "driver": "AI 대형주 및 Tesla 매도 집중"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-0.47% 장전",
+        "tone": "neutral",
+        "driver": "경기 둔화 우려와 방어 회전"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+0.04% 장전",
+        "tone": "neutral",
+        "driver": "금리 하락 수혜와 시장 전반 경계가 상쇄"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.43% 장전",
+        "tone": "positive",
+        "driver": "기술주 비중 축소에 따른 상대강도"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+0.54% 장전",
+        "tone": "positive",
+        "driver": "AI·고베타 회피 자금의 방어 이동"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.77% 장전",
+        "tone": "positive",
+        "driver": "WTI 보합권에서도 기술주 대비 상대강도"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+0.79% 장전",
+        "tone": "positive",
+        "driver": "FOMC 전 방어 수요"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT 장전 $131.20, 직전 정규장 종가 대비 -5.36%; 10-Q 지연 통지에서 내부통제의 중대한 약점과 관련 조사를 공개했다.",
+        "trigger": "$136.32 SOXX 장전 고점 돌파와 NVDA $136.51 회복이 동시에 확인",
+        "invalidation": "$130.61 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "stance": "caution",
+        "thesis": "사실: Tesla와 SpaceX가 합병 협상을 종료했다는 발표 뒤 07:32 CT 장전 $375.89, 직전 정규장 종가 대비 -8.60%다.",
+        "trigger": "$380 회복 뒤 QQQ $650 상회와 첫 30분 유지",
+        "invalidation": "$361.69 장전 저가 이탈 시 갭 반등 가설 무효"
+      },
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "stance": "caution",
+        "thesis": "사실: 07:33 CT 장전 $46.55, 직전 정규장 종가 대비 -2.90%; AI 인프라 위험회피에 높은 변동성이 이어진다.",
+        "trigger": "$48.71 장전 고점 돌파와 NVDA $136.51 회복 동반",
+        "invalidation": "$42.73 장전 저가 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "TOL",
+        "name": "Toll Brothers",
+        "stance": "watch",
+        "thesis": "사실: 회사는 오늘 장 마감 후 4분기 및 FY2026 실적 발표, 내일 07:30 CT 컨퍼런스콜을 예고했다. 장전 체결은 희소해 가격 신뢰도가 낮다.",
+        "trigger": "$147.05 전 거래일 고점 돌파 뒤 거래량 확인",
+        "invalidation": "$144.40 전 거래일 저가 이탈 시 실적 전 강세 가설 무효"
+      }
+    ],
+    "risks": [
+      "NVIDIA의 10-Q 지연과 내부통제 중대한 약점은 공식 공시다. 다만 과거 재무제표의 실제 오류가 확인됐다고 확대 해석하면 안 되며 조사와 후속 10-Q를 기다려야 한다.",
+      "QQQ·SOXX·NVDA의 장전 약세가 크고 유동성이 얕다. 첫 15–30분 숏커버를 추세 반전으로 오인하면 재차 저점 이탈에 노출된다.",
+      "공식 장전 전체 시장 폭 데이터가 없고 수요일 FOMC가 임박했다. 방어 ETF의 상대강도만으로 시장 내부가 건강하다고 판단하면 안 된다."
+    ],
+    "bottomLine": "금리가 내려도 NVIDIA 공시 신뢰와 Tesla 고유 악재가 성장주를 다시 누른다. QQQ $655.25 회복·SOXX $136.32 돌파·VIX 21.33 하회 중 최소 두 가지가 확인되기 전까지 기술주 낙폭매수보다 방어와 현금을 우선한다.",
+    "sources": [
+      {
+        "label": "Stock market futures — Dec. 7, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "E-mini S&P 500 Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ES%3DF?range=1d&interval=1m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Nasdaq 100 Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=1d&interval=1m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Dow Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/YM%3DF?range=1d&interval=1m&includePrePost=true&events=history"
+      },
+      {
+        "label": "ETF and equity premarket chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "VIX intraday chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "U.S. Dollar Index intraday chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "WTI Crude Oil Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Real-time U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "NVIDIA Form 12b-25 late filing notification",
+        "publisher": "U.S. SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      },
+      {
+        "label": "Federal Reserve calendar — December 2026",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "label": "Quarterly Financial Report release schedule",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/econ/qfr/release_schedule.html"
+      },
+      {
+        "label": "Upcoming Treasury auctions",
+        "publisher": "U.S. Treasury",
+        "url": "https://www.treasurydirect.gov/auctions/upcoming/"
+      },
+      {
+        "label": "Toll Brothers press releases and earnings schedule",
+        "publisher": "Toll Brothers Investor Relations",
+        "url": "https://investors.tollbrothers.com/news-and-events/press-releases"
+      },
+      {
+        "label": "Tesla and SpaceX terminate merger talks",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-close",
     "date": "2026.12.04 FRI",
     "type": "close",
