@@ -1,5 +1,372 @@
 [
   {
+    "id": "2026-12-08-close",
+    "date": "2026.12.08 TUE",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-08T16:19:51-06:00",
+    "readMinutes": 7,
+    "title": "소프트웨어가 지수를 되살렸지만 반도체·시장 폭은 확인하지 않았다",
+    "dek": "사실: S&P 500은 7,257.08(+0.48%), Nasdaq 100은 26,691.38(+0.90%)에 마감했지만 SOXX는 $130.95(-0.69%)로 하락했다. VIX는 21.83(-6.15%)로 낮아졌고 2년물 4.828%, 10년물 5.022%, 달러지수 104.742는 모두 전일보다 올랐다. 해석: Microsoft·사이버보안 중심의 기술주 숏커버가 지수를 끌어올렸지만 반도체 약세와 Nasdaq 하락 종목 우위 때문에 광범위한 위험선호 전환으로 보기는 이르다.",
+    "stance": "중립적 · FOMC 확인 전 기술주 추격매수 금지",
+    "stanceTone": "neutral",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "FOMC 뒤 QQQ $643.97–$652.18, SOXX $129.68–$133.90 범위에서 변동성이 커지고 소프트웨어 상대강도와 반도체 약세가 공존"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $652.18과 SOXX $133.90을 함께 돌파하고 VIX가 21.40 아래로 내려가며 Nasdaq 상승 종목 수가 하락 종목 수를 상회"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $643.97과 SOXX $129.68이 이탈하고 VIX가 23.66을 돌파하며 10년물이 5.028% 위로 상승"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,257.08",
+        "change": "+0.48%",
+        "tone": "positive",
+        "series": [
+          100,
+          98.53,
+          97.52,
+          97.99
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "26,691.38",
+        "change": "+0.90%",
+        "tone": "positive",
+        "series": [
+          100,
+          97.41,
+          95.81,
+          96.67
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$130.95",
+        "change": "-0.69%",
+        "tone": "negative",
+        "series": [
+          100,
+          93.41,
+          89.52,
+          88.9
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.828%",
+        "change": "+3.2bp · 16:05 CT",
+        "tone": "warning",
+        "series": [
+          4.796,
+          4.828
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.022%",
+        "change": "+1.8bp · 16:05 CT",
+        "tone": "warning",
+        "series": [
+          5.004,
+          5.022
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.742",
+        "change": "+0.10%",
+        "tone": "warning",
+        "series": [
+          100,
+          99.87,
+          99.62,
+          99.72
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "21.83",
+        "change": "-6.15%",
+        "tone": "positive",
+        "series": [
+          100,
+          117.39,
+          126,
+          118.26
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "Nasdaq 2,283↑ / 2,628↓",
+        "change": "하락 우위 1.15:1",
+        "tone": "warning",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "Nasdaq은 반등했지만 반도체와 시장 내부는 뒤처졌다",
+        "detail": "사실: S&P 500 +0.48%, Nasdaq 100 +0.90%로 반등했고 VIX는 21.83으로 6.15% 하락했다. 그러나 SOXX는 0.69% 내렸고 Nasdaq에서는 상승 2,283개보다 하락 2,628개가 많았다. MSFT(+3.99%), CSCO(+5.76%), FTNT(+9.60%)가 기술주 반등을 주도한 반면 NVDA는 0.77% 하락했다.",
+        "impact": "NDX↑ · 소프트웨어↑ · SOXX↓ · 폭 약세",
+        "tone": "neutral"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "낙폭이 컸던 소프트웨어로 자금이 돌아왔지만 금리는 역풍이었다",
+        "detail": "사실: Reuters는 최근 AI 성장 지속성 우려로 매도됐던 기술주에 매수세가 돌아왔고 투자자들이 다음 날 FOMC 결정을 기다렸다고 보도했다. 2년물은 4.828%, 10년물은 5.022%, 달러지수는 104.742로 모두 상승했다. 해석: 이날 상승은 할인율 완화가 아니라 대형 소프트웨어·플랫폼의 선택적 되돌림이었고, 반도체가 동참하지 않아 질은 제한적이었다.",
+        "impact": "MSFT/CSCO/FTNT↑ · 금리/달러↑ · NVDA↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "FOMC·점도표 뒤 QQQ 652.18과 SOXX 133.90의 동시 돌파가 관건이다",
+        "detail": "사실: 연준은 12월 9일 13:00 CT에 정책 결정을 발표하고 13:30 CT에 기자회견을 연다. 해석: QQQ $652.18·SOXX $133.90 돌파와 Nasdaq 시장 폭 개선 중 최소 두 가지가 확인돼야 반등의 확산을 인정한다. QQQ $643.97·SOXX $129.68 이탈과 VIX 23.66 돌파가 겹치면 이번 반등은 실패로 판정한다.",
+        "impact": "FOMC · 점도표 · QQQ · SOXX · VIX",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "전일 급락 뒤 대형 기술주 매수세가 유입됐지만 반도체는 상대적으로 약하게 출발했다.",
+        "importance": "high"
+      },
+      {
+        "time": "12:00 CT",
+        "title": "미국 10년물 국채 입찰",
+        "detail": "10년물 입찰은 4.977%에 낙찰됐고 응찰률은 2.64배였다. 이후 10년물 시장금리는 장 마감 뒤 5.022%로 다시 높아졌다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 +0.48%, Nasdaq 100 +0.90%, SOXX -0.69%; VIX는 21.83, QQQ는 $649.73에 마감했다.",
+        "importance": "high"
+      },
+      {
+        "time": "16:05 CT",
+        "title": "미 국채 수익률 확인",
+        "detail": "2년물 4.828%(+3.2bp), 10년물 5.022%(+1.8bp)로 주식 반등과 금리 상승이 공존했다.",
+        "importance": "medium"
+      },
+      {
+        "time": "다음 장 13:00 CT",
+        "title": "FOMC 정책 결정·경제전망",
+        "detail": "금리 결정과 경제전망·점도표를 확인한다. 예상과 다른 금리 경로 신호가 나오면 성장주 변동성이 확대될 수 있다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 13:30 CT",
+        "title": "FOMC 기자회견",
+        "detail": "정책 경로, 물가와 고용 판단, 2027년 금리 신호를 확인한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+1.69%",
+        "tone": "positive",
+        "driver": "대형 플랫폼 상대강도"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+1.48%",
+        "tone": "positive",
+        "driver": "Microsoft·사이버보안 반등"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.27%",
+        "tone": "positive",
+        "driver": "유가 상승과 경기민감 순환"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.21%",
+        "tone": "positive",
+        "driver": "장기금리 상승이 일부 지지"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-0.08%",
+        "tone": "neutral",
+        "driver": "지수 상승에도 참여 제한"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-0.12%",
+        "tone": "neutral",
+        "driver": "Tesla 약세가 부담"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.13%",
+        "tone": "neutral",
+        "driver": "기술주 순환 속 상대 열위"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "-0.27%",
+        "tone": "neutral",
+        "driver": "국채금리 상승 부담"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.51%",
+        "tone": "negative",
+        "driver": "성장주 반등 속 방어주 이탈"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-0.69%",
+        "tone": "negative",
+        "driver": "NVDA 약세와 AI 신뢰 부담 지속"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "-1.00%",
+        "tone": "negative",
+        "driver": "금리 상승과 방어주 이탈"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "-1.14%",
+        "tone": "negative",
+        "driver": "11개 섹터 중 최약세"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "watch",
+        "thesis": "$476.88(+3.99%) 마감. 대형 소프트웨어 반등의 핵심 축이었지만 FOMC 전 단일 세션 급등이다.",
+        "trigger": "$477.83 장중 고가 돌파와 QQQ $652.18 상회가 동시에 확인",
+        "invalidation": "$460.69 장중 저가 이탈 시 추세 재개 가설 무효"
+      },
+      {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "stance": "watch",
+        "thesis": "$184.56(+9.60%) 마감. 사이버보안 강세를 주도했으나 급등 뒤 변동성 확대 위험이 크다.",
+        "trigger": "$186.37 장중 고가 돌파 뒤 거래량 유지",
+        "invalidation": "$170.00 장중 저가 이탈 시 돌파 지속 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "$129.86(-0.77%) 마감해 기술주 반등에 동참하지 못했고 5거래일 연속 하락했다.",
+        "trigger": "$132.93 장중 고가와 SOXX $133.90 동시 회복",
+        "invalidation": "$128.75 장중 저가 이탈 시 단기 안정화 가설 무효"
+      },
+      {
+        "ticker": "TOL",
+        "name": "Toll Brothers",
+        "stance": "caution",
+        "thesis": "$136.71(-5.48%) 마감. 4분기 순이익 감소를 반영하며 주택건설주 약세를 이끌었다.",
+        "trigger": "$141.57 장중 고가 회복과 10년물 5.00% 하회 동반",
+        "invalidation": "$136.32 장중 저가 이탈 시 실적 충격 소화 가설 무효"
+      }
+    ],
+    "risks": [
+      "FOMC 결정과 점도표가 다음 장 핵심 이벤트다. 발표 전 포지션 확대는 방향뿐 아니라 변동성 재가격 위험까지 감수해야 한다.",
+      "Nasdaq은 올랐지만 하락 종목이 상승 종목보다 많고 SOXX도 하락했다. 대형주 지수 반등을 시장 전체 추세 전환으로 확대 해석하면 안 된다.",
+      "2년물·10년물·달러가 모두 상승했다. 금리와 달러가 추가로 오르면 소프트웨어 숏커버가 빠르게 되돌려질 수 있다."
+    ],
+    "bottomLine": "소프트웨어가 Nasdaq을 되살렸지만 반도체와 시장 폭은 아직 확인하지 않았다. 다음 장은 FOMC 뒤 QQQ $652.18·SOXX $133.90 동시 돌파와 Nasdaq 시장 폭 개선이 나오기 전까지 추격매수보다 현금과 이벤트 대응을 우선한다.",
+    "sources": [
+      {
+        "label": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
+      },
+      {
+        "label": "Stock market news for Dec. 8, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "How major U.S. stock indexes fared Tuesday",
+        "publisher": "Associated Press",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e"
+      },
+      {
+        "label": "S&P 500 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "Nasdaq 100 historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "SOXX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "VIX historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. Dollar Index historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "Sector ETF and equity historical chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "December 2026 Federal Reserve calendar",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "label": "Treasury auction results",
+        "publisher": "U.S. Treasury",
+        "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/announcement-results-press-releases/auction-results/"
+      },
+      {
+        "label": "Toll Brothers FY2026 fourth-quarter results",
+        "publisher": "Toll Brothers Investor Relations",
+        "url": "https://investors.tollbrothers.com/news-and-events/press-releases/2026/12-07-2026-213031019"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-premarket",
     "date": "2026.12.08 TUE",
     "type": "premarket",
