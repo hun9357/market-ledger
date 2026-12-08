@@ -1,5 +1,492 @@
 [
   {
+    "id": "2026-12-08-premarket",
+    "date": "2026.12.08 TUE",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-08T07:34:21-06:00",
+    "readMinutes": 7,
+    "title": "반도체는 반등하지만 금리는 꿈쩍없다 — FOMC 전 추격 금지",
+    "dek": "사실: 07:32 CT 부근 S&P 500 선물은 +0.33%, Nasdaq 100 선물은 +0.57%, Dow 선물은 +0.10%였고 QQQ와 SOXX는 직전 정규장 종가 대비 각각 +0.42%, +1.11%였다. VIX는 22.31(-4.08%)로 내려왔지만 2년물은 4.811%(+1.5bp), 10년물은 5.004%(보합)였다. 해석: 반도체 숏커버는 시작됐지만 금리와 FOMC가 추세 반전을 아직 승인하지 않았다.",
+    "stance": "중립적 방어 · 반도체 반등 확인 전 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $646.72–$650.04, SOXX $133.32–$135.10 장전 범위에서 반도체 반등과 5% 부근 10년물 부담이 병존"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $650.04와 SOXX $135.10을 돌파하고 VIX가 21.91 아래로 내려가며 10년물이 5.00% 아래에 안착"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $646.72와 SOXX $133.32가 이탈하고 VIX가 22.57을 돌파하며 NVDA가 $132.39 아래로 하락"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,254.75",
+        "change": "+0.33% · 07:22 CT",
+        "tone": "positive",
+        "series": [
+          7263,
+          7262.25,
+          7260.75,
+          7261.25,
+          7262.25,
+          7256.25,
+          7255,
+          7254.75
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,641.25",
+        "change": "+0.57% · 07:22 CT",
+        "tone": "positive",
+        "series": [
+          26688,
+          26678.75,
+          26666.75,
+          26676.5,
+          26683.5,
+          26650.25,
+          26645,
+          26641.25
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "50,533",
+        "change": "+0.10% · 07:22 CT",
+        "tone": "neutral",
+        "series": [
+          50566,
+          50561,
+          50565,
+          50567,
+          50575,
+          50554,
+          50533,
+          50533
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$723.05",
+        "change": "+0.27% · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          724.15,
+          724.2,
+          724.3,
+          723.6847,
+          723.73,
+          723.6149,
+          723.34,
+          723.05
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$646.87",
+        "change": "+0.42% · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          648.45,
+          648.65,
+          648.8933,
+          648.0415,
+          647.99,
+          647.71,
+          647.185,
+          646.865
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$271.71",
+        "change": "+0.10% · 07:32 CT",
+        "tone": "neutral",
+        "series": [
+          272.02,
+          272.01,
+          272.13,
+          271.97,
+          271.945,
+          271.92,
+          271.7943,
+          271.71
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.811%",
+        "change": "+1.5bp · 07:30 CT",
+        "tone": "warning",
+        "series": [
+          4.796,
+          4.811
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "5.004%",
+        "change": "보합 · 07:30 CT",
+        "tone": "warning",
+        "series": [
+          5.004,
+          5.004
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.868",
+        "change": "+0.21% · 07:22 CT",
+        "tone": "warning",
+        "series": [
+          104.874,
+          104.851,
+          104.857,
+          104.859,
+          104.86,
+          104.857,
+          104.867,
+          104.868
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "22.31",
+        "change": "-4.08% · 07:17 CT",
+        "tone": "positive",
+        "series": [
+          22.14,
+          22.17,
+          22.22,
+          22.24,
+          22.28,
+          22.21,
+          22.28,
+          22.31
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$82.53",
+        "change": "+1.15% · 07:22 CT",
+        "tone": "warning",
+        "series": [
+          82.42,
+          82.48,
+          82.52,
+          82.49,
+          82.52,
+          82.57,
+          82.57,
+          82.53
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "반도체 반등",
+        "title": "SOXX·NVDA·MU가 반등하지만 전일 급락을 되돌리기엔 부족하다",
+        "detail": "사실: 07:32 CT 부근 SOXX는 +1.11%, NVDA +1.18%, MU +1.51%였고 Nasdaq 100 선물은 +0.57%였다. QQQ는 장전 고점 $650.04에서 $646.87로 밀렸고 공식 전체 시장 폭은 확인하지 못했다. 해석: 위험선호 확산보다 전일 투매 뒤 숏커버 성격이 강해 장전 고점 재돌파가 필요하다.",
+        "impact": "SOXX/NVDA/MU↑ · QQQ 고점 후퇴",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "생산성 서프라이즈",
+        "title": "생산성은 상향, 단위노동비용은 하향 — 그러나 금리는 반응하지 않았다",
+        "detail": "사실: BLS는 3분기 비농업 생산성 증가율을 연율 4.9%로, 단위노동비용을 -2.0%로 수정했다. 07:30 CT 2년물은 4.811%로 전일 대비 1.5bp 올랐고 10년물은 5.004%로 보합이었다. 해석: 물가 친화적 데이터만으로 내일 FOMC의 긴축 경로를 바꾸기 어렵다는 채권시장의 냉정한 판정이다.",
+        "impact": "생산성↑ · ULC↓ · 2Y↑ · 10Y 5%",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "주택 경고",
+        "title": "Toll Brothers의 계약·백로그·마진 둔화가 주택 수요를 압박한다",
+        "detail": "사실: Toll Brothers의 4분기 순계약 가치는 전년 동기 $2.53B에서 $2.11B, 백로그는 $5.49B에서 $4.81B, 주택매출 총마진은 25.5%에서 23.0%로 낮아졌다. TOL은 07:31 CT 장전 $134.61(-6.93%)였다. 해석: 5% 10년물과 높은 모기지 금리가 주택 업종의 실적 리스크로 번지고 있다.",
+        "impact": "TOL↓ · 주택건설주 경계 · 장기금리 민감",
+        "tone": "negative"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "BLS 3분기 생산성·비용 수정치",
+        "detail": "비농업 생산성은 연율 4.9%, 단위노동비용은 -2.0%로 수정됐다. 발표 직후 2년·10년 금리의 지속 반응을 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "Toll Brothers 실적 컨퍼런스콜",
+        "detail": "4분기 계약·백로그·마진 둔화와 FY2027 인도 가이던스 8,500–9,500채에 대한 경영진 설명을 확인한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $646.72, SOXX $133.32, NVDA $132.39의 장전 저점 방어와 첫 30분 거래량을 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "종일",
+        "title": "FOMC 회의 첫날",
+        "detail": "12월 8–9일 이틀 회의가 시작된다. 오늘 정책 발표는 없고 내일 결정 전 포지션 축소와 금리 변동성이 우선이다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "QQQ·SOXX의 장전 고점 회복 여부와 10년물 5.00% 안착 여부로 반등의 질을 판정한다.",
+        "importance": "medium"
+      },
+      {
+        "time": "12월 9일 13:00 CT",
+        "title": "FOMC 결정·경제전망",
+        "detail": "정책 성명과 경제전망 발표 뒤 13:30 CT 기자회견이 예정돼 있다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+1.11% 장전",
+        "tone": "positive",
+        "driver": "전일 급락 뒤 NVDA·MU 중심 숏커버"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+0.50% 장전",
+        "tone": "positive",
+        "driver": "반도체 반등이 대형 기술주를 지지"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.43% 장전",
+        "tone": "positive",
+        "driver": "WTI +1.15% 상승"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+0.41% 장전",
+        "tone": "neutral",
+        "driver": "거래 희소·06:40 CT 마지막 체결로 신뢰도 제한"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.32% 장전",
+        "tone": "neutral",
+        "driver": "높은 장기금리와 지수 반등이 지지"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+0.05% 장전",
+        "tone": "neutral",
+        "driver": "10년물 5%가 금리민감 방어주를 제한"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.19% 장전",
+        "tone": "neutral",
+        "driver": "기술주 반등 속 방어 수요 약화"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.28% 장전",
+        "tone": "negative",
+        "driver": "위험회피 완화와 달러 강세"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "사실: 07:32 CT 장전 $132.42, 직전 정규장 종가 대비 +1.18%; 전일 급락 뒤 반등 중이나 장전 고점에서 후퇴했다.",
+        "trigger": "$134.18 장전 고점과 SOXX $135.10 돌파가 동시에 확인",
+        "invalidation": "$132.39 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron",
+        "stance": "watch",
+        "thesis": "사실: 07:32 CT 장전 $688.37, 직전 정규장 종가 대비 +1.51%; 메모리 반등의 강도를 시험한다.",
+        "trigger": "$698.00 장전 고점 돌파와 SOXX $135.10 상회 동반",
+        "invalidation": "$688.29 장전 저가 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "TOL",
+        "name": "Toll Brothers",
+        "stance": "caution",
+        "thesis": "사실: 07:31 CT 장전 $134.61(-6.93%); 전년 대비 계약 가치·백로그·총마진이 모두 낮아졌다.",
+        "trigger": "$135.90 장전 고점 회복 뒤 컨퍼런스콜에서 FY2027 수요·마진 방어 확인",
+        "invalidation": "$129.90 장전 저가 이탈 시 실적 반등 가설 무효"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT 장전 $361.81(-1.71%)로 지수 반등에 동참하지 못하고 있다.",
+        "trigger": "$365.48 장전 고점과 QQQ $650.04 돌파가 동시에 확인",
+        "invalidation": "$360.51 장전 저가 이탈 시 상대약세 지속 확인"
+      }
+    ],
+    "risks": [
+      "BLS 생산성 4.9%와 단위노동비용 -2.0%는 공식 수정치지만 한 분기 연율 수치다. 이를 구조적 인플레이션 종료나 즉각적 연준 완화로 확대 해석하면 안 된다.",
+      "반도체 장전 반등은 전일 급락 뒤 얕은 유동성에서 발생했다. QQQ $650.04·SOXX $135.10을 거래량과 함께 회복하지 못하면 숏커버가 재매도로 바뀔 수 있다.",
+      "공식 장전 전체 시장 폭은 데이터 없음이고 FOMC 발표는 내일이다. 10년물 5%와 달러 상승이 유지되는 동안 지수선물 상승만으로 위험선호 전환을 단정하면 안 된다."
+    ],
+    "bottomLine": "반도체는 튀었지만 금리는 꿈쩍없다. QQQ $650.04·SOXX $135.10 돌파와 10년물 5.00% 하회 중 최소 두 가지가 확인되기 전까지 숏커버 추격보다 현금과 방어를 우선한다.",
+    "sources": [
+      {
+        "label": "E-mini S&P 500 Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ES%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Nasdaq 100 Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Dow Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/YM%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "SPY intraday and premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "QQQ intraday and premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "IWM intraday and premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "SOXX intraday and premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLK",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLF",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLV",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLP",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLE",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLI",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "Sector ETF intraday data — XLU",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLU?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "VIX intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "U.S. Dollar Index intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "WTI Crude Oil Futures intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "Productivity and Costs — Third Quarter 2026 Revised",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+      },
+      {
+        "label": "FOMC 2025–2026 meeting schedule",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240809a.htm"
+      },
+      {
+        "label": "Toll Brothers FY2026 fourth-quarter results",
+        "publisher": "Toll Brothers Investor Relations",
+        "url": "https://investors.tollbrothers.com/news-and-events/press-releases/2026/12-07-2026-213031019"
+      },
+      {
+        "label": "NVDA premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "MU premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "TOL premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TOL?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "TSLA premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=5m&includePrePost=true&events=history"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-close",
     "date": "2026.12.07 MON",
     "type": "close",
