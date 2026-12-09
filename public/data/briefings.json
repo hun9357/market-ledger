@@ -1,5 +1,431 @@
 [
   {
+    "id": "2026-12-09-close",
+    "date": "2026.12.09 WED",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-09T16:18:21-06:00",
+    "readMinutes": 7,
+    "title": "매파적 인상 충격을 반도체가 되감았다 — 그러나 CPI가 최종 판정한다",
+    "dek": "사실: S&P 500은 7,258.07(+0.01%), Nasdaq 100은 26,852.44(+0.60%), SOXX는 $135.55(+3.51%)에 마감했다.[8][9][10] FOMC는 기준금리를 4.00%–4.25%로 25bp 인상했고 2027년 말 정책금리 중간값을 4.6%로 제시했다.[5][6] 발표 직후 S&P 500은 장중 저점 기준 1% 넘게 밀렸지만 종가에는 낙폭을 되돌렸고, VIX는 20.73(-5.04%)로 마쳤다.[8][15] 해석: 지수의 복원력은 강했지만 MSFT 약세와 다음 날 CPI가 남아 있어 전면적 위험선호보다 반도체 중심의 선택적 강세로 봐야 한다.",
+    "stance": "중립적 강세 · CPI 전 반도체 추격 금지",
+    "stanceTone": "neutral",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "11월 CPI 뒤 QQQ $641.40–$655.39, SOXX $130.10–$135.88 범위에서 변동성이 유지되고 반도체 상대강도와 대형 소프트웨어 약세가 공존"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $655.39와 SOXX $135.88을 함께 돌파하고 VIX가 20.47 아래로 내려가며 Nasdaq 상승 종목 우위가 유지"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $641.40과 SOXX $130.10이 이탈하고 VIX가 23.33을 돌파하거나 CPI가 금리 재상승을 촉발"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,258.07",
+        "change": "+0.01%",
+        "tone": "neutral",
+        "series": [
+          100,
+          98.98,
+          99.45,
+          99.47
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "26,852.44",
+        "change": "+0.60%",
+        "tone": "positive",
+        "series": [
+          100,
+          98.36,
+          99.24,
+          99.84
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$135.55",
+        "change": "+3.51%",
+        "tone": "positive",
+        "series": [
+          100,
+          95.83,
+          95.17,
+          98.51
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.803%",
+        "change": "-2.1bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.824,
+          4.803
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.963%",
+        "change": "-4.5bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          5.008,
+          4.963
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.584",
+        "change": "-0.15%",
+        "tone": "positive",
+        "series": [
+          100,
+          99.75,
+          99.85,
+          99.7
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "20.73",
+        "change": "-5.04%",
+        "tone": "positive",
+        "series": [
+          100,
+          107.34,
+          100.74,
+          95.66
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "Nasdaq 2,981↑ / 1,920↓",
+        "change": "상승 우위 1.55:1",
+        "tone": "positive",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "매파적 FOMC 뒤 급락했지만 반도체와 시장 폭이 종가를 복구했다",
+        "detail": "사실: 연준은 13:00 CT 기준금리를 25bp 올려 4.00%–4.25%로 정했고 표결은 12대0이었다.[5] S&P 500은 장중 7,157.31까지 하락한 뒤 7,258.07(+0.01%), Nasdaq 100은 26,852.44(+0.60%), SOXX는 $135.55(+3.51%)로 마감했다.[8][9][10] Nasdaq에서는 상승 2,981개가 하락 1,920개를 앞섰다.[3]",
+        "impact": "FOMC 25bp↑ · 장중 급락 후 복구 · SOXX↑ · 폭 개선",
+        "tone": "neutral"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "점도표는 매파적이었지만 기자회견·금리 하락과 반도체 강세가 충격을 흡수했다",
+        "detail": "사실: 2027년 말 정책금리 중간값은 4.6%로 9월의 4.1%보다 높아졌고 장기 중립금리 중간값도 3.4%로 3.2%에서 올랐다.[6] 그러나 16:05 CT 2년물은 4.803%(-2.1bp), 10년물은 4.963%(-4.5bp)로 하락했다.[11] NVDA +2.28%·MU +11.11%가 MSFT -3.98%의 부담을 상쇄했다.[19][20][23] 해석: 완화 기대가 아니라 장기금리 하락과 반도체 실적 기대가 지수 하단을 지킨 반등이다.",
+        "impact": "점도표↑ · 2Y/10Y↓ · NVDA/MU↑ · MSFT/TSLA↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "07:30 CT CPI가 오늘의 반도체 돌파를 승인하거나 무효화한다",
+        "detail": "사실: BLS는 11월 CPI와 실질임금을 다음 날 07:30 CT에 발표한다.[14] 해석: CPI 뒤 QQQ $655.39·SOXX $135.88 동시 돌파와 VIX 20.47 하회 중 최소 두 가지가 확인돼야 상승 확산을 인정한다. QQQ $641.40·SOXX $130.10 이탈과 VIX 23.33 돌파가 겹치면 FOMC 후 복구는 실패로 판정한다.",
+        "impact": "CPI · QQQ · SOXX · VIX · 금리",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "장 초반 QQQ는 전일 종가 아래에서 출발했고 FOMC 대기 속 방향성이 제한됐다.",
+        "importance": "medium"
+      },
+      {
+        "time": "13:00 CT",
+        "title": "FOMC 결정·경제전망",
+        "detail": "연준이 기준금리를 4.00%–4.25%로 25bp 인상했고 2027년 말 정책금리 중간값을 4.6%로 제시하자 주가가 급락했다.",
+        "importance": "high"
+      },
+      {
+        "time": "13:30 CT",
+        "title": "FOMC 기자회견",
+        "detail": "기자회견 중 주식은 저점에서 반등했고 국채금리는 종가 기준 하락했다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 +0.01%, Nasdaq 100 +0.60%, SOXX +3.51%; VIX는 20.73으로 마감했다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:15 CT",
+        "title": "Broadcom FY2026 4분기 실적",
+        "detail": "매출 $35.442B(+97% YoY), 비GAAP EPS $3.91, AI 반도체 매출 $22.3B(+245%)와 다음 분기 매출 가이던스 약 $38.7B를 발표했다.[12]",
+        "importance": "high"
+      },
+      {
+        "time": "16:16 CT",
+        "title": "Broadcom·Adobe 시간외 확인",
+        "detail": "AVGO는 $324.67, ADBE는 $196.29에 거래됐다.[22][25] Adobe는 Q4 매출 $6.87B(+11% YoY), 비GAAP EPS $6.38을 발표했고 FY2027 매출 목표를 $27.90B–$28.10B, 연말 ARR 성장률을 약 3%로 제시했다.[24]",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 07:30 CT",
+        "title": "미국 11월 CPI·실질임금",
+        "detail": "FOMC 다음 날 첫 물가 검증이다. 금리·달러·Nasdaq의 동시 반응을 확인한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+3.51%",
+        "tone": "positive",
+        "driver": "MU 급등·NVDA 반등과 AI 실적 기대"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "+1.27%",
+        "tone": "positive",
+        "driver": "11개 섹터 중 최강세"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+1.09%",
+        "tone": "positive",
+        "driver": "시장 폭 개선과 경기민감 순환"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+0.83%",
+        "tone": "positive",
+        "driver": "반도체 강세가 Microsoft 급락을 상쇄"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "+0.30%",
+        "tone": "positive",
+        "driver": "장기금리 하락"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.26%",
+        "tone": "positive",
+        "driver": "경기민감 순환"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "0.00%",
+        "tone": "neutral",
+        "driver": "금리 하락과 위험선호가 상쇄"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-0.30%",
+        "tone": "neutral",
+        "driver": "수익률곡선 평탄화 부담"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "-0.38%",
+        "tone": "neutral",
+        "driver": "대형 플랫폼 참여 제한"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-0.41%",
+        "tone": "negative",
+        "driver": "Tesla -4.30% 부담"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.64%",
+        "tone": "negative",
+        "driver": "반도체로 자금 이동"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.70%",
+        "tone": "negative",
+        "driver": "11개 섹터 중 최약세"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "stance": "watch",
+        "thesis": "$316.37(+1.39%) 마감 후 16:16 CT $324.67. Q4 매출 $35.442B, AI 반도체 매출 $22.3B, 다음 분기 매출 가이던스 약 $38.7B를 발표했다.[12][22]",
+        "trigger": "다음 장 $326.80 시간외 고점 돌파와 SOXX $135.88 상회가 동시에 확인",
+        "invalidation": "$312.00 시간외 저가 이탈 또는 실적 콜에서 AI 가이던스 질 저하가 확인되면 강세 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "$132.82(+2.28%) 마감. FOMC 변동성 속 반도체 지수 상승에 동참했다.[19]",
+        "trigger": "$134.39 장중 고가 돌파와 SOXX $135.88 상회가 동시에 확인",
+        "invalidation": "$128.76 장중 저가 이탈 시 반도체 돌파 지속 가설 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "caution",
+        "thesis": "$739.08(+11.11%) 마감해 반도체 강세를 주도했지만 단일 세션 급등이다.[23]",
+        "trigger": "$739.75 장중 고가 돌파 뒤 거래량 유지",
+        "invalidation": "$664.01 장중 저가 이탈 시 급등 지속 가설 무효"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "caution",
+        "thesis": "$457.89(-3.98%) 마감해 Nasdaq 100 상승에도 대형 소프트웨어 약세를 드러냈다.[20]",
+        "trigger": "$470.88 장중 고가 회복과 QQQ $655.39 상회가 동시에 확인",
+        "invalidation": "$453.55 장중 저가 이탈 시 전일 반등 재개 가설 무효"
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe",
+        "stance": "caution",
+        "thesis": "$208.10(-5.66%) 마감 후 16:16 CT $196.29. Q4 매출은 $6.87B(+11% YoY)였지만 FY2027 매출 목표 $27.90B–$28.10B와 연말 ARR 성장률 약 3%가 공개됐다.[21][24][25]",
+        "trigger": "$211.00 시간외 고점 회복 뒤 공식 가이던스 재평가",
+        "invalidation": "$190.10 시간외 저가 이탈 시 실적 소화 가설 무효"
+      }
+    ],
+    "risks": [
+      "다음 장 07:30 CT CPI가 FOMC 직후 금리 경로를 다시 가격화한다. 발표 전 반도체 추격은 갭 리스크를 감수해야 한다.",
+      "S&P 500은 보합인데 SOXX는 3.51% 올랐고 MSFT·TSLA는 급락했다. 지수 복구를 시장 전체의 균일한 강세로 해석하면 안 된다.",
+      "Broadcom·Adobe 시간외 가격은 정규장 유동성보다 얕고 실적 콜 해석에 따라 바뀔 수 있다. 시간외 틱만으로 다음 장 방향을 확정하면 안 된다."
+    ],
+    "bottomLine": "매파적 인상에도 Nasdaq 100과 SOXX가 장중 급락을 되감은 것은 강하지만, 진짜 돌파 판정은 다음 장 CPI 뒤 QQQ $655.39·SOXX $135.88 동시 상회와 VIX 20.47 하회 중 최소 두 가지가 확인될 때만 내린다.",
+    "sources": [
+      {
+        "label": "[5] December 2026 FOMC statement",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "label": "[6] December 2026 Summary of Economic Projections",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf"
+      },
+      {
+        "label": "[3] U.S. market close, sectors and market breadth",
+        "publisher": "Reuters / StreetInsider",
+        "url": "https://www.streetinsider.com/Market+Check/S%26P+500+finishes+about+flat+after+Fed+raises+rates%2C+flags+more+hikes/27453452.html"
+      },
+      {
+        "label": "[2] Stock market news for Dec. 9, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "[8] S&P 500 daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[9] Nasdaq 100 daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[10] SOXX daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[11] U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[14] December 2026 release schedule",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      },
+      {
+        "label": "[12] Broadcom FY2026 fourth-quarter results",
+        "publisher": "Broadcom / PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+      },
+      {
+        "label": "[13] Adobe FY2026 fourth-quarter results",
+        "publisher": "Adobe Newsroom",
+        "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+      },
+      {
+        "label": "[24] Adobe Q4 FY2026 earnings release PDF",
+        "publisher": "Adobe Investor Relations",
+        "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+      },
+      {
+        "label": "[15] VIX daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[16] U.S. Dollar Index daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[17] QQQ daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[18] U.S. sector ETF daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[19] NVIDIA daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[20] Microsoft daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[21] Adobe daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ADBE?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[22] Broadcom intraday and after-hours data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=5m&events=history&includePrePost=true"
+      },
+      {
+        "label": "[23] Micron daily chart data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=1d&events=history"
+      },
+      {
+        "label": "[25] Adobe intraday and after-hours data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ADBE?range=5d&interval=5m&events=history&includePrePost=true"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-premarket",
     "date": "2026.12.09 WED",
     "type": "premarket",
