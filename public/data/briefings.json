@@ -1,5 +1,567 @@
 [
   {
+    "id": "2026-12-10-premarket",
+    "date": "2026.12.10 THU",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-10T07:37:04-06:00",
+    "readMinutes": 7,
+    "title": "CPI는 식었지만 기술주는 못 웃는다 — 금리·AI 리스크가 반등을 막는다",
+    "dek": "사실: 07:30 CT 발표된 11월 CPI는 전월 대비 -0.1%, 전년 대비 +3.7%, 근원 CPI는 전월 대비 +0.2%, 전년 대비 +2.9%였고 신규 실업수당 청구는 193,000건이었다.[1][3] 07:32 CT QQQ는 -1.08%, SOXX는 -1.67%였으며 07:31 CT 2년물은 4.822%(+4.2bp), 10년물은 4.963%(+2.6bp)였다.[9][14][16] 해석: 물가 둔화만으로는 전날 매파적 FOMC와 AI 인프라 우려를 덮지 못했으며, 개장 후 금리 하락과 반도체 폭 회복이 동반되기 전까지 방어가 우선이다.",
+    "stance": "방어적 중립 · CPI 직후 첫 반등 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "개장 후 QQQ $645.00–$652.37, SOXX $132.32–$135.40 장전 범위에서 등락하고 2년물이 4.80% 위에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $652.37와 SOXX $135.40을 함께 돌파하고 2년물이 4.80% 아래로 하락하며 VIX가 20.97 아래로 내려감"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $645.00과 SOXX $132.32가 이탈하고 VIX가 22.16을 돌파하며 2년물이 4.83% 위로 상승"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,232.50",
+        "change": "-0.40% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          7224,
+          7225.5,
+          7223.5,
+          7224.5,
+          7231.25,
+          7233.75,
+          7232.25,
+          7232.5
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,725.25",
+        "change": "-0.47% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          26651.5,
+          26666.25,
+          26655.75,
+          26671.75,
+          26707.75,
+          26732.5,
+          26725.25,
+          26725.25
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "50,439.00",
+        "change": "-0.64% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          50406,
+          50415,
+          50383,
+          50391,
+          50430,
+          50436,
+          50439,
+          50439
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$718.93",
+        "change": "-0.80% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          720.54,
+          720.68,
+          721.3603,
+          721.67,
+          721.3015,
+          721.6,
+          720,
+          718.9334
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$646.63",
+        "change": "-1.08% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          648.35,
+          648.6121,
+          649.6,
+          650.18,
+          649.7039,
+          650.11,
+          648.42,
+          646.63
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$269.69",
+        "change": "-1.01% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          270.8,
+          270.82,
+          271.06,
+          271.23,
+          271.13,
+          271.38,
+          270.375,
+          269.69
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.822%",
+        "change": "+4.2bp · 07:31 CT",
+        "tone": "negative",
+        "series": [
+          4.78,
+          4.822
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.963%",
+        "change": "+2.6bp · 07:31 CT",
+        "tone": "negative",
+        "series": [
+          4.937,
+          4.963
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "104.849",
+        "change": "+0.23% · 07:23 CT",
+        "tone": "positive",
+        "series": [
+          104.881,
+          104.885,
+          104.876,
+          104.892,
+          104.9,
+          104.883,
+          104.85,
+          104.849
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "21.06",
+        "change": "+1.20% · 07:17 CT",
+        "tone": "positive",
+        "series": [
+          21.22,
+          21.26,
+          21.22,
+          21.25,
+          21.24,
+          21.08,
+          21.06,
+          21.06
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$82.97",
+        "change": "+0.96% · 07:23 CT",
+        "tone": "positive",
+        "series": [
+          82.5,
+          82.42,
+          82.55,
+          82.57,
+          82.78,
+          83.07,
+          82.91,
+          82.97
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "CPI·고용",
+        "title": "물가는 둔화했지만 금리와 기술주는 위험선호를 확인하지 않았다",
+        "detail": "사실: 11월 CPI는 전월 대비 -0.1%·전년 대비 +3.7%, 근원 CPI는 +0.2%·+2.9%였다. 에너지는 전월 대비 4.6% 하락했지만 주거비는 0.4% 올랐다.[1] 신규 실업수당 청구는 193,000건으로 전주 181,000건보다 12,000건 증가했다.[3] 07:31 CT 2년물과 10년물은 각각 4.822%, 4.963%로 상승했다.[9] 해석: 헤드라인 완화는 확인됐지만 서비스·주거비와 전날 FOMC 경로 때문에 즉시 완화 랠리로 연결되지 않았다.",
+        "impact": "CPI↓ · 청구 193K · 2Y/10Y↑ · QQQ↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "기술주 위험회피",
+        "title": "QQQ·SOXX가 CPI 직후 장전 저점으로 밀렸다",
+        "detail": "사실: 07:32 CT SPY -0.80%, QQQ -1.08%, IWM -1.01%였다.[13][14][15] 같은 시각 SOXX는 -1.67%였다.[16] AMD -2.79%와 MU -2.38%로 반도체 내부 약세가 컸다.[34][35] MSFT -0.95%, NVDA -0.76%였고 AI 인프라 관련 CRWV·NBIS·IREN은 약 3%대 하락했다.[36][37][38] 해석: 물가 둔화보다 반도체·AI 자금조달 우려와 매파적 FOMC 소화가 강하며, 지수 반등에는 소수 대형주가 아니라 반도체 폭 회복이 필요하다.",
+        "impact": "QQQ/SOXX↓ · AMD/MU↓ · AI 인프라주↓",
+        "tone": "negative"
+      },
+      {
+        "rank": 3,
+        "label": "실적 분화",
+        "title": "Broadcom은 AI 가이던스로 버티고 Adobe는 2027 성장 우려로 밀린다",
+        "detail": "사실: Broadcom은 Q4 매출 $35.4B(+97% YoY), AI 반도체 매출 $22.3B(+245%)와 Q1 매출 가이던스 약 $38.7B를 발표했고 07:32 CT AVGO는 +1.91%였다.[5][30] Adobe는 Q4 매출 $6.87B(+11%)와 FY2027 매출 목표 $27.90B–$28.10B, 연말 ARR 성장률 약 3%를 제시했고 ADBE는 -6.03%였다.[31][39] 해석: AI 하드웨어 실적은 견조하지만 소프트웨어 성장 둔화가 기술주 전체 멀티플 확장을 막는다.",
+        "impact": "AVGO↑ · ADBE↓ · 하드웨어/소프트웨어 분화",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "미국 11월 CPI·주간 실업수당 청구",
+        "detail": "CPI -0.1% MoM/+3.7% YoY, 근원 +0.2% MoM/+2.9% YoY; 신규 청구 193,000건이 발표됐다.[1][3]",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $645.00·SOXX $132.32 장전 저점 방어와 첫 30분 거래량, 2년물 4.80% 회복 여부를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "NVIDIA 지연 분기보고서·AI 인프라 우려 소화",
+        "detail": "NVIDIA의 지연 분기보고서와 Nscale 데이터센터 건설 지연 보도를 소화한다. 규제·자금조달 관련 추가 헤드라인 확인 전 추격을 금지한다.[8]",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "QQQ·SOXX의 장전 범위 회복 여부와 VIX 22.16 돌파 여부로 CPI 반응의 방향을 판정한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "기술 (XLK)",
+        "move": "-1.29% 장전 · 07:32 CT",
+        "tone": "negative",
+        "driver": "Microsoft·반도체 약세"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-0.35% 장전 · 07:13 CT",
+        "tone": "negative",
+        "driver": "성장주 위험회피"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.53% 장전 · 07:05 CT",
+        "tone": "negative",
+        "driver": "방어주도 약세"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-0.03% 장전 · 07:17 CT",
+        "tone": "neutral",
+        "driver": "WTI 상승에도 ETF 반응 제한"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-0.60% 장전 · 07:32 CT",
+        "tone": "negative",
+        "driver": "금리 상승에도 위험회피 부담"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.44% 장전 · 07:07 CT",
+        "tone": "negative",
+        "driver": "방어 수요 제한"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-0.58% 장전 · 07:10 CT",
+        "tone": "negative",
+        "driver": "지수선물 약세 동행"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "-0.15% 장전 · 07:24 CT",
+        "tone": "negative",
+        "driver": "장전 체결 희박"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "-0.18% 장전 · 07:32 CT",
+        "tone": "negative",
+        "driver": "방어 수요 제한"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "장전 체결 미확인"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "장전 체결 미확인"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-1.67% 장전 · 07:32 CT",
+        "tone": "negative",
+        "driver": "AMD·MU 약세와 AI 인프라 우려"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "stance": "watch",
+        "thesis": "사실: 07:32 CT $322.40(+1.91%). Q4 AI 반도체 매출과 Q1 가이던스가 지지하지만 시장 전체 반도체 폭은 약하다.[5][30]",
+        "trigger": "$326.50 장전 고점 돌파와 QQQ $652.37 회복이 동시에 확인",
+        "invalidation": "$317.61 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT $195.55(-6.03%). FY2027 매출 목표와 약 3% ARR 성장 전망을 소화하며 장전 급락했다.[31][39]",
+        "trigger": "$197.95 장전 고점 돌파와 QQQ $652.37 회복이 동시에 확인",
+        "invalidation": "$194.30 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "사실: 07:33 CT $131.82(-0.76%). 지연 분기보고서와 반도체 위험회피를 함께 소화하는 이벤트 종목이다.[8][32]",
+        "trigger": "$134.70 장전 고점 돌파와 QQQ $652.37 회복이 동시에 확인",
+        "invalidation": "$131.76 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "stance": "caution",
+        "thesis": "사실: 07:33 CT $425.65(-2.79%). SOXX 약세보다 더 크게 밀려 반도체 내부 상대약세다.[16][34]",
+        "trigger": "$434.93 장전 고점 돌파와 QQQ $652.37 회복이 동시에 확인",
+        "invalidation": "$424.74 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "caution",
+        "thesis": "사실: 07:33 CT $453.56(-0.95%). 전일 급락 뒤에도 장전 약세가 이어져 대형 소프트웨어 수요가 약하다.[33]",
+        "trigger": "$456.99 장전 고점 돌파와 QQQ $652.37 회복이 동시에 확인",
+        "invalidation": "$452.90 장전 저가 이탈 시 당일 반등 가설 무효"
+      }
+    ],
+    "risks": [
+      "CPI 헤드라인과 근원은 둔화했지만 주거비는 0.4% 올랐고 2년물은 4.822%로 상승했다. 물가 한 번만 보고 연준 경로 전환을 가정하면 안 된다.",
+      "장전 공식 시장 폭은 데이터 없음이고 일부 섹터 ETF는 체결이 희박하다. 단일 장전 틱을 섹터 전체 수급으로 확대해석하면 안 된다.",
+      "AVGO·ADBE 실적 반응과 AI 인프라주 약세가 엇갈린다. 기술주를 하나의 거래로 묶으면 실적·규제·자금조달 리스크를 놓친다."
+    ],
+    "bottomLine": "CPI는 식었지만 금리와 기술주가 승인하지 않았다. QQQ $652.37·SOXX $135.40 동시 회복과 2년물 4.80% 하회 중 최소 두 가지가 확인되기 전까지 반등 추격보다 장전 저점 이탈 방어를 우선한다.",
+    "sources": [
+      {
+        "label": "[1] November 2026 CPI",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "label": "[3] Weekly unemployment insurance claims",
+        "publisher": "U.S. Department of Labor",
+        "url": "https://www.dol.gov/ui/data.pdf"
+      },
+      {
+        "label": "[4] December 2026 FOMC statement",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "label": "[5] Broadcom FY2026 fourth-quarter results",
+        "publisher": "Broadcom / PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+      },
+      {
+        "label": "[7] U.S. premarket report",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+      },
+      {
+        "label": "[9] U.S. 2-year and 10-year Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[10] E-mini S&P 500 futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ES%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[11] Nasdaq 100 futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[12] Dow futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/YM%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[13] SPY premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[14] QQQ premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[15] IWM premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[16] SOXX premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[17] VIX intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[18] U.S. Dollar Index data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[19] WTI crude futures",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[21] Sector ETF intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[30] AVGO premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[31] ADBE premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ADBE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[32] NVDA premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[33] MSFT premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[34] AMD premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/AMD?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[39] Adobe Q4 FY2026 results",
+        "publisher": "Adobe Investor Relations",
+        "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+      },
+      {
+        "label": "[8] U.S. market live updates",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+      },
+      {
+        "label": "[22] XLY intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[23] XLP intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[24] XLE intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[25] XLF intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[26] XLV intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[27] XLI intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[28] XLB intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLB?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[29] XLU intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLU?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[35] MU premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[36] CRWV premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CRWV?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[37] NBIS premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NBIS?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[38] IREN premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IREN?range=5d&interval=5m&includePrePost=true&events=history"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-close",
     "date": "2026.12.09 WED",
     "type": "close",
