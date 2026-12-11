@@ -1,5 +1,459 @@
 [
   {
+    "id": "2026-12-11-premarket",
+    "date": "2026.12.11 FRI",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-11T07:34:45-06:00",
+    "readMinutes": 7,
+    "title": "급락 뒤 선물은 버티지만 안도는 이르다 — 반도체 반등과 유가 급락이 엇갈린다",
+    "dek": "사실: 07:21 CT S&P 500 선물은 +0.11%, Nasdaq 100 선물은 +0.40%, Dow 선물은 +0.03%였고, 07:31 CT 2년물은 4.734%(-3.7bp), 10년물은 4.903%(-2.6bp)였다.[6][5] 07:32 CT QQQ는 +0.41%, SOXX는 +1.26%였지만 VIX는 25.81에 머물렀고 WTI 1월물은 $77.94(-4.85%)였다.[11][13][30] 해석: 전일 급락 뒤 반도체 중심의 기술적 반등은 시작됐지만 높은 변동성과 원유 급락이 말하는 성장·지정학 재가격을 무시할 단계는 아니다.",
+    "stance": "방어적 중립 · 갭 반등 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $625.07–$637.01, SOXX $126.25–$131.09 장전 범위 안에서 급락을 소화하고 VIX가 25–27에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $637.01과 SOXX $131.09를 함께 돌파하고 VIX가 25 아래로 하락하며 Nasdaq 100 선물이 플러스를 유지"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $625.07과 SOXX $126.25가 이탈하고 VIX가 27.95를 돌파하며 S&P 500 선물이 전일 정산가 7,053 아래로 재진입"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,061.00",
+        "change": "+0.11% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          7056.25,
+          7052.25,
+          7047.75,
+          7047.5,
+          7054.25,
+          7059,
+          7061.25,
+          7061
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,119.75",
+        "change": "+0.40% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          26082.25,
+          26062.25,
+          26043.5,
+          26045.5,
+          26081.75,
+          26111.5,
+          26121.25,
+          26124.75
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "49,198.00",
+        "change": "+0.03% · 07:21 CT",
+        "tone": "neutral",
+        "series": [
+          49180,
+          49153,
+          49124,
+          49113,
+          49156,
+          49185,
+          49199,
+          49200
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$704.65",
+        "change": "+0.16% · 07:31 CT",
+        "tone": "positive",
+        "series": []
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$635.18",
+        "change": "+0.41% · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          634.15,
+          633.67,
+          633.63,
+          634.6,
+          635.25,
+          634.93,
+          635.1,
+          635.18
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$264.27",
+        "change": "+0.05% · 07:30 CT",
+        "tone": "neutral",
+        "series": []
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.734%",
+        "change": "-3.7bp · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          4.771,
+          4.734
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.903%",
+        "change": "-2.6bp · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          4.929,
+          4.903
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.224",
+        "change": "-0.42% · 07:32 CT",
+        "tone": "negative",
+        "series": [
+          105.164,
+          105.142,
+          105.126,
+          105.161,
+          105.187,
+          105.221,
+          105.222,
+          105.224
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "25.81",
+        "change": "-1.60% · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          25.78,
+          25.69,
+          25.79,
+          26.17,
+          26.22,
+          26.03,
+          26.04,
+          25.81
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$77.94",
+        "change": "-4.85% · 07:22 CT",
+        "tone": "negative",
+        "series": [
+          77.81,
+          77.92,
+          78.12,
+          78.17,
+          78.02,
+          77.93,
+          77.85,
+          77.94
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 상승·하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "급락 뒤 반등",
+        "title": "선물과 반도체는 플러스지만 VIX 25대는 스트레스 해소를 승인하지 않았다",
+        "detail": "사실: 07:21 CT S&P 500·Nasdaq 100·Dow 선물은 각각 +0.11%, +0.40%, +0.03%였다.[6] 07:32 CT QQQ는 $635.18(+0.41%), SOXX는 $130.36(+1.26%)였고 VIX는 25.81(-1.60%)였다.[11][13][30] 해석: 가격 반등은 확인됐지만 변동성이 절대 수준에서 높아, 개장 직후 갭 상승보다 장전 고점 돌파와 폭 개선이 필요하다.",
+        "impact": "선물 소폭↑ · QQQ/SOXX↑ · VIX 25.81",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "금리·원유",
+        "title": "국채금리와 원유가 함께 하락해 할인율 완화와 성장 우려가 충돌한다",
+        "detail": "사실: 07:31 CT 2년물은 4.734%(-3.7bp), 10년물은 4.903%(-2.6bp)였고, 07:22 CT WTI 1월물은 $77.94(-4.85%)였다.[5][30] 미 하원의 대이란 군사행동 제한 결의와 이스라엘 정치 변화가 지정학적 위험 프리미엄을 낮췄다는 보도가 나왔다.[9] 해석: 금리 하락은 성장주에 우호적이지만 유가 급락을 순수한 인플레이션 호재로만 읽으면 경기·지정학 재가격을 놓친다.",
+        "impact": "2Y/10Y↓ · WTI↓↓ · 달러↓",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "실적·종목 분화",
+        "title": "Costco 실적은 견조하지만 기술주 내부는 AVGO·NVDA와 MSFT·ADBE가 갈린다",
+        "detail": "사실: Costco는 FY2027 1분기 총매출 $75.767B, 희석 EPS $5.66, 전체 비교매출 +11.0%를 발표했다.[7][8] 07:33 CT AVGO는 +1.30%, NVDA는 +0.81%인 반면 MSFT는 -0.41%, ADBE는 -0.95%였다.[15][14][16] 해석: 지수 반등을 하나의 AI 거래로 취급하지 말고 반도체 상대강도와 소프트웨어 약세를 분리해 본다.",
+        "impact": "COST 실적 견조 · AVGO/NVDA↑ · MSFT/ADBE↓",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $637.01·SOXX $131.09 장전 고점 돌파와 첫 30분 시장 폭, VIX 25 하회 여부를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "연준·AI 자금조달·중동 헤드라인",
+        "detail": "전일 매도 원인이었던 추가 금리인상 경계와 AI 인프라 자금조달 우려, 유가 급락을 만든 이란 관련 정치 변화를 함께 소화한다.[1][2][9]",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "상위권 정규 거시지표",
+        "detail": "BLS 12월 공개 일정 기준 이날 예정된 주요 BLS 발표는 확인되지 않았다. 돌발 정책 헤드라인을 우선 감시한다.[3]",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "QQQ·SOXX의 장전 고점 유지, VIX 25 하회, Nasdaq 시장 폭 개선 여부로 반등의 질을 판정한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "기술 (XLK)",
+        "move": "+0.51% 장전 · 07:20 CT",
+        "tone": "positive",
+        "driver": "반도체 반등이 지지"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "+0.60% 장전 · 07:01 CT",
+        "tone": "positive",
+        "driver": "낙폭 회복"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+0.16% 장전 · 07:18 CT",
+        "tone": "neutral",
+        "driver": "Costco 실적에도 반응 제한"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-2.90% 장전 · 07:30 CT",
+        "tone": "negative",
+        "driver": "WTI 약 5% 급락"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.09% 장전 · 07:13 CT",
+        "tone": "neutral",
+        "driver": "금리 하락과 지수 반등 상쇄"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+0.12% 장전 · 07:29 CT",
+        "tone": "neutral",
+        "driver": "방어 수요 제한"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "최신 장전 체결 시각이 오래돼 유효 가격 미확인"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "장전 단일 체결로 방향 확인 불가"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+0.68% 장전 · 07:31 CT",
+        "tone": "positive",
+        "driver": "국채금리 하락"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "최신 장전 체결 시각이 오래돼 유효 가격 미확인"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "데이터 없음",
+        "tone": "neutral",
+        "driver": "당일 유효 장전 체결 미확인"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+1.26% 장전 · 07:32 CT",
+        "tone": "positive",
+        "driver": "전일 급락 뒤 NVDA·AVGO 반등"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "사실: 07:33 CT $126.59(+0.81%). 전일 급락 뒤 반등했지만 장전 범위가 넓다.[14]",
+        "trigger": "$127.20 장전 고점 돌파와 SOXX $131.09 상회가 동시에 확인",
+        "invalidation": "$123.66 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "stance": "watch",
+        "thesis": "사실: 07:33 CT $326.86(+1.30%). 반도체 반등에서 NVDA보다 강한 장전 흐름이다.[15]",
+        "trigger": "$328.50 장전 고점 돌파와 QQQ $637.01 상회가 동시에 확인",
+        "invalidation": "$316.38 장전 저가 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT $439.80(-0.41%). 지수 반등에도 음수여서 대형 소프트웨어 상대약세다.[16]",
+        "trigger": "$441.80 장전 고점 돌파와 QQQ $637.01 회복이 동시에 확인",
+        "invalidation": "$436.03 장전 저가 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco",
+        "stance": "watch",
+        "thesis": "사실: 07:27 CT $1,069.50(+0.30%). FY2027 1분기 총매출 $75.767B와 희석 EPS $5.66을 소화 중이다.[7][17]",
+        "trigger": "$1,073.50 장전 고점 돌파와 XLP 플러스 유지가 동시에 확인",
+        "invalidation": "$1,062.18 장전 저가 이탈 시 실적 반등 가설 무효"
+      },
+      {
+        "ticker": "ADBE",
+        "name": "Adobe",
+        "stance": "caution",
+        "thesis": "사실: 07:32 CT $202.08(-0.95%). 전일 하락 뒤에도 소프트웨어 약세가 이어진다.[18]",
+        "trigger": "$202.75 장전 고점 돌파와 QQQ $637.01 회복이 동시에 확인",
+        "invalidation": "$200.75 장전 저가 이탈 시 당일 안정 가설 무효"
+      }
+    ],
+    "risks": [
+      "VIX는 전일 대비 하락했지만 25.81이다.[30] 지수선물의 소폭 플러스만으로 전일 디레버리징 종료를 선언하면 안 된다.",
+      "WTI 1월물이 $77.94로 4.85% 급락했다.[30] 에너지 비용 완화와 지정학적 위험 프리미엄 축소는 호재지만, XLE 약세와 성장 우려를 함께 반영해야 한다.",
+      "장전 공식 시장 폭은 데이터 없음이며 일부 섹터 ETF는 유효 체결이 없다. QQQ·SOXX 몇 개 틱을 시장 전체 수급으로 확대해석하면 안 된다."
+    ],
+    "bottomLine": "급락 뒤 반도체 반등은 나왔지만 VIX 25.81가 아직 허락하지 않았다. QQQ $637.01·SOXX $131.09 동시 돌파와 VIX 25 하회 중 최소 두 가지가 확인되기 전까지 갭 상승 추격보다 장전 저점 방어를 우선한다.",
+    "sources": [
+      {
+        "label": "[1] U.S. premarket report",
+        "publisher": "Reuters / U.S. News",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff"
+      },
+      {
+        "label": "[2] U.S. stock market live updates",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+      },
+      {
+        "label": "[3] December 2026 release schedule",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      },
+      {
+        "label": "[5] U.S. Treasury quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[6] U.S. index futures quotes",
+        "publisher": "CNBC",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=@SP.1%7C@ND.1%7C@DJ.1&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[7] Costco FY2027 first-quarter results",
+        "publisher": "Costco Wholesale",
+        "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
+      },
+      {
+        "label": "[8] Costco earnings release exhibit",
+        "publisher": "U.S. SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+      },
+      {
+        "label": "[9] Oil market report",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+      },
+      {
+        "label": "[10] SPY intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[11] QQQ intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[12] IWM intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[13] SOXX intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[14] NVIDIA intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[15] Broadcom intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[16] Microsoft intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[17] Costco intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/COST?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[18] Adobe intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ADBE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[30] Dollar, VIX and WTI quotes",
+        "publisher": "CNBC",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.DXY%7C.VIX%7C@CL.1&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-close",
     "date": "2026.12.10 THU",
     "type": "close",
