@@ -1,5 +1,437 @@
 [
   {
+    "id": "2026-12-11-close",
+    "date": "2026.12.11 FRI",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-11T16:19:58-06:00",
+    "readMinutes": 7,
+    "title": "반도체는 급반등했지만 시장 전체는 아직 아니다 — 유가 급락과 매파 연준이 반등의 질을 갈랐다",
+    "dek": "사실: S&P 500은 7,066.17(+0.28%), Nasdaq 100은 26,312.846(+1.28%), SOXX는 $133.75(+3.89%)에 마감했고 VIX는 23.25(-11.36%)로 내려왔다.[5] 그러나 Dow는 -0.31%, IWM은 -0.34%였고 Nasdaq 시장 폭도 상승 2,517개·하락 2,375개로 1.06대1에 그쳤다.[1][15] 해석: 전일 급락의 기계적 반등은 확인됐지만 반도체·대형 플랫폼에 편중됐고, 장 후반 상승폭 축소와 매파적 연준 발언 때문에 전면적 위험선호 복귀로 판정할 수 없다.",
+    "stance": "중립적 방어 · 반도체 강세 추격보다 폭 확인",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $632.34–$644.48, SOXX $128.76–$134.69 범위에서 급락과 반등을 소화하고 VIX가 22.68–27.95 안에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $644.48과 SOXX $134.69를 함께 돌파하고 VIX가 22.68 아래로 하락하며 Nasdaq 상승 종목 우위가 확대"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $632.34와 SOXX $128.76이 함께 이탈하고 VIX가 27.95를 돌파하며 Nasdaq 시장 폭이 하락 우위로 전환"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,066.17",
+        "change": "+0.28%",
+        "tone": "positive",
+        "series": [
+          7035.73,
+          7066.17
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "26,312.846",
+        "change": "+1.28%",
+        "tone": "positive",
+        "series": [
+          26015.508,
+          26312.846
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$133.75",
+        "change": "+3.89%",
+        "tone": "positive",
+        "series": [
+          129.9,
+          131.37,
+          133.4,
+          133.595,
+          134.55,
+          133.98,
+          133.409,
+          133.75
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.761%",
+        "change": "-1.0bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.771,
+          4.761
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.895%",
+        "change": "-3.4bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.929,
+          4.895
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.493",
+        "change": "-0.17% · 15:59 CT [13]",
+        "tone": "positive",
+        "series": [
+          105.617,
+          105.573,
+          105.296,
+          105.107,
+          105.12,
+          105.066,
+          105.147,
+          105.493
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "23.25",
+        "change": "-11.36%",
+        "tone": "positive",
+        "series": [
+          27.73,
+          27.51,
+          26.72,
+          25.74,
+          25.05,
+          25.69,
+          26.1,
+          23.25
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "Nasdaq 2,517↑ / 2,375↓",
+        "change": "상승 우위 1.06:1",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "반도체가 전일 급락을 되돌리며 Nasdaq을 끌어올렸지만 지수는 장 후반 고점에서 밀렸다",
+        "detail": "사실: S&P 500 +0.28%, Nasdaq 100 +1.28%, SOXX +3.89%였고 VIX는 23.25로 11.36% 하락했다.[5] Reuters 집계의 PHLX 반도체지수는 +4.2%, Nasdaq Composite는 +1.09%였지만 Dow는 -0.31%였다.[1] 해석: 반등은 강했으나 대형 성장주 중심으로 편중됐다.",
+        "impact": "NDX↑ · SOXX↑↑ · VIX↓ · Dow↓",
+        "tone": "positive"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "전일 과매도 반작용과 유가 급락이 위험선호를 살렸지만 매파적 연준 발언이 장 후반을 눌렀다",
+        "detail": "사실: Reuters는 전일 기술주 급락 재평가와 Brent 6% 하락을 반등 배경으로 지목했고, 연준 인사들이 2027년 추가 인상 가능성을 강조하자 지수가 장 후반 상승폭을 줄였다고 보도했다.[1] 연준은 12월 9일 기준금리를 4.00%–4.25%로 25bp 인상했다.[9] 해석: 할인율 부담이 사라진 반등이 아니라 과매도·에너지 가격 하락과 매파 리스크가 맞선 세션이다.",
+        "impact": "유가↓↓ · 반도체↑ · 장기금리↓ · 장 후반 탄력 둔화",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "QQQ·SOXX의 당일 고점 돌파보다 시장 폭과 VIX의 동시 개선이 더 중요하다",
+        "detail": "해석: QQQ $644.48·SOXX $134.69 동시 돌파, VIX 22.68 하회, Nasdaq 상승 종목 우위 확대 중 최소 두 가지가 확인돼야 반등의 확산을 인정한다. QQQ $632.34·SOXX $128.76 동시 이탈 또는 VIX 27.95 돌파는 반등 실패 신호다.[5][11][14]",
+        "impact": "QQQ $644.48/$632.34 · SOXX $134.69/$128.76 · VIX 22.68/27.95",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "S&P 500은 7,035.73, Nasdaq 100은 26,015.508에 출발했다.[5]",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "반도체 반등·유가 급락",
+        "detail": "PHLX 반도체지수는 +4.2%로 마감했고 Brent는 6% 하락해 전일 기술주 급락 뒤 위험선호 회복을 도왔다.[1]",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "연준 인사들의 추가 인상 경계",
+        "detail": "Reuters는 Lisa Cook·Christopher Waller·Austan Goolsbee의 인플레이션 및 추가 인상 경계가 장 후반 지수 상승폭 축소와 맞물렸다고 보도했다.[1]",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "미국 현물장 마감",
+        "detail": "S&P 500 +0.28%, Nasdaq 100 +1.28%, SOXX +3.89%, VIX -11.36%로 마감했다.[5]",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 08:30 CT",
+        "title": "반등 확산 여부 확인",
+        "detail": "QQQ·SOXX 고점 돌파, VIX 22.68 하회, Nasdaq 시장 폭 확대를 함께 확인한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "기술 (XLK)",
+        "move": "+1.18%",
+        "tone": "positive",
+        "driver": "반도체·AI 대형주 반등[16]"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "+0.81%",
+        "tone": "positive",
+        "driver": "성장주 반등[17]"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-0.73%",
+        "tone": "negative",
+        "driver": "방어주 상대약세[18]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-4.79%",
+        "tone": "negative",
+        "driver": "Brent 6% 하락[19]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-0.70%",
+        "tone": "negative",
+        "driver": "은행 약세와 장기금리 하락[20]"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-0.10%",
+        "tone": "neutral",
+        "driver": "방어 수요 제한[21]"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+0.67%",
+        "tone": "positive",
+        "driver": "항공주 급등이 지지[22]"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "+0.20%",
+        "tone": "neutral",
+        "driver": "제한적 낙폭 회복[23]"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "-2.52%",
+        "tone": "negative",
+        "driver": "방어주 매도[24]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+1.33%",
+        "tone": "positive",
+        "driver": "META 강세[25]"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "+0.45%",
+        "tone": "positive",
+        "driver": "장기금리 하락[26]"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+3.89%",
+        "tone": "positive",
+        "driver": "전일 급락 뒤 AVGO 중심 반등[11]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "stance": "watch",
+        "thesis": "$350.80(+8.86%) 마감해 반도체 반등을 주도했다.[28]",
+        "trigger": "$353.11 장중 고점 돌파와 SOXX $134.69 상회가 동시에 확인",
+        "invalidation": "$330.34 장중 저가 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "$127.53(+1.61%) 마감했지만 SOXX보다 상승폭이 작았다.[27]",
+        "trigger": "$128.75 장중 고점 돌파와 SOXX $134.69 상회가 동시에 확인",
+        "invalidation": "$124.38 장중 저가 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms",
+        "stance": "watch",
+        "thesis": "$687.34(+5.88%)로 커뮤니케이션 섹터 강세를 주도했다.[32]",
+        "trigger": "$687.50 장중 고점 돌파와 XLC 강세 유지가 동시에 확인",
+        "invalidation": "$665.14 장중 저가 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "stance": "caution",
+        "thesis": "$439.91(-0.31%)로 Nasdaq 반등에도 하락해 대형 소프트웨어 상대약세가 이어졌다.[29]",
+        "trigger": "$442.84 장중 고점 돌파와 QQQ $644.48 상회가 동시에 확인",
+        "invalidation": "$436.92 장중 저가 이탈 시 안정 가설 무효"
+      },
+      {
+        "ticker": "COST",
+        "name": "Costco",
+        "stance": "caution",
+        "thesis": "$1,048.88(-1.63%)로 전일 실적 발표 뒤 약세 마감했다.[30]",
+        "trigger": "$1,065.27 장중 고점 회복과 XLP 플러스 전환이 동시에 확인",
+        "invalidation": "$1,048.19 장중 저가 이탈 시 실적 소화 가설 무효"
+      }
+    ],
+    "risks": [
+      "Nasdaq 상승 종목은 2,517개로 하락 2,375개를 근소하게 웃돌았을 뿐이며 NYSE는 하락 종목이 우세했다.[1] SOXX 급등을 시장 전체 폭 개선으로 확대해석하면 안 된다.",
+      "VIX는 23.25로 내려왔지만 장중 27.95까지 올랐고 QQQ는 고점 $644.48에서 $640.57로 밀렸다.[5][12][14] 변동성 해소가 아니라 높은 변동성 안의 반등일 수 있다.",
+      "연준 인사들은 2027년 추가 인상 가능성과 서비스 물가를 경계했고 2년물은 4.761%에 머물렀다.[1][5] 유가 급락만으로 할인율 리스크가 끝났다고 볼 수 없다."
+    ],
+    "bottomLine": "반도체는 급반등했지만 시장 폭은 간신히 플러스였다. 다음 장 QQQ $644.48·SOXX $134.69 동시 돌파, VIX 22.68 하회, Nasdaq 폭 확대 중 최소 두 가지가 확인되기 전까지 추격보다 반등의 확산 여부를 먼저 본다.",
+    "sources": [
+      {
+        "label": "[1] Reuters U.S. market close",
+        "publisher": "Reuters / AOL",
+        "url": "https://www.aol.com/articles/us-stock-futures-inch-lower-104628000.html"
+      },
+      {
+        "label": "[5] U.S. indices, yields, dollar and VIX quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7CSOXX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[9] December 2026 FOMC statement",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "label": "[11] SOXX intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[12] VIX intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[13] U.S. Dollar Index intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[14] QQQ intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[15] IWM intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[16] XLK intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[17] XLY intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLY?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[18] XLP intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[19] XLE intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[20] XLF intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[21] XLV intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[22] XLI intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[23] XLB intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLB?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[24] XLU intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLU?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[25] XLC intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[26] XLRE intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLRE?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[27] NVIDIA intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[28] Broadcom intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[29] Microsoft intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[30] Costco intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/COST?range=5d&interval=5m&includePrePost=false&events=history"
+      },
+      {
+        "label": "[32] Meta intraday data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=5m&includePrePost=false&events=history"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-premarket",
     "date": "2026.12.11 FRI",
     "type": "premarket",
