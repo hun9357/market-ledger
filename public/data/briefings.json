@@ -1,5 +1,470 @@
 [
   {
+    "id": "2026-12-14-premarket",
+    "date": "2026.12.14 MON",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-14T07:34:21-06:00",
+    "readMinutes": 7,
+    "title": "선물은 버티지만 AI는 아직 갈라진다 — 금리·달러·VIX가 반등의 질을 제한한다",
+    "dek": "사실: 07:20 CT S&P 500 선물은 +0.11%, Nasdaq 100 선물은 -0.09%, Dow 선물은 +0.17%였고, 07:31 CT 2년물은 4.761%, 10년물은 4.887%였다.[5][9][10][6] 07:30 CT SPY는 +0.26%, QQQ는 +0.10%였지만 SOXX는 -0.31%, VIX는 23.60(+1.51%)이었다.[11][12][14][6] 해석: 지수 반등은 살아 있으나 반도체 약세와 달러·변동성 상승 때문에 전면적 위험선호로 판정할 수 없다.",
+    "stance": "중립적 방어 · AI 반등은 가격 확인 뒤",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "QQQ $638.76–$644.30, SOXX $132.28–$134.34 범위에서 등락하고 VIX가 22.52–24.05 안에 머무는 혼조 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 30,
+        "tone": "positive",
+        "condition": "QQQ $644.30과 SOXX $134.34를 함께 돌파하고 VIX가 22.52 아래로 하락해 AI 반등이 시장 폭으로 확산"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $638.76과 SOXX $132.28이 함께 이탈하거나 VIX가 24.05를 돌파하며 Nasdaq 100 선물이 장전 저가 26,247.25를 하회"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,140.25",
+        "change": "+0.11% · 07:20 CT",
+        "tone": "positive",
+        "series": [
+          7104.5,
+          7120.25,
+          7128,
+          7115.25,
+          7092.5,
+          7153.75,
+          7146,
+          7140.25
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,299.25",
+        "change": "-0.09% · 07:20 CT",
+        "tone": "neutral",
+        "series": [
+          26391,
+          26490.75,
+          26512.75,
+          26454.25,
+          26362,
+          26347,
+          26337,
+          26299.25
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "49,522",
+        "change": "+0.17% · 07:20 CT",
+        "tone": "positive",
+        "series": [
+          49285,
+          49360,
+          49416,
+          49768,
+          49634,
+          49604,
+          49547,
+          49522
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$707.13",
+        "change": "+0.26% · 07:30 CT",
+        "tone": "positive",
+        "series": [
+          709.575,
+          709.47,
+          707.95,
+          707.14,
+          708.44,
+          707.2,
+          707.0623,
+          707.13
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$641.20",
+        "change": "+0.10% · 07:30 CT",
+        "tone": "neutral",
+        "series": [
+          642.8969,
+          643.08,
+          641.5,
+          640.35,
+          642.1933,
+          641.35,
+          641.59,
+          641.2
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$264.42",
+        "change": "+0.44% · 07:26 CT",
+        "tone": "positive",
+        "series": [
+          264.95,
+          265.07,
+          264.11,
+          264.37,
+          264.93,
+          264.66,
+          264.46,
+          264.42
+        ]
+      },
+      {
+        "label": "SOXX 장전",
+        "value": "$133.34",
+        "change": "-0.31% · 07:30 CT",
+        "tone": "negative",
+        "series": [
+          133.6402,
+          133.69,
+          133.2,
+          133,
+          133.69,
+          133.63,
+          133.5404,
+          133.3397
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.761%",
+        "change": "+0.4bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.757,
+          4.761
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.887%",
+        "change": "+0.4bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.883,
+          4.887
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.806",
+        "change": "+0.28% · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          105.531,
+          105.499,
+          105.645,
+          105.713,
+          105.739,
+          105.772,
+          105.803,
+          105.806
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "23.60",
+        "change": "+1.51% · 07:31 CT",
+        "tone": "negative",
+        "series": [
+          22.64,
+          22.97,
+          22.9,
+          24.04,
+          23.5,
+          23.18,
+          23.73,
+          23.6
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$77.73",
+        "change": "+0.69% · 07:20 CT",
+        "tone": "warning",
+        "series": [
+          77.76,
+          77.77,
+          77.62,
+          77.81,
+          78.44,
+          78.27,
+          77.94,
+          77.73
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 NYSE·Nasdaq 상승/하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "반등의 질",
+        "title": "지수선물은 플러스권이지만 반도체와 변동성이 승인하지 않았다",
+        "detail": "사실: 07:13 ET Reuters 집계에서 S&P 500·Dow·Nasdaq 100 선물은 각각 +0.19%, +0.22%, +0.04%였고 AI 종목은 최근 자금조달 우려발 매도 뒤 제한적으로 반등했다.[20] 07:30 CT 실시간 ETF에서는 SPY +0.26%, QQQ +0.10%와 달리 SOXX는 -0.31%였다.[11][12][14] 해석: 헤드라인 플러스보다 QQQ·SOXX 동시 돌파와 VIX 하락이 필요하다.",
+        "impact": "선물 보합↑ · SOXX↓ · VIX↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "금리·달러",
+        "title": "금리와 달러가 함께 올라 성장주 반등의 할인율 여유가 좁다",
+        "detail": "사실: 07:31 CT 2년물 4.761%, 10년물 4.887%로 각각 직전값 대비 0.4bp 올랐고 달러지수는 105.806(+0.28%), VIX는 23.60(+1.51%)였다.[6] 해석: 선물의 소폭 상승을 추격할 환경이 아니라, 금리·달러가 진정되는지 확인할 환경이다.",
+        "impact": "2Y/10Y↑ · DXY↑ · VIX↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "오늘의 촉매",
+        "title": "오늘은 거시지표 공백보다 연준 발언과 Oracle 실적이 더 중요하다",
+        "detail": "사실: 뉴욕연은과 BLS의 12월 일정에서 14일 주요 정기 거시지표는 비어 있고, Reuters는 Musalem 발언을 당일 일정으로 전했다.[7][2][20] Oracle은 장 마감 후 FY2027 2분기 실적을 발표하고 16:00 CT에 컨퍼런스콜을 연다.[8] 해석: 장중은 금리 반응, 장후는 AI 인프라 수요와 자금조달의 질이 다음 가격발견을 결정한다.",
+        "impact": "07:30 CT Fed · 15:00 CT ORCL · 16:00 CT call",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "St. Louis Fed Musalem CNBC 인터뷰",
+        "detail": "Reuters가 당일 발언 일정을 확인했고 일정 서비스는 08:30 ET로 표시한다.[20][24] 지난주 금리 인상 뒤 추가 긴축 경로와 성장 둔화 평가를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $638.76–$644.30, SOXX $132.28–$134.34 장전 범위와 VIX 24.05 상향 돌파 여부를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "주요 정기 거시지표 없음",
+        "detail": "뉴욕연은과 BLS 일정상 12월 14일 주요 정기 발표는 없다.[7][2] 시장 폭은 개장 후 공식 상승·하락 종목 집계가 확인될 때까지 데이터 없음으로 둔다.",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "Oracle FY2027 2분기 실적 발표 예정",
+        "detail": "Oracle은 12월 14일 장 마감 후 결과를 공개한다.[8] OCI 성장, 잔여계약가치, 현금흐름과 AI 인프라 자금조달 코멘트를 분리해 본다.",
+        "importance": "high"
+      },
+      {
+        "time": "16:00 CT",
+        "title": "Oracle 실적 컨퍼런스콜",
+        "detail": "공식 IR이 16:00 CT 라이브 웹캐스트를 예고했다.[8] 가이던스와 설비투자·자금조달 질문이 핵심이다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-0.31% 장전",
+        "tone": "negative",
+        "driver": "MU +1.16%, NVDA -0.18%, SOXX 약세로 내부 분화[14][17][18]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-0.04% 장전",
+        "tone": "neutral",
+        "driver": "지수선물 반등에도 대형 기술주 탄력 제한[21]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+0.56% 장전",
+        "tone": "positive",
+        "driver": "META 중심의 상대강도 유지[23]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.77% 장전",
+        "tone": "positive",
+        "driver": "WTI $77.73(+0.69%) 반등과 동행[15][22]"
+      },
+      {
+        "name": "AI 인프라",
+        "move": "혼조",
+        "tone": "warning",
+        "driver": "Reuters는 AI 자금조달 우려가 최근 매도의 핵심이라고 평가; CRWV -0.81%[20][19]"
+      },
+      {
+        "name": "대형 소프트웨어·클라우드",
+        "move": "ORCL +1.46% 장전",
+        "tone": "warning",
+        "driver": "장 마감 후 Oracle 실적과 16:00 CT 콜 대기[8][16]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "stance": "watch",
+        "thesis": "사실: 07:33 CT $98.60(+1.46%)이며 장 마감 후 FY2027 2분기 실적과 16:00 CT 콜이 예정돼 있다.[16][8]",
+        "trigger": "장전 고가 $100.38 회복과 QQQ $644.30 돌파가 동시에 확인",
+        "invalidation": "장전 저가 $98.35 이탈 시 실적 전 선반등 가설 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "constructive",
+        "thesis": "사실: 07:33 CT $765.56(+1.16%)로 반도체 내부 상대강도를 보였고 Reuters도 장전 약 1.2% 상승을 확인했다.[17][20]",
+        "trigger": "장전 고가 $770.00 돌파와 SOXX $134.34 회복이 동시에 확인",
+        "invalidation": "장전 저가 $751.00 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "사실: 07:30 CT $127.30(-0.18%)로 보합권이며 Reuters는 AI 자금조달·수출통제 우려가 남아 있다고 보도했다.[18][20]",
+        "trigger": "장전 고가 $128.82 돌파와 SOXX $134.34 회복이 동시에 확인",
+        "invalidation": "장전 저가 $126.88 이탈 시 당일 반등 가설 무효"
+      },
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "stance": "caution",
+        "thesis": "사실: 07:33 CT $40.42(-0.81%); Reuters는 12월 21일 Nasdaq 100 제외 예정과 AI 자금조달 우려를 전했다.[19][20]",
+        "trigger": "장전 고가 $41.35 회복과 QQQ $644.30 돌파가 동시에 확인",
+        "invalidation": "장전 저가 $40.075 이탈 시 안정 가설 무효"
+      }
+    ],
+    "risks": [
+      "VIX 23.60과 달러지수 105.806이 동시에 상승했다.[6] 지수선물의 0.1%대 반등을 위험선호 복귀로 확대해석하면 안 된다.",
+      "SOXX는 -0.31%인데 MU는 +1.16%, NVDA는 -0.18%다.[14][17][18] AI·반도체를 단일 방향으로 묶으면 내부 분화를 놓친다.",
+      "오늘 주요 정기 거시지표가 비어 있어 장중 유동성이 연준 발언과 Oracle 실적 대기 수급에 과민해질 수 있다.[7][2][8] 장전 공식 시장 폭은 데이터 없음이다."
+    ],
+    "bottomLine": "선물 플러스만 보고 사면 또 늦는다. QQQ $644.30·SOXX $134.34 동시 돌파, VIX 22.52 하회, 10년물 4.887% 아래 안정 중 최소 두 가지가 확인되기 전까지 AI 반등은 관찰 대상이지 추격 대상이 아니다.",
+    "sources": [
+      {
+        "label": "[20] Reuters syndicated full article",
+        "publisher": "Reuters / WMBD",
+        "url": "https://wmbdradio.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff"
+      },
+      {
+        "label": "[5] Yahoo Finance ES futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ES%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[9] Yahoo Finance Nasdaq futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[10] Yahoo Finance Dow futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/YM%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[11] Yahoo Finance SPY data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[12] Yahoo Finance QQQ data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[13] Yahoo Finance IWM data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[14] Yahoo Finance SOXX data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[15] Yahoo Finance WTI data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[6] CNBC market quotes",
+        "publisher": "CNBC",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[7] New York Fed December 2026 economic calendar",
+        "publisher": "Federal Reserve Bank of New York",
+        "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "label": "[2] BLS December 2026 release schedule",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      },
+      {
+        "label": "[8] Oracle Q2 FY2027 earnings date",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+      },
+      {
+        "label": "[16] Yahoo Finance ORCL data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[17] Yahoo Finance MU data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/MU?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[18] Yahoo Finance NVDA data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[19] Yahoo Finance CRWV data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CRWV?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[21] Yahoo Finance XLK data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[22] Yahoo Finance XLE data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[23] Yahoo Finance XLC data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[24] Musalem CNBC interview schedule",
+        "publisher": "Forex Factory",
+        "url": "https://www.forexfactory.com/calendar/911-us-fomc-member-musalem-speaks"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-close",
     "date": "2026.12.11 FRI",
     "type": "close",
