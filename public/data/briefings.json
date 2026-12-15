@@ -1,5 +1,463 @@
 [
   {
+    "id": "2026-12-15-close",
+    "date": "2026.12.15 TUE",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-15T16:17:34-06:00",
+    "readMinutes": 8,
+    "title": "Oracle의 10% 급등도 시장을 못 살렸다 — 종가 저점 매도와 에너지 급락이 위험회피를 확인했다",
+    "dek": "사실: S&P 500은 6,893.46(-1.30%), Nasdaq 100은 25,728.48(-0.86%), SOXX는 $128.40(-0.74%)에 마감했고 VIX는 25.40(+3.21%)로 올랐다.[1][9][10][11] 2년물·10년물은 4.681%·4.839%로 하락하고 달러지수도 105.80(-0.11%)로 밀렸다.[1] 해석: 금리와 달러 완화에도 지수가 종가 저점으로 밀린 것은 단순 밸류에이션 조정보다 포지션 축소와 성장 우려가 우세했다는 신호다.",
+    "stance": "방어 우위 · 소매판매 전 저점 추격 금지",
+    "stanceTone": "negative",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "07:30 CT 소매판매 뒤 QQQ $626.34–$639.23, SOXX $128.34–$132.55 범위에서 소화하고 VIX가 22.82–25.57 안에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "QQQ $639.23과 SOXX $132.55를 함께 회복하고 VIX가 22.82 아래로 내려가며 상승 종목 확산이 확인"
+      },
+      {
+        "label": "하방",
+        "probability": 30,
+        "tone": "negative",
+        "condition": "QQQ $626.34과 SOXX $128.34가 함께 이탈하거나 VIX가 25.57을 돌파하고 소매판매 뒤 2년물이 재상승"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "6,893.46",
+        "change": "-1.30%",
+        "tone": "negative",
+        "series": [
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "25,728.48",
+        "change": "-0.86%",
+        "tone": "negative",
+        "series": [
+          26852.4395,
+          25980.1191,
+          26312.8496,
+          25951.6309,
+          25728.4785
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$128.40",
+        "change": "-0.74%",
+        "tone": "negative",
+        "series": [
+          135.55,
+          128.74,
+          133.75,
+          129.36,
+          128.4
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.681%",
+        "change": "-5.5bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.736,
+          4.681
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.839%",
+        "change": "-2.0bp · 16:05 CT",
+        "tone": "positive",
+        "series": [
+          4.859,
+          4.839
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "105.80",
+        "change": "-0.11% · 16:16 CT",
+        "tone": "positive",
+        "series": [
+          105.919,
+          105.8
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "25.40",
+        "change": "+3.21%",
+        "tone": "negative",
+        "series": [
+          20.73,
+          26.23,
+          23.25,
+          24.61,
+          25.4
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "공식 NYSE·Nasdaq 종가 상승/하락 종목 집계 미확인",
+        "tone": "negative",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "장전 1%대 반등 기대가 사라지고 S&P 500은 종가 저점에 붙었다",
+        "detail": "사실: S&P 500은 7,019.08에 출발해 7,025.14를 찍은 뒤 6,893.46으로 마감했고, Nasdaq 100도 26,245.02 고점에서 25,728.48로 밀렸다.[1][9][10] SOXX는 $132.55 고점에서 $128.40으로 마감했다.[11] 해석: 이틀 연속 갭·초반 반등이 매도 유동성으로 쓰였고 종가 매수 수요는 확인되지 않았다.",
+        "impact": "SPX↓ · NDX↓ · VIX↑",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "Oracle 호재는 고립됐고 유가·Fed 경계·NVIDIA 약세가 더 넓게 작동했다",
+        "detail": "사실: Oracle은 강한 실적과 가이던스 뒤 +9.86%였지만 NVDA는 -3.56%, MSFT는 -1.38%였고 11개 S&P 섹터 ETF가 모두 하락했다.[2][5][13][14][18][28] WTI는 수요 둔화와 공급잉여 우려로 $76.08(-1.9%)에 결제됐고, 뉴욕 연은 Williams는 내년 추가 긴축 가능성을 언급했다.[6][7] 해석: 개별 AI 실적보다 성장·정책·포지션 축소 리스크가 시장 전체 가격결정을 지배했다.",
+        "impact": "ORCL↑↑ · NVDA↓ · XLE↓↓ · VIX↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "07:30 CT 소매판매가 첫 관문, 이후 QQQ·SOXX 종가 저점 방어가 핵심이다",
+        "detail": "사실: Census는 11월 소매판매를 12월 16일 07:30 CT, 10월 기업재고·판매를 09:00 CT에 발표한다.[4] 해석: QQQ $626.34·SOXX $128.34 방어와 VIX 25.57 미돌파가 최소 조건이며, 상방 전환은 QQQ $639.23·SOXX $132.55 동시 회복 전에는 인정하지 않는다.[11][12]",
+        "impact": "07:30 CT 소매판매 · QQQ $626.34 · SOXX $128.34 · VIX 25.57",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "미국 11월 PPI",
+        "detail": "최종수요 -0.1% MoM·+5.7% YoY였지만 서비스는 +0.5%, 식품·에너지·무역서비스 제외 지수는 +0.4%였다.[3]",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "S&P 500은 7,019.08, Nasdaq 100은 26,196.82로 출발했으나 반등을 지키지 못했다.[1]",
+        "importance": "high"
+      },
+      {
+        "time": "장중",
+        "title": "Oracle 급등 고립·Fed 긴축 경계",
+        "detail": "ORCL은 +9.86%였지만 NVDA -3.56%로 AI 확산이 막혔고 Williams 뉴욕 연은 총재는 추가 긴축 가능성을 언급했다.[6][13][14]",
+        "importance": "high"
+      },
+      {
+        "time": "13:30 CT",
+        "title": "WTI 결제",
+        "detail": "WTI는 $76.08(-1.9%)로 4개월 저점에 결제됐고 XLE는 -2.26%로 최약세였다.[7][22]",
+        "importance": "medium"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "저점 부근 마감",
+        "detail": "S&P 500 -1.30%, Nasdaq 100 -0.86%, SOXX -0.74%, VIX +3.21%로 마감했다.[1][9][10][11]",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 07:30 CT",
+        "title": "미국 11월 소매판매",
+        "detail": "Census 공식 일정의 08:30 ET 발표다.[4] 헤드라인·자동차 제외 수치와 2년물·달러 반응을 함께 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "다음 장 09:00 CT",
+        "title": "미국 10월 기업재고·판매",
+        "detail": "Census 공식 일정의 10:00 ET 발표다.[4] 재고 누적이 성장 둔화 신호인지 확인한다.",
+        "importance": "medium"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "부동산 (XLRE)",
+        "move": "-0.07%",
+        "tone": "neutral",
+        "driver": "금리 하락에도 보합권에 그쳐 방어력만 확인[28]"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "-0.62%",
+        "tone": "negative",
+        "driver": "11개 섹터 중 상대방어, 절대수익은 마이너스[27]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "-0.77%",
+        "tone": "negative",
+        "driver": "META -0.22%에도 섹터는 하락[19]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-0.78%",
+        "tone": "negative",
+        "driver": "ORCL 급등을 NVDA·MSFT 약세가 상쇄[18]"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-1.29%",
+        "tone": "negative",
+        "driver": "광범위한 매도에서 방어에 실패[21]"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "-1.41%",
+        "tone": "negative",
+        "driver": "BMY -2.50% 등 대형주 약세[24]"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "-1.53%",
+        "tone": "negative",
+        "driver": "TSLA +1.00%에도 섹터 전반 약세[20]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "-1.58%",
+        "tone": "negative",
+        "driver": "JPM -1.25%와 위험회피 부담[23]"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "-1.83%",
+        "tone": "negative",
+        "driver": "경기민감주 매도[25]"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "-2.24%",
+        "tone": "negative",
+        "driver": "경기·수요 우려로 하위권[26]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-2.26%",
+        "tone": "negative",
+        "driver": "WTI $76.08(-1.9%)와 수요·공급잉여 우려로 최약세[7]"
+      },
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-0.74%",
+        "tone": "negative",
+        "driver": "NVDA -3.56%가 ORCL발 AI 반등 확산을 차단[13]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "stance": "constructive",
+        "thesis": "$108.32(+9.86%)로 시장에서 드문 강세였고 공식 실적은 매출 $22.1B(+38%), 클라우드 매출 $14.3B(+80%)였다.[5][14]",
+        "trigger": "$110.29 돌파와 QQQ $639.23 회복이 동시에 확인",
+        "invalidation": "$101.58 이탈 시 실적 갭 지속 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "caution",
+        "thesis": "$119.22(-3.56%)로 장중 저점 $119.11 부근 마감해 AI 위험회피의 중심이었다.[13]",
+        "trigger": "$123.57 회복과 SOXX $132.55 상회가 동시에 확인",
+        "invalidation": "$119.11 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms",
+        "stance": "watch",
+        "thesis": "$657.72(-0.22%)로 지수 대비 상대방어했지만 장중 저점 $657.71에 붙었다.[15]",
+        "trigger": "$678.41 회복과 XLC 플러스 전환이 동시에 확인",
+        "invalidation": "$657.71 이탈 시 상대방어 가설 무효"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "stance": "watch",
+        "thesis": "$366.18(+1.00%)로 약세장 속 상대강도를 보였으나 장중 고점 $379.02를 반납했다.[16]",
+        "trigger": "$379.02 돌파와 QQQ $639.23 회복이 동시에 확인",
+        "invalidation": "$365.65 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "JPM",
+        "name": "JPMorgan Chase",
+        "stance": "caution",
+        "thesis": "$290.41(-1.25%)로 금융 약세를 반영했다.[17][23]",
+        "trigger": "$293.98 회복과 XLF 플러스 전환이 동시에 확인",
+        "invalidation": "$289.29 이탈 시 은행 안정 가설 무효"
+      }
+    ],
+    "risks": [
+      "공식 NYSE·Nasdaq 종가 시장 폭은 데이터 없음이다. 다만 11개 S&P 섹터 ETF가 모두 하락했으므로 지수보다 내부 확산이 강했다고 해석할 근거는 없다.[8][18][28]",
+      "VIX는 25.40으로 올라 장중 25.57을 찍었다.[1] 다음 장 소매판매가 강하면 단기금리 재상승과 변동성 확대가 동시에 나타날 수 있다.",
+      "Oracle은 +9.86%였지만 NVDA -3.56%, SOXX -0.74%였다.[11][13][14] 단일 종목 실적 호조를 AI·반도체 전반의 추세 반전으로 확대해석하면 안 된다."
+    ],
+    "bottomLine": "Oracle의 10% 급등도 종가 저점 매도를 막지 못했다. 다음 장 07:30 CT 소매판매 뒤 QQQ $626.34·SOXX $128.34 방어와 VIX 25.57 미돌파가 확인되기 전까지 반등 추격보다 하방 관리가 먼저다.",
+    "sources": [
+      {
+        "label": "[1] Indices, yields, dollar and VIX close quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[2] U.S. market close",
+        "publisher": "Reuters / Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html?fr=sycsrp_catchall"
+      },
+      {
+        "label": "[3] November 2026 PPI",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      },
+      {
+        "label": "[4] December 16 releases",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      },
+      {
+        "label": "[5] Oracle Q2 FY2027 results",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+      },
+      {
+        "label": "[6] Williams on monetary policy",
+        "publisher": "Reuters / U.S. News",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-15/feds-williams-says-some-further-tightening-of-us-monetary-policy-likely"
+      },
+      {
+        "label": "[7] Oil market close",
+        "publisher": "Reuters / Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html"
+      },
+      {
+        "label": "[8] S&P sector performance",
+        "publisher": "InsiderFinance",
+        "url": "https://www.insiderfinance.io/sector-performance"
+      },
+      {
+        "label": "[9] S&P 500 daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[10] Nasdaq-100 daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[11] SOXX daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[12] QQQ daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[13] NVIDIA daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[14] Oracle daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[15] Meta daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[16] Tesla daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[17] JPMorgan daily data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[18] Technology sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[19] Communication sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[20] Consumer discretionary ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[21] Consumer staples ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[22] Energy sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[23] Financial sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[24] Health care sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[25] Industrials sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[26] Materials sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[27] Utilities sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?range=5d&interval=1d&includePrePost=true&events=history"
+      },
+      {
+        "label": "[28] Real estate sector ETF data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLRE?range=5d&interval=1d&includePrePost=true&events=history"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-premarket",
     "date": "2026.12.15 TUE",
     "type": "premarket",
