@@ -1,5 +1,476 @@
 [
   {
+    "id": "2026-12-15-premarket",
+    "date": "2026.12.15 TUE",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-15T07:33:02-06:00",
+    "readMinutes": 7,
+    "title": "Oracle이 선물을 끌어올렸지만 PPI 속 서비스 물가는 아직 뜨겁다",
+    "dek": "사실: 07:23 CT S&P 500·Nasdaq 100·Dow 선물은 전일 정규장 종가 대비 각각 +0.72%, +1.05%, +0.47%였고, 07:30–07:31 CT SPY +0.70%, QQQ +1.03%, SOXX +0.99%였다.[6][7][8][9][10][12] 11월 PPI는 전월 대비 -0.1%, 전년 대비 +5.7%였지만 식품·에너지·무역서비스 제외 지수는 +0.4% 올랐다.[1] 해석: Oracle발 AI 반등은 유효하지만 서비스 물가와 달러 상승 때문에 개장 갭을 곧바로 추격할 장은 아니다.",
+    "stance": "반등 우위 · 개장 갭 추격보다 확인",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "QQQ $631.33–$640.03 장전 범위 안에서 소화하고 VIX가 22.82–24.19 안에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 35,
+        "tone": "positive",
+        "condition": "QQQ $640.03과 SOXX $131.38을 함께 돌파하고 VIX가 22.82 아래로 내려가며 Oracle발 반등이 반도체 전반으로 확산"
+      },
+      {
+        "label": "하방",
+        "probability": 20,
+        "tone": "negative",
+        "condition": "QQQ $631.33과 SOXX $129.57이 함께 이탈하거나 VIX가 24.19를 돌파하고 10년물이 4.877% 위로 상승"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,106.25",
+        "change": "+0.72% · 07:23 CT",
+        "tone": "positive",
+        "series": [
+          7112.25,
+          7113.5,
+          7109.75,
+          7107.75,
+          7108.5,
+          7106,
+          7106.75,
+          7106.25
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,534.25",
+        "change": "+1.05% · 07:23 CT",
+        "tone": "positive",
+        "series": [
+          26547.75,
+          26558.75,
+          26543,
+          26534,
+          26541.25,
+          26528,
+          26533.5,
+          26534.25
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "49,187",
+        "change": "+0.47% · 07:23 CT",
+        "tone": "positive",
+        "series": [
+          49234,
+          49231,
+          49209,
+          49201,
+          49204,
+          49187,
+          49194,
+          49187
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$702.86",
+        "change": "+0.70% · 07:30 CT",
+        "tone": "positive",
+        "series": [
+          703.75,
+          703.7699,
+          704.09,
+          703.56,
+          702.94,
+          703.63,
+          702.86,
+          702.86
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$638.82",
+        "change": "+1.03% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          638.89,
+          639.2,
+          639.7,
+          639.35,
+          638.86,
+          639.5,
+          638.7265,
+          638.82
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$261.48",
+        "change": "+0.12% · 07:30 CT",
+        "tone": "neutral",
+        "series": [
+          261.61,
+          261.76,
+          261.82,
+          261.69,
+          261.58,
+          261.7,
+          261.48,
+          261.48
+        ]
+      },
+      {
+        "label": "SOXX 장전",
+        "value": "$131.00",
+        "change": "+0.99% · 07:30 CT",
+        "tone": "positive",
+        "series": [
+          130.8231,
+          130.9814,
+          130.96,
+          131.3,
+          131.1748,
+          131.15,
+          131.3,
+          131
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.734%",
+        "change": "-0.2bp · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          4.736,
+          4.734
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.869%",
+        "change": "+1.0bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.859,
+          4.869
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.037",
+        "change": "+0.11% · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          105.919,
+          106.037
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "23.35",
+        "change": "-5.12% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          24.61,
+          23.35
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$76.95",
+        "change": "-0.71% · 07:23 CT",
+        "tone": "neutral",
+        "series": [
+          77.03,
+          77.05,
+          77.03,
+          77.03,
+          77,
+          76.98,
+          76.95,
+          76.95
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 NYSE·Nasdaq 상승/하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "PPI 해석",
+        "title": "헤드라인은 내려갔지만 서비스·기저 물가는 안심할 숫자가 아니다",
+        "detail": "사실: BLS에 따르면 11월 최종수요 PPI는 전월 대비 0.1% 하락하고 전년 대비 5.7% 상승했다. 상품은 1.4% 하락했지만 서비스는 0.5% 상승했고, 식품·에너지·무역서비스 제외 지수도 0.4% 올랐다.[1] 해석: 에너지 하락이 헤드라인을 낮췄을 뿐 기저 인플레이션 재가속 위험은 남았다.",
+        "impact": "2Y↓ · 10Y↑ · DXY↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "AI 반등",
+        "title": "Oracle 실적이 Nasdaq 선물을 끌어올렸지만 NVDA 확산은 제한적이다",
+        "detail": "사실: Oracle은 FY2027 2분기 매출 $22.1B(+38%), 클라우드 매출 $14.3B(+80%), 비GAAP EPS $2.04를 발표했고 07:30 CT 주가는 $104.74로 전일 종가 대비 +6.23%였다.[3][21] 같은 시각 NVDA는 +0.30%, SOXX는 +0.99%였다.[22][12] 해석: AI 자금조달 우려가 완전히 해소됐다기보다 실적이 Oracle 한 종목의 위험 프리미엄을 낮춘 단계다.",
+        "impact": "ORCL↑↑ · NQ↑ · SOXX↑",
+        "tone": "positive"
+      },
+      {
+        "rank": 3,
+        "label": "개장 확인",
+        "title": "VIX 하락은 긍정적이지만 달러·장기금리와 소형주가 반등의 질을 제한한다",
+        "detail": "사실: 07:31 CT VIX는 23.35(-5.12%)였으나 달러지수는 106.037(+0.11%), 10년물은 4.869%(+1.0bp)였고 IWM은 장전 +0.12%에 그쳤다.[5][11] 해석: QQQ $640.03·SOXX $131.38 동시 돌파 없이 지수 갭만 추격하면 내부 확산 부재에 걸릴 수 있다.",
+        "impact": "VIX↓ · DXY↑ · IWM 보합",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "06:00 CT",
+        "title": "Fed Bowman 사전녹화 연설",
+        "detail": "연준 공식 일정상 금융안정위원회 현대화 아웃리치 개회사이며 질의응답은 없다.[15]",
+        "importance": "medium"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "미국 11월 PPI",
+        "detail": "최종수요 -0.1% MoM·+5.7% YoY, 서비스 +0.5%, 식품·에너지·무역서비스 제외 +0.4%로 발표됐다.[1]",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $640.03·SOXX $131.38 상향 돌파와 VIX 22.82 하회 여부를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "Fed Bowman 상원 증언",
+        "detail": "연준 공식 일정의 은행감독·규제 감독 청문회다.[15] 금융 규제와 은행 리스크 발언에 주목한다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT 이후",
+        "title": "HEICO·Nordson 실적",
+        "detail": "Nordson은 장 마감 후 FY2026 4분기·연간 실적 발표를 공식 예고했다.[16] 항공우주·산업재 수요와 가이던스를 확인한다.",
+        "importance": "medium"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+0.99% 장전",
+        "tone": "positive",
+        "driver": "Oracle발 AI 심리 개선, 다만 NVDA는 +0.30%로 확산 제한[12][22]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+1.26% 장전",
+        "tone": "positive",
+        "driver": "Nasdaq 100 선물 +1.05%와 Oracle +6.23%가 견인[7][17][21]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+0.54% 장전",
+        "tone": "positive",
+        "driver": "META +1.98%가 상대강도 제공[18][23]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.63% 장전",
+        "tone": "neutral",
+        "driver": "PPI 서비스 강세와 10년물 상승 속 제한적 반등[5][20]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "-0.50% 장전",
+        "tone": "negative",
+        "driver": "WTI $76.95(-0.71%)와 PPI 에너지 가격 하락 부담[1][13][19]"
+      },
+      {
+        "name": "소형주 (IWM)",
+        "move": "+0.12% 장전",
+        "tone": "neutral",
+        "driver": "대형 기술주 대비 반등 폭이 작아 시장 확산 미확인[11]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "stance": "constructive",
+        "thesis": "07:30 CT $104.74(+6.23%). 공식 실적의 클라우드 성장과 매출 호조가 장전 갭을 만들었다.[3][21]",
+        "trigger": "장전 고가 $105.21 돌파와 QQQ $640.03 상회가 동시에 확인",
+        "invalidation": "$102.94 이탈 시 실적 갭 지속 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "07:30 CT $124.36(+0.30%)로 SOXX +0.99%보다 약하다.[22][12]",
+        "trigger": "장전 고가 $124.75 돌파와 SOXX $131.38 상회가 동시에 확인",
+        "invalidation": "장전 저가 $123.29 이탈 시 AI 확산 가설 무효"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms",
+        "stance": "constructive",
+        "thesis": "07:30 CT $672.00(+1.98%)로 XLC 반등을 주도했다.[23][18]",
+        "trigger": "장전 고가 $673.11 돌파와 QQQ $640.03 상회가 동시에 확인",
+        "invalidation": "장전 저가 $660.70 이탈 시 상대강도 가설 무효"
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla",
+        "stance": "watch",
+        "thesis": "07:31 CT $371.93(+2.62%)로 대형 성장주 중 상대강도가 강했다.[25]",
+        "trigger": "장전 고가 $373.28 돌파와 QQQ $640.03 상회가 동시에 확인",
+        "invalidation": "$369.00 이탈 시 개장 모멘텀 약화, 장전 저가 $361.66 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "JPM",
+        "name": "JPMorgan Chase",
+        "stance": "caution",
+        "thesis": "07:23 CT $295.13(+0.17%)로 지수 반등 대비 뒤처졌다.[24]",
+        "trigger": "장전 고가 $296.13 회복과 XLF 강세 유지가 동시에 확인",
+        "invalidation": "장전 저가 $294.64 이탈 시 금융 안정 가설 무효"
+      }
+    ],
+    "risks": [
+      "PPI 헤드라인은 -0.1%였지만 서비스 +0.5%, 식품·에너지·무역서비스 제외 +0.4%였다.[1] 에너지발 둔화를 기저 인플레이션 진정으로 오판하면 안 된다.",
+      "달러지수 106.037과 10년물 4.869%가 함께 올랐다.[5] 개장 후 둘이 고점을 갱신하면 Nasdaq 갭 상승의 밸류에이션 여유가 빠르게 줄 수 있다.",
+      "장전 공식 시장 폭은 데이터 없음이고 IWM은 +0.12%에 그쳤다.[11] Oracle·대형 기술주 중심 반등을 시장 전체 위험선호로 확대해석하지 않는다."
+    ],
+    "bottomLine": "Oracle이 AI 반등의 불씨는 살렸지만 PPI 서비스 +0.5%와 달러·10년물 상승이 브레이크다. QQQ $640.03·SOXX $131.38 동시 돌파와 VIX 22.82 하회 중 최소 두 가지가 확인되기 전에는 개장 갭을 추격하지 않는다.",
+    "sources": [
+      {
+        "label": "[1] November 2026 PPI",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      },
+      {
+        "label": "[3] Oracle Q2 FY2027 results",
+        "publisher": "Oracle Investor Relations",
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+      },
+      {
+        "label": "[4] U.S. premarket report",
+        "publisher": "Reuters / U.S. News",
+        "url": "https://money.usnews.com/investing/news/articles/2026-12-15/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness"
+      },
+      {
+        "label": "[5] Rates, dollar and VIX quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[6] S&P 500 futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ES%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[7] Nasdaq 100 futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[8] Dow futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/YM%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[9] SPY premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[10] QQQ premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[11] IWM premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[12] SOXX premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[13] WTI futures data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[15] Federal Reserve December calendar",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+      },
+      {
+        "label": "[16] Nordson earnings schedule",
+        "publisher": "Nordson Investor Relations",
+        "url": "https://investors.nordson.com/news/news-details/2026/Nordson-Corporation-Announces-Earnings-Release-and-Webcast-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+      },
+      {
+        "label": "[17] XLK premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[18] XLC premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[19] XLE premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[20] XLF premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[21] ORCL premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[22] NVDA premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[23] META premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[24] JPM premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/JPM?range=5d&interval=5m&includePrePost=true&events=history"
+      },
+      {
+        "label": "[25] TSLA premarket data",
+        "publisher": "Yahoo Finance",
+        "url": "https://query2.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=5m&includePrePost=true&events=history"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-close",
     "date": "2026.12.14 MON",
     "type": "close",
