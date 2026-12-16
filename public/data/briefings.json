@@ -1,5 +1,370 @@
 [
   {
+    "id": "2026-12-16-premarket",
+    "date": "2026.12.16 WED",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-16T07:32:20-06:00",
+    "readMinutes": 7,
+    "title": "소매판매 정체에도 반도체가 급반등했다 — 다만 금리·달러·유가가 동시에 오른다",
+    "dek": "사실: 07:21–07:31 CT S&P 500·Nasdaq 100 선물은 +0.51%·+1.28%였지만 Dow 선물은 -0.11%였고, QQQ·SOXX는 장전 +1.42%·+4.42%였다.[6][7] 11월 소매판매는 전월 대비 사실상 보합, 전년 대비 +6.2%였으며 2년물·10년물은 4.698%·4.873%, 달러지수는 106.317로 상승했다.[2][6] 해석: 소비 붕괴가 아니라 AI·반도체 중심의 선택적 반등이지만, 금리·달러·유가의 동반 상승 때문에 지수 갭을 무조건 추격할 환경은 아니다.",
+    "stance": "반도체 반등 우위 · 폭 확인 전 지수 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $626.53–$636.00, SOXX $128.40–$135.00 범위에서 소화하고 VIX가 25.40 아래에 머무는 선택적 반등"
+      },
+      {
+        "label": "상방",
+        "probability": 30,
+        "tone": "positive",
+        "condition": "QQQ $636.00과 SOXX $135.00을 함께 돌파하고 IWM이 +1% 이상으로 확산되며 10년물이 4.88% 아래에서 안정"
+      },
+      {
+        "label": "하방",
+        "probability": 20,
+        "tone": "negative",
+        "condition": "QQQ가 $626.53, SOXX가 $128.40을 이탈하거나 VIX가 25.40을 회복하고 10년물이 4.88%를 상향 돌파"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "6,995.00",
+        "change": "+0.51% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          6959.75,
+          6995
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,348.75",
+        "change": "+1.28% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          26016.25,
+          26348.75
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "48,092",
+        "change": "-0.11% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          48143,
+          48092
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$693.02",
+        "change": "+0.65% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          688.57,
+          693.02
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$635.42",
+        "change": "+1.42% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          626.53,
+          635.42
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$257.53",
+        "change": "+0.37% · 07:30 CT",
+        "tone": "neutral",
+        "series": [
+          256.57,
+          257.53
+        ]
+      },
+      {
+        "label": "SOXX 장전",
+        "value": "$134.07",
+        "change": "+4.42% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          128.4,
+          134.07
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.698%",
+        "change": "+0.7bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.691,
+          4.698
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.873%",
+        "change": "+3.4bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.839,
+          4.873
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.317",
+        "change": "+0.56% · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          105.721,
+          106.317
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "24.35",
+        "change": "-4.13% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          25.4,
+          24.35
+        ]
+      },
+      {
+        "label": "WTI 1월물",
+        "value": "$78.19",
+        "change": "+2.77% · 07:21 CT",
+        "tone": "warning",
+        "series": [
+          76.08,
+          78.19
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "데이터 없음",
+        "change": "장전 공식 NYSE·Nasdaq 상승/하락 종목 집계 미확인",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "소매판매",
+        "title": "헤드라인은 보합이지만 자동차·휘발유 제외 소비는 늘었다",
+        "detail": "사실: Census의 11월 소매·음식서비스 매출은 $748.7B로 전월 대비 사실상 보합, 전년 대비 +6.2%였고 10월 증가는 +0.2%에서 +0.3%로 상향 수정됐다. 자동차·부품 및 주유소 제외 매출은 계절조정 기준 10월 $542.708B에서 11월 $546.378B로 늘었다.[2] 해석: 소비 붕괴 신호는 아니지만 헤드라인 정체 때문에 성장 낙관도 과장할 수 없다.",
+        "impact": "2Y↑ · 10Y↑ · DXY↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 2,
+        "label": "반도체 반등",
+        "title": "Nasdaq보다 SOXX가 훨씬 강하고 Jabil 실적이 AI 인프라 심리를 보강했다",
+        "detail": "사실: 07:31 CT SOXX는 +4.42%, QQQ는 +1.42%였고 NVDA +2.03%, MU +4.68%, INTC +4.54%였다.[7] Jabil은 FY2027 1분기 매출 $12.5B를 발표하고 연간 전망을 상향했으며 주가는 장전 +18.71%였다.[7][8] 해석: 어제의 AI 매도에 대한 단순 지수 반등보다 하드웨어·인프라 쪽 자금 복귀가 더 선명하다.",
+        "impact": "SOXX↑↑ · JBL↑↑ · NQ↑",
+        "tone": "positive"
+      },
+      {
+        "rank": 3,
+        "label": "반등의 질",
+        "title": "VIX 하락은 맞지만 금리·달러·유가 동반 상승은 강한 브레이크다",
+        "detail": "사실: 07:31 CT VIX는 24.35(-4.13%)였지만 10년물은 4.873%(+3.4bp), 달러지수는 106.317(+0.56%)였고 WTI는 07:21 CT $78.19(+2.77%)였다.[6] IWM은 +0.37%로 QQQ·SOXX보다 뒤처졌다.[7] 해석: 위험선호가 시장 전체로 확산됐다고 보기 어렵고, 08:15 CT 산업생산과 08:45 CT PMI 뒤 금리 재상승 여부를 먼저 봐야 한다.",
+        "impact": "VIX↓ · 10Y↑ · DXY↑ · WTI↑",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "미국 11월 소매판매",
+        "detail": "$748.7B, 전월 대비 사실상 보합, 전년 대비 +6.2%; 10월은 +0.3%로 상향 수정됐다.[2]",
+        "importance": "high"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "Jabil FY2027 1분기 컨퍼런스콜",
+        "detail": "매출 $12.5B와 연간 전망 상향을 발표했고 장전 주가는 +18.71%였다.[7][8]",
+        "importance": "high"
+      },
+      {
+        "time": "08:00 CT",
+        "title": "Fed Bowman 연설",
+        "detail": "연준 공식 일정의 Vice Chair for Supervision Michelle Bowman 연설이다.[3]",
+        "importance": "high"
+      },
+      {
+        "time": "08:15 CT",
+        "title": "미국 11월 산업생산·설비가동률",
+        "detail": "연준 G.17 발표 뒤 2년물·10년물과 경기민감주 반응을 확인한다.[4]",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $636·SOXX $135 동시 돌파와 IWM 확산 여부를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "08:45 CT",
+        "title": "S&P Global 12월 예비 PMI",
+        "detail": "제조업·서비스업·종합 PMI와 투입가격 신호를 확인한다.[5]",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT 이후",
+        "title": "Lennar 실적 예정",
+        "detail": "주택 수요·인센티브·마진 가이던스가 고금리 환경을 버티는지 확인한다.",
+        "importance": "medium"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+4.42% 장전",
+        "tone": "positive",
+        "driver": "MU +4.68%, INTC +4.54%, NVDA +2.03%로 광범위한 반등[7]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+2.05% 장전",
+        "tone": "positive",
+        "driver": "Nasdaq 100 선물 +1.28%와 반도체 강세가 견인[6][7]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.78% 장전",
+        "tone": "positive",
+        "driver": "WTI +2.77%; 재고 감소와 중동 공급차질 위험이 유가를 지지[6][9]"
+      },
+      {
+        "name": "소형주 (IWM)",
+        "move": "+0.37% 장전",
+        "tone": "neutral",
+        "driver": "대형 기술·반도체보다 약해 시장 확산은 아직 미확인[7]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+0.17% 장전",
+        "tone": "neutral",
+        "driver": "거래가 드문 장전 호가로 신뢰도 제한, META는 +1.77%[7]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.02% 장전",
+        "tone": "neutral",
+        "driver": "장기금리 상승에도 금융 반응은 사실상 보합[7]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "stance": "constructive",
+        "thesis": "07:31 CT $134.07(+4.42%)로 QQQ보다 강했다.[7]",
+        "trigger": "$135.00 돌파 후 유지와 QQQ $636.00 상회가 동시에 확인",
+        "invalidation": "$128.40 이탈 시 반도체 반등 지속 가설 무효"
+      },
+      {
+        "ticker": "JBL",
+        "name": "Jabil",
+        "stance": "constructive",
+        "thesis": "FY2027 1분기 매출 $12.5B와 연간 전망 상향 뒤 07:30 CT $282.00(+18.71%)였다.[7][8]",
+        "trigger": "$285 상향 돌파와 SOXX $135 상회가 동시에 확인",
+        "invalidation": "$270 이탈 시 실적 갭 지속 가설 약화, $260 이탈 시 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "07:31 CT $121.65(+2.03%)로 반등했지만 SOXX 상승률에는 못 미쳤다.[7]",
+        "trigger": "$122 돌파와 SOXX $135 상회가 동시에 확인",
+        "invalidation": "전일 종가 $119.22 이탈 시 AI 반등 가설 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "constructive",
+        "thesis": "07:31 CT $778.02(+4.68%)로 반도체 반등을 주도했다.[7]",
+        "trigger": "$780 돌파 후 유지와 SOXX $135 상회가 동시에 확인",
+        "invalidation": "$760 이탈 시 상대강도 약화, 전일 종가 $743.26 이탈 시 무효"
+      },
+      {
+        "ticker": "CAT",
+        "name": "Caterpillar",
+        "stance": "watch",
+        "thesis": "Barclays 상향 보도 속 07:30 CT $548.50(+3.78%)였다.[1][7]",
+        "trigger": "$550 돌파와 IWM +1% 이상 확산이 동시에 확인",
+        "invalidation": "$540 이탈 시 경기민감주 상대강도 가설 약화"
+      }
+    ],
+    "risks": [
+      "2년물 4.698%, 10년물 4.873%, 달러지수 106.317이 모두 상승했다.[6] 반도체 급반등과 할인율 상승이 오래 공존한다고 가정하면 안 된다.",
+      "WTI는 $78.19(+2.77%)로 급등했다.[6] 재고 감소·공급차질 위험이 추가 상승으로 번지면 인플레이션과 소비 여력을 동시에 압박할 수 있다.[9]",
+      "장전 공식 시장 폭은 데이터 없음이고 IWM +0.37%, XLF +0.02%였다.[7] SOXX +4.42%를 시장 전체 위험선호로 확대해석하지 않는다."
+    ],
+    "bottomLine": "소매판매 보합은 소비 붕괴가 아니고 SOXX +4.42%는 진짜 강하다. 다만 QQQ $636·SOXX $135 동시 돌파, IWM 확산, 10년물 4.88% 미돌파 중 최소 두 가지가 확인되기 전에는 개장 갭을 추격하지 않는다.",
+    "sources": [
+      {
+        "label": "[1] U.S. premarket report",
+        "publisher": "Reuters / StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/US+stock+futures+rise+as+AI+trade+recovers%3B+data+on+tap/27481345.html"
+      },
+      {
+        "label": "[2] November 2026 advance retail sales",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+      },
+      {
+        "label": "[3] December 16 Fed schedule",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+      },
+      {
+        "label": "[4] Industrial production release",
+        "publisher": "Federal Reserve Board",
+        "url": "https://www.federalreserve.gov/releases/g17/"
+      },
+      {
+        "label": "[5] Flash U.S. PMI",
+        "publisher": "S&P Global Market Intelligence",
+        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/us-pmi"
+      },
+      {
+        "label": "[6] Futures, rates, dollar, VIX and WTI quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y%7C@CL.1%7C@SP.1%7C@ND.1%7C@DJ.1&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[7] Premarket ETF and stock quotes",
+        "publisher": "CNBC",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=SPY%7CQQQ%7CIWM%7CSOXX%7CXLK%7CXLC%7CXLF%7CXLE%7CNVDA%7CMU%7CINTC%7CMETA%7CMSFT%7CCAT%7CJBL%7CLEN&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[8] Jabil fiscal Q1 2027 results",
+        "publisher": "Jabil Investor Relations",
+        "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+      },
+      {
+        "label": "[9] Oil rebounds on inventory draw and supply risks",
+        "publisher": "Reuters / CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-close",
     "date": "2026.12.15 TUE",
     "type": "close",
