@@ -1,5 +1,374 @@
 [
   {
+    "id": "2026-12-17-premarket",
+    "date": "2026.12.17 THU",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-17T07:35:01-06:00",
+    "readMinutes": 7,
+    "title": "AI 반등은 이틀째지만 10년물 4.95%·WTI 3%대 급등이 추격을 막는다",
+    "dek": "사실: 07:21–07:33 CT S&P 500·Nasdaq 100 선물은 +1.23%·+1.80%, SPY·QQQ는 장전 +2.22%·+3.57%였고 SOXX는 +9.50%였다.[4][5] 동시에 2년물·10년물은 4.766%·4.949%, WTI는 $81.05(+3.46%)로 올랐고 11월 주택착공은 연율 119.1만 채로 전월 대비 7.1% 감소했다.[2][4] 해석: 반도체 주도 위험선호는 강하지만 할인율·유가·주택 둔화가 모두 역풍이라 개장 갭 추격보다 폭과 금리 안정 확인이 우선이다.",
+    "stance": "반도체 강세 · 금리 안정 전 갭 추격 금지",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "QQQ $640–$650, SOXX $136.84–$141 범위에서 상승분을 소화하고 10년물이 4.95% 부근에 머무는 변동성 큰 강세"
+      },
+      {
+        "label": "상방",
+        "probability": 30,
+        "tone": "positive",
+        "condition": "QQQ $650과 SOXX $141을 함께 돌파하고 IWM·RSP가 +1% 이상을 유지하며 10년물이 4.95% 아래로 복귀"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "QQQ $640 또는 SOXX $136.84 이탈과 함께 VIX 23.77 회복, 10년물 5.00% 상향 돌파 중 두 가지 이상 발생"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,119.50",
+        "change": "+1.23% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          7032.75,
+          7119.5
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "26,996.75",
+        "change": "+1.80% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          26520.25,
+          26996.75
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "48,631",
+        "change": "+0.65% · 07:21 CT",
+        "tone": "positive",
+        "series": [
+          48319,
+          48631
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$703.84",
+        "change": "+2.22% · 07:33 CT",
+        "tone": "positive",
+        "series": [
+          688.57,
+          703.84
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$648.89",
+        "change": "+3.57% · 07:33 CT",
+        "tone": "positive",
+        "series": [
+          626.53,
+          648.89
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$260.17",
+        "change": "+1.40% · 07:32 CT",
+        "tone": "positive",
+        "series": [
+          256.57,
+          260.17
+        ]
+      },
+      {
+        "label": "SOXX 장전",
+        "value": "$140.60",
+        "change": "+9.50% · 07:33 CT",
+        "tone": "positive",
+        "series": [
+          128.4,
+          140.6
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.766%",
+        "change": "+5.3bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.713,
+          4.766
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.949%",
+        "change": "+5.4bp · 07:31 CT",
+        "tone": "warning",
+        "series": [
+          4.895,
+          4.949
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.179",
+        "change": "-0.41% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          106.618,
+          106.179
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "22.14",
+        "change": "-6.86% · 07:31 CT",
+        "tone": "positive",
+        "series": [
+          23.77,
+          22.14
+        ]
+      },
+      {
+        "label": "WTI 근월물",
+        "value": "$81.05",
+        "change": "+3.46% · 07:21 CT",
+        "tone": "warning",
+        "series": [
+          78.34,
+          81.05
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "공식 데이터 없음",
+        "change": "장전 프록시: RSP +1.35% · IWM +1.40%",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "AI·반도체",
+        "title": "이틀째 반등은 선물보다 반도체에서 훨씬 강하다",
+        "detail": "사실: 07:33 CT SOXX는 +9.50%, QQQ는 +3.57%, NVDA는 +8.08%, MU는 +8.57%였다.[5] Reuters는 칩 랠리의 이틀째 연장과 장 마감 후 Micron 실적을 핵심 촉매로 지목했다.[1][6] 해석: 단순 숏커버를 넘어선 상대강도지만, 오늘 MU 가이던스가 이 반등의 지속 여부를 바로 검증한다.",
+        "impact": "SOXX↑↑ · NVDA↑ · MU↑",
+        "tone": "positive"
+      },
+      {
+        "rank": 2,
+        "label": "금리·유가",
+        "title": "주식 급등과 동시에 할인율과 원가 압력이 더 세졌다",
+        "detail": "사실: 07:31 CT 2년물은 4.766%(+5.3bp), 10년물은 4.949%(+5.4bp), WTI는 07:21 CT $81.05(+3.46%)였다.[4] 달러지수는 106.179(-0.41%), VIX는 22.14(-6.86%)로 위험선호를 지지했다.[4] 해석: 달러·변동성 하락은 호재지만 10년물 5%와 유가 급등은 고밸류 기술주의 반등 수명을 제한한다.",
+        "impact": "VIX↓ · DXY↓ / 2Y↑ · 10Y↑ · WTI↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "주택·폭",
+        "title": "주택은 예상보다 약하고 상승 폭은 대형 기술주에 치우쳤다",
+        "detail": "사실: 11월 주택착공과 허가는 각각 연율 119.1만 채로 전월 대비 7.1%, 8.2% 감소했고, 단독주택 착공은 6.5% 줄었다.[2] 장전 RSP +1.35%와 IWM +1.40%는 상승 확산을 시사하지만 QQQ +3.57%, SOXX +9.50%에는 크게 못 미쳤다.[5] 해석: 경기 전반의 재가속보다 AI·반도체 선택적 베타가 우세하다.",
+        "impact": "주택↓ · 성장주↑↑ · 폭은 부분 확산",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:00 CT",
+        "title": "Bank of England 결정",
+        "detail": "정책금리를 4.00%로 유지했고 표결은 5대4였다.[10]",
+        "importance": "high"
+      },
+      {
+        "time": "07:15 CT",
+        "title": "ECB 결정",
+        "detail": "예금금리를 2.75%로 25bp 인상했으며 07:45 CT 기자회견이 이어진다.[11]",
+        "importance": "high"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "미국 주택착공·허가 및 물가·고용 지표",
+        "detail": "주택착공·허가는 각각 연율 119.1만 채였다.[2] BLS 수입·수출물가와 주간 신규실업수당 청구의 실제치는 브리핑 마감 시 데이터 없음.[3]",
+        "importance": "high"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "QQQ $650·SOXX $141 돌파, IWM·RSP +1% 유지, 10년물 4.95% 하회 중 최소 두 가지를 확인한다.",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT 이후",
+        "title": "Micron FY2027 1분기 실적",
+        "detail": "실적 발표 뒤 15:30 CT 컨퍼런스콜이 예정돼 있다.[6]",
+        "importance": "high"
+      },
+      {
+        "time": "15:15 CT 이후",
+        "title": "Nike FY2027 2분기 실적",
+        "detail": "정규장 종료 후 약 15:15 CT 발표, 16:00 CT 컨퍼런스콜 예정이다.[7]",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "+9.50% 장전",
+        "tone": "positive",
+        "driver": "MU +8.57%, NVDA +8.08%, AVGO +4.65%로 이틀째 AI 반등[5]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "+5.31% 장전",
+        "tone": "positive",
+        "driver": "Nasdaq 100 선물 +1.80%와 반도체 초강세[4][5]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+1.76% 장전",
+        "tone": "positive",
+        "driver": "WTI $81.05, +3.46% 급등[4][5]"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+1.39% 장전",
+        "tone": "positive",
+        "driver": "지수 상승 확산과 경기민감 베타[5]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+1.11% 장전",
+        "tone": "positive",
+        "driver": "장단기 금리 동반 상승[4][5]"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "-1.01% 장전",
+        "tone": "negative",
+        "driver": "위험선호 회복 속 방어주 상대약세[5]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "stance": "constructive",
+        "thesis": "07:33 CT $140.60(+9.50%)로 시장의 압도적 리더였다.[5]",
+        "trigger": "$141 돌파 후 유지와 QQQ $650 상회가 동시에 확인",
+        "invalidation": "전일 종가 $136.84 이탈 시 갭 지속 가설 약화, $134 이탈 시 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "watch",
+        "thesis": "장 마감 후 실적을 앞두고 07:33 CT $806.99(+8.57%)였다.[5][6]",
+        "trigger": "$810 돌파 유지와 SOXX $141 상회; 실적 후에는 데이터센터 매출·마진 가이던스 상향 확인",
+        "invalidation": "$800 이탈 시 장전 모멘텀 약화, 전일 종가 $801.79 이탈 후 회복 실패 시 추격 금지"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "constructive",
+        "thesis": "07:33 CT $128.85(+8.08%)로 반도체 반등을 주도했다.[5]",
+        "trigger": "$130 돌파와 SOXX $141 상회가 동시에 확인",
+        "invalidation": "$125 이탈 시 상대강도 약화, 전일 종가 $123.28 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "KMX",
+        "name": "CarMax",
+        "stance": "constructive",
+        "thesis": "3분기 매출은 $6.7B(+15.3%), 조정 EPS는 $0.76이었고 장전 $53.40(+11.13%)였다.[5][9]",
+        "trigger": "$54 돌파 후 유지와 IWM +1% 이상 유지",
+        "invalidation": "$51.50 이탈 시 실적 갭 지속 가설 약화, $50 이탈 시 무효"
+      },
+      {
+        "ticker": "LEN",
+        "name": "Lennar",
+        "stance": "caution",
+        "thesis": "실적·가이던스 실망과 약한 주택착공 뒤 07:33 CT $64.88(-9.21%)였다.[1][2][5]",
+        "trigger": "$66 회복과 10년물 4.90% 하회 전까지 관찰만",
+        "invalidation": "$64 이탈 시 추가 하락 위험 확대; 역추세 매수 금지"
+      }
+    ],
+    "risks": [
+      "10년물 4.949%와 2년물 4.766%는 각각 5bp 이상 올랐다.[4] 10년물 5.00% 돌파는 반도체 급등의 할인율 부담을 즉시 키운다.",
+      "WTI는 $81.05(+3.46%)였다.[4] 유가 급등이 이어지면 인플레이션 기대와 소비 여력을 동시에 압박한다.",
+      "장전 공식 상승·하락 종목 수는 데이터 없음이고 SOXX +9.50%가 RSP +1.35%를 크게 앞섰다.[5] 소수 대형 기술주의 급등을 전시장 강세로 오판하지 않는다."
+    ],
+    "bottomLine": "SOXX +9.50%는 강력하지만 10년물 4.95%와 WTI +3.46%가 동시에 경고한다. QQQ $650·SOXX $141 동시 돌파, IWM·RSP +1% 유지, 10년물 4.95% 하회 중 최소 두 가지가 확인되기 전에는 개장 갭을 추격하지 않는다.",
+    "sources": [
+      {
+        "label": "[1] U.S. premarket report",
+        "publisher": "Reuters / StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/Wall+St+futures+rise+as+chips+extend+rally%3B+Micron+results+awaited/27486829.html"
+      },
+      {
+        "label": "[2] November 2026 new residential construction",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/construction/nrc/current/index.html"
+      },
+      {
+        "label": "[3] December 2026 release schedule",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      },
+      {
+        "label": "[4] Futures, rates, dollar, VIX and WTI quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y%7C@CL.1%7C@SP.1%7C@ND.1%7C@DJ.1&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[5] Premarket ETF and stock quotes",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d&includePrePost=true"
+      },
+      {
+        "label": "[6] Micron fiscal Q1 2027 call",
+        "publisher": "Micron Investor Relations",
+        "url": "https://investors.micron.com/news-releases/news-release-details/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "label": "[7] Nike fiscal Q2 2027 call",
+        "publisher": "Nike Investor Relations",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "label": "[8] Accenture fiscal Q1 2027 results",
+        "publisher": "Accenture Newsroom",
+        "url": "https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results"
+      },
+      {
+        "label": "[9] CarMax fiscal Q3 2027 results",
+        "publisher": "CarMax",
+        "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx"
+      },
+      {
+        "label": "[10] December 2026 policy decision",
+        "publisher": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      },
+      {
+        "label": "[11] Key ECB interest rates",
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-close",
     "date": "2026.12.16 WED",
     "type": "close",
