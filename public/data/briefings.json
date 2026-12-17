@@ -1,5 +1,355 @@
 [
   {
+    "id": "2026-12-17-close",
+    "date": "2026.12.17 THU",
+    "type": "close",
+    "edition": "CLOSING TAPE / NASDAQ",
+    "status": "live",
+    "updatedAt": "2026-12-17T16:18:49-06:00",
+    "readMinutes": 8,
+    "title": "반도체가 이틀 연속 시장을 폭발시켰지만 10년물 5%와 Micron 시간외 매도가 브레이크를 걸었다",
+    "dek": "사실: S&P 500은 7,196.60(+3.19%), Nasdaq 100은 27,406.30(+4.39%), SOXX는 $148.78(+8.73%)에 마감했고 VIX는 20.38(-14.26%)로 내려갔다.[1][5] 반면 10년물은 4.989%(+9.4bp), WTI는 $81.17(+3.61%)로 올랐으며, 장 마감 뒤 MU는 호실적에도 16:16 CT 기준 -5.06%였다.[4][5] 해석: 광범위한 위험선호 회복은 확인됐지만 할인율과 실적 눈높이가 이미 높아 다음 거래일 갭 추격보다 SOXX의 종가 방어가 우선이다.",
+    "stance": "반도체 초강세 · 10년물 5%와 MU 시간외 반응 확인",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 45,
+        "tone": "neutral",
+        "condition": "QQQ $650.19–$667.68, SOXX $141.65–$149.05 범위에서 상승분을 소화하고 10년물이 5.00% 부근에 머무는 변동성 큰 강세"
+      },
+      {
+        "label": "상방",
+        "probability": 30,
+        "tone": "positive",
+        "condition": "QQQ $667.68과 SOXX $149.05를 함께 돌파·유지하고 10년물이 4.95% 아래로 복귀하며 MU가 정규장 종가 $859.81을 회복"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "SOXX $141.65 또는 QQQ $650.19 이탈과 10년물 5.00% 상향 돌파가 겹치고 MU가 시간외 저점권 반응을 이어감"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500",
+        "value": "7,196.60",
+        "change": "+3.19%",
+        "tone": "positive",
+        "series": [
+          6974.08,
+          7196.6
+        ]
+      },
+      {
+        "label": "Nasdaq 100",
+        "value": "27,406.30",
+        "change": "+4.39%",
+        "tone": "positive",
+        "series": [
+          26252.68,
+          27406.3
+        ]
+      },
+      {
+        "label": "SOXX",
+        "value": "$148.78",
+        "change": "+8.73%",
+        "tone": "positive",
+        "series": [
+          136.84,
+          148.78
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.817%",
+        "change": "+10.4bp · 16:05 CT",
+        "tone": "warning",
+        "series": [
+          4.713,
+          4.817
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.989%",
+        "change": "+9.4bp · 16:04 CT",
+        "tone": "warning",
+        "series": [
+          4.895,
+          4.989
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.058",
+        "change": "-0.53% · 16:16 CT",
+        "tone": "positive",
+        "series": [
+          106.618,
+          106.058
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "20.38",
+        "change": "-14.26%",
+        "tone": "positive",
+        "series": [
+          23.77,
+          20.38
+        ]
+      },
+      {
+        "label": "WTI 근월물",
+        "value": "$81.17",
+        "change": "+3.61% · 15:59 CT",
+        "tone": "warning",
+        "series": [
+          78.34,
+          81.17
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "NYSE 3.20:1 · Nasdaq 3.09:1",
+        "change": "상승:하락 종목 · Nasdaq 신고가 76, 신저가 160",
+        "tone": "positive",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "무슨 일이 있었나",
+        "title": "지수·반도체·시장 폭이 함께 폭발한 전면적 위험선호였다",
+        "detail": "사실: S&P 500 +3.19%, Nasdaq 100 +4.39%, SOXX +8.73%, VIX -14.26%로 마감했다.[5] NYSE와 Nasdaq 상승·하락 종목 비율도 각각 3.20대1, 3.09대1로 개선됐고 11개 S&P 섹터가 모두 올랐다.[1] 해석: 전일과 달리 대형 기술주만의 반등이 아니라 폭까지 동반한 강한 리스크온이었다.",
+        "impact": "SOXX↑↑ · NDX↑↑ · 폭↑ · VIX↓",
+        "tone": "positive"
+      },
+      {
+        "rank": 2,
+        "label": "왜 움직였나",
+        "title": "과매도 AI·반도체에 매수가 집중됐지만 금리와 유가는 더 뛰었다",
+        "detail": "사실: NVDA +11.75%, AMD +11.60%, AVGO +7.87%, MU +7.24%로 반도체가 주도했고 Reuters는 최근 두 달 급락한 기술주에 저가매수가 유입됐다고 전했다.[1][5] 동시에 2년물은 4.817%(+10.4bp), 10년물은 4.989%(+9.4bp), WTI는 $81.17(+3.61%)였다.[5] 해석: 오늘 상승은 할인율 하락이 아니라 포지셔닝과 AI 베타 회복이 만든 랠리라 금리 5% 위에서는 내구성이 약해진다.",
+        "impact": "NVDA·AMD↑↑ / 2Y·10Y·WTI↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "다음 거래일 무엇을 볼까",
+        "title": "Micron의 시간외 매도가 SOXX 랠리의 첫 실전 스트레스 테스트다",
+        "detail": "사실: Micron은 FY2027 1분기 매출 $63.61B, 비GAAP EPS $39.93, 다음 분기 매출 가이던스 $68.0B±$1.5B를 발표했지만 16:16 CT 주가는 $816.30(-5.06%)였다.[4][5] Nike도 매출 $11.0B(-11%)와 EPS $0.37을 발표했고 시간외 -2.21%였다.[5][6] 해석: 좋은 숫자조차 매도되는 높은 기대치가 드러났으므로 SOXX $149.05 재돌파와 MU $859.81 회복 전까지 반도체 추격은 불리하다.",
+        "impact": "MU 시간외↓ · SOXX $149.05 · 10Y 5.00%",
+        "tone": "warning"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "주간 신규실업수당·수입물가",
+        "detail": "신규실업수당은 18.1만 건으로 57년여 최저 수준이었고, 11월 수입물가는 전월 대비 +0.8%, 전년 대비 +9.7%였다.[3][8]",
+        "importance": "high"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "필라델피아 연은 제조업",
+        "detail": "12월 일반활동지수는 11월 6.3에서 2.3으로 둔화했고 신규주문지수는 21.5로 뛰었다.[10]",
+        "importance": "medium"
+      },
+      {
+        "time": "08:30–15:00 CT",
+        "title": "AI·반도체 주도 전면 랠리",
+        "detail": "SOXX +8.73%, XLK +5.71%, XLC +2.13%였고 S&P 500 11개 섹터가 모두 상승했다.[1][5]",
+        "importance": "high"
+      },
+      {
+        "time": "15:00 CT",
+        "title": "지수 급등 마감·폭 확산",
+        "detail": "S&P 500 +3.19%, Nasdaq 100 +4.39%; NYSE와 Nasdaq 상승·하락 비율은 3대1을 넘었다.[1][5]",
+        "importance": "high"
+      },
+      {
+        "time": "15:01 CT 이후",
+        "title": "Micron FY2027 1분기 실적",
+        "detail": "기록적 매출과 다음 분기 성장 가이던스에도 16:16 CT 시간외 -5.06%로 반응했다.[4][5]",
+        "importance": "high"
+      },
+      {
+        "time": "15:15 CT 이후",
+        "title": "Nike FY2027 2분기 실적",
+        "detail": "매출은 $11.0B로 11% 감소했고 FY2027 고한 자릿수 매출 감소 전망을 재확인했다.[6]",
+        "importance": "medium"
+      },
+      {
+        "time": "다음 장 08:30 CT",
+        "title": "현물장 개장 확인",
+        "detail": "SOXX $149.05·QQQ $667.68 재돌파, 10년물 5.00% 하회, MU $859.81 회복 중 최소 두 가지를 확인한다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "기술 (XLK)",
+        "move": "+5.71%",
+        "tone": "positive",
+        "driver": "NVDA +11.75%, AMD +11.60%, AVGO +7.87%의 반도체 급등[5]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+2.62%",
+        "tone": "positive",
+        "driver": "WTI $81.17(+3.61%) 상승[5]"
+      },
+      {
+        "name": "산업재 (XLI)",
+        "move": "+2.20%",
+        "tone": "positive",
+        "driver": "광범위한 위험선호와 경기민감주 매수[5]"
+      },
+      {
+        "name": "커뮤니케이션 (XLC)",
+        "move": "+2.13%",
+        "tone": "positive",
+        "driver": "대형 성장주 위험선호 확산[5]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+2.03%",
+        "tone": "positive",
+        "driver": "장단기 금리 급등과 경기 우려 완화[5]"
+      },
+      {
+        "name": "유틸리티 (XLU)",
+        "move": "+1.81%",
+        "tone": "positive",
+        "driver": "금리 급등에도 전 섹터 상승 흐름에 동행[5]"
+      },
+      {
+        "name": "경기소비재 (XLY)",
+        "move": "+1.79%",
+        "tone": "positive",
+        "driver": "위험선호 회복에 동행했지만 기술 대비 열위[5]"
+      },
+      {
+        "name": "소재 (XLB)",
+        "move": "+1.11%",
+        "tone": "positive",
+        "driver": "달러 하락과 경기민감 베타[5]"
+      },
+      {
+        "name": "부동산 (XLRE)",
+        "move": "+1.03%",
+        "tone": "positive",
+        "driver": "10년물 5% 근접에도 플러스 마감[5]"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+0.83%",
+        "tone": "neutral",
+        "driver": "전면 상승에 동행했지만 상대 열위[5]"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+0.34%",
+        "tone": "neutral",
+        "driver": "11개 섹터 중 최약세로 위험선호 장에서 소외[5]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "stance": "constructive",
+        "thesis": "$148.78(+8.73%)로 장중 고점 $149.05 바로 아래 마감했지만 시간외 $145.98(-1.88%)로 밀렸다.[5]",
+        "trigger": "$149.05 돌파 후 유지와 10년물 4.95% 하회가 동시에 확인",
+        "invalidation": "$141.65 이탈 시 이틀 랠리 지속 가설 약화, 전일 종가 $136.84 이탈 시 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "caution",
+        "thesis": "정규장 $859.81(+7.24%) 뒤 기록적 실적에도 16:16 CT 시간외 $816.30(-5.06%)로 반락했다.[4][5]",
+        "trigger": "$859.81 회복·유지와 SOXX $149.05 재돌파가 동시에 확인",
+        "invalidation": "정규장 저가 $811.67 이탈 시 실적 후 매도 확대, 전일 종가 $801.79 이탈 시 이틀 반등 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "constructive",
+        "thesis": "$137.77(+11.75%)로 반도체 랠리를 주도했고 장중 고점은 $138.46이었다.[5]",
+        "trigger": "$138.46 돌파 후 유지와 SOXX $149.05 상회",
+        "invalidation": "시가권 $130.35 이탈 시 모멘텀 약화, 전일 종가 $123.28 이탈 시 무효"
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "stance": "constructive",
+        "thesis": "$507.18(+11.60%)로 마감해 NVDA와 함께 대형 반도체 강세를 확인했다.[5]",
+        "trigger": "$509.38 돌파 후 유지와 Nasdaq 시장 폭 2대1 이상",
+        "invalidation": "장중 저가 $471.92 이탈 시 가속 랠리 가설 무효"
+      },
+      {
+        "ticker": "NKE",
+        "name": "NIKE",
+        "stance": "caution",
+        "thesis": "정규장 $34.01(+1.25%) 뒤 매출 -11% 실적 발표 후 16:15 CT 시간외 $33.26(-2.21%)였다.[5][6]",
+        "trigger": "$34.12 회복과 실적 콜에서 FY2027 가이던스 유지 확인",
+        "invalidation": "정규장 저가 $33.47 이탈 지속 시 실적 반응 약화, $31.97 이탈 시 하락 추세 재개"
+      }
+    ],
+    "risks": [
+      "10년물은 4.989%(+9.4bp), 2년물은 4.817%(+10.4bp)였다.[5] 10년물 5.00% 돌파는 고밸류 반도체의 이틀 급등을 빠르게 압박할 수 있다.",
+      "WTI는 $81.17(+3.61%), 11월 수입물가는 전월 대비 +0.8%·전년 대비 +9.7%였다.[3][5] 유가와 수입물가가 함께 오르면 연준의 추가 긴축 우려가 강화된다.",
+      "Micron은 가이던스가 시장 예상보다 높았는데도 시간외 약 5% 하락했다.[5][9] 실적 기대치가 이미 과도해 좋은 뉴스가 차익실현 촉매로 바뀌는 구간이다."
+    ],
+    "bottomLine": "폭까지 동반한 진짜 랠리였지만 10년물 5%와 MU 시간외 -5.06%가 다음 장의 함정이다. SOXX $149.05 재돌파, 10년물 4.95% 하회, MU $859.81 회복 중 최소 두 가지가 확인되기 전에는 반도체 갭을 추격하지 않는다.",
+    "sources": [
+      {
+        "label": "[1] U.S. market close and breadth",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+      },
+      {
+        "label": "[3] November 2026 import and export prices",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/ximpim.toc.htm"
+      },
+      {
+        "label": "[4] Micron fiscal Q1 2027 results",
+        "publisher": "Micron Investor Relations",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "label": "[5] Index, rates, ETF and stock close quotes",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.NDX%7C.VIX%7C.DXY%7CUS2Y%7CUS10Y%7C@CL.1%7CSPY%7CQQQ%7CIWM%7CRSP%7CSOXX%7CXLK%7CXLC%7CXLF%7CXLE%7CXLY%7CXLP%7CXLV%7CXLI%7CXLB%7CXLU%7CXLRE%7CNVDA%7CMU%7CAMD%7CAVGO%7CQCOM%7CKMX%7CLEN%7CNKE&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json"
+      },
+      {
+        "label": "[6] Nike fiscal Q2 2027 results",
+        "publisher": "Nike Investor Relations",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      {
+        "label": "[8] Weekly jobless claims",
+        "publisher": "Reuters / U.S. News",
+        "url": "https://www.usnews.com/news/economy/articles/2026-12-17/us-weekly-jobless-claims-lowest-in-more-than-57-years"
+      },
+      {
+        "label": "[9] Micron outlook and market reaction",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496"
+      },
+      {
+        "label": "[10] December 2026 Manufacturing Business Outlook Survey",
+        "publisher": "Federal Reserve Bank of Philadelphia",
+        "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/MBOS/2026/bos1226.pdf?sc_lang=en&hash=13DE514F61AAE2D194FBF199976BB5C6"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-premarket",
     "date": "2026.12.17 THU",
     "type": "premarket",
