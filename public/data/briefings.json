@@ -1,5 +1,363 @@
 [
   {
+    "id": "2026-12-18-premarket",
+    "date": "2026.12.18 FRI",
+    "type": "premarket",
+    "edition": "PRE-MARKET / US",
+    "status": "live",
+    "updatedAt": "2026-12-18T07:33:43-06:00",
+    "readMinutes": 7,
+    "title": "반도체 랠리는 MU 실적 후 되밀리고 10년물 5%가 다시 추격을 막는다",
+    "dek": "사실: 07:21–07:31 CT S&P 500·Nasdaq 100 선물은 -0.28%·-0.59%, SPY·QQQ는 장전 -0.63%·-0.64%, SOXX는 -2.22%였다.[1][2] MU는 장전 -6.19%였고 2년물·10년물은 4.804%·4.974%, VIX는 20.80, WTI는 $80.34였다.[2][3] 해석: 전일 폭발적 반도체 반등의 첫 후속 검증이 실패하고 있지만 지수와 동일가중·소형주의 낙폭은 제한적이라, 전면 리스크오프보다 반도체 차익실현으로 보는 편이 맞다.",
+    "stance": "반도체 차익실현 · 10년물 5% 아래 방어 확인",
+    "stanceTone": "warning",
+    "scenarios": [
+      {
+        "label": "기본",
+        "probability": 50,
+        "tone": "neutral",
+        "condition": "QQQ $650.19–$667.68, SOXX $141.65–$149.05 범위에서 전일 급등분을 소화하고 10년물이 5.00% 아래에 머무는 변동성 장세"
+      },
+      {
+        "label": "상방",
+        "probability": 25,
+        "tone": "positive",
+        "condition": "SOXX $149.05와 QQQ $667.68을 회복·유지하고 MU가 $859.81을 되찾으며 10년물이 4.95% 아래로 하락"
+      },
+      {
+        "label": "하방",
+        "probability": 25,
+        "tone": "negative",
+        "condition": "SOXX $141.65와 QQQ $650.19 중 하나가 이탈하고 10년물이 5.00%를 돌파하며 VIX가 22 위로 상승"
+      }
+    ],
+    "market": [
+      {
+        "label": "S&P 500 선물",
+        "value": "7,240.25",
+        "change": "-0.28% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          7260.75,
+          7240.25
+        ]
+      },
+      {
+        "label": "Nasdaq 100 선물",
+        "value": "27,505.00",
+        "change": "-0.59% · 07:21 CT",
+        "tone": "negative",
+        "series": [
+          27668,
+          27505
+        ]
+      },
+      {
+        "label": "Dow 선물",
+        "value": "49,343",
+        "change": "-0.05% · 07:21 CT",
+        "tone": "neutral",
+        "series": [
+          49366,
+          49343
+        ]
+      },
+      {
+        "label": "SPY 장전",
+        "value": "$714.60",
+        "change": "-0.63% · 07:30 CT",
+        "tone": "negative",
+        "series": [
+          719.14,
+          714.6
+        ]
+      },
+      {
+        "label": "QQQ 장전",
+        "value": "$663.14",
+        "change": "-0.64% · 07:30 CT",
+        "tone": "negative",
+        "series": [
+          667.39,
+          663.14
+        ]
+      },
+      {
+        "label": "IWM 장전",
+        "value": "$264.75",
+        "change": "-0.06% · 07:30 CT",
+        "tone": "neutral",
+        "series": [
+          264.92,
+          264.75
+        ]
+      },
+      {
+        "label": "SOXX 장전",
+        "value": "$145.48",
+        "change": "-2.22% · 07:31 CT",
+        "tone": "negative",
+        "series": [
+          148.78,
+          145.48
+        ]
+      },
+      {
+        "label": "US 2Y",
+        "value": "4.804%",
+        "change": "보합권 · 04:24 CT 보도",
+        "tone": "warning",
+        "series": [
+          4.817,
+          4.804
+        ]
+      },
+      {
+        "label": "US 10Y",
+        "value": "4.974%",
+        "change": "보합권 · 04:24 CT 보도",
+        "tone": "warning",
+        "series": [
+          4.989,
+          4.974
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.115",
+        "change": "+0.07% · 07:21 CT",
+        "tone": "warning",
+        "series": [
+          106.045,
+          106.115
+        ]
+      },
+      {
+        "label": "VIX",
+        "value": "20.80",
+        "change": "+2.06% · 07:16 CT",
+        "tone": "warning",
+        "series": [
+          20.38,
+          20.8
+        ]
+      },
+      {
+        "label": "WTI 근월물",
+        "value": "$80.34",
+        "change": "-0.70% · 07:21 CT",
+        "tone": "neutral",
+        "series": [
+          80.91,
+          80.34
+        ]
+      },
+      {
+        "label": "시장 폭",
+        "value": "공식 데이터 없음",
+        "change": "장전 프록시: RSP -0.05% · IWM -0.06%",
+        "tone": "neutral",
+        "series": []
+      }
+    ],
+    "keyPoints": [
+      {
+        "rank": 1,
+        "label": "반도체 후속 검증",
+        "title": "MU의 좋은 숫자보다 수요 경고가 먼저 가격에 반영됐다",
+        "detail": "사실: Micron은 FY2027 1분기 매출 $63.61B와 다음 분기 매출 가이던스 $68.0B±$1.5B를 발표했지만, 07:31 CT MU는 $806.60(-6.19%), SOXX는 -2.22%였다.[2][5] Reuters는 수출 규제, 중국 소비 수요 약화, 데이터센터 규제를 주가 약세의 핵심 배경으로 전했다.[10] 해석: 실적 절대치는 강하지만 기대치가 더 높았고, 전일 급등 뒤에는 좋은 뉴스도 매도 재료가 되는 구간이다.",
+        "impact": "MU↓↓ · SOXX↓ · NVDA↓",
+        "tone": "negative"
+      },
+      {
+        "rank": 2,
+        "label": "금리·변동성",
+        "title": "10년물 5% 문턱이 성장주 밸류에이션을 계속 압박한다",
+        "detail": "사실: 04:24 CT 보도 기준 10년물은 4.974%, 2년물은 4.804%로 보합권이었고, 07:16 CT VIX는 20.80(+2.06%)였다.[2][3] 미 재무부의 전일 종가는 2년 4.81%, 10년 4.99%였다.[4] 해석: 금리가 더 오르지 않았다는 점은 완충재지만 10년물 5% 바로 아래에서는 반도체 멀티플 재확장이 어렵다.",
+        "impact": "10Y 5.00% 경계 · VIX↑",
+        "tone": "warning"
+      },
+      {
+        "rank": 3,
+        "label": "폭·순환",
+        "title": "지수 약세보다 반도체 약세가 커 아직 전면 리스크오프는 아니다",
+        "detail": "사실: 07:30 CT SPY·QQQ는 각각 -0.63%·-0.64%였지만 IWM과 RSP는 -0.06%·-0.05%에 그쳤고 XLE·XLF는 각각 +0.55%·+0.11%였다.[2] 장전 공식 상승·하락 종목 수는 데이터 없음이다. 해석: 전일 AI 급등분의 차익실현과 비기술 순환이 동시에 나타나는 구조라, 개장 후 폭이 무너지기 전까지 지수 전체 숏도 성급하다.",
+        "impact": "SOXX↓ / RSP·IWM 보합 · XLE↑",
+        "tone": "neutral"
+      }
+    ],
+    "events": [
+      {
+        "time": "07:30 CT",
+        "title": "미국 3분기 국제수지·국제투자포지션",
+        "detail": "BEA 발표 시각은 08:30 ET이며 브리핑 마감 시 실제치는 데이터 없음.[8]",
+        "importance": "medium"
+      },
+      {
+        "time": "07:30 CT",
+        "title": "Darden 실적 콜",
+        "detail": "2분기 매출 $3.287B(+6.0%), 희석 EPS $2.21을 발표했고 FY2027 EPS 전망을 $11.20–$11.35로 제시했다.[7]",
+        "importance": "medium"
+      },
+      {
+        "time": "08:30 CT",
+        "title": "미국 현물장 개장",
+        "detail": "SOXX $149.05 회복, QQQ $667.68 회복, 10년물 4.95% 하회 중 최소 두 가지가 확인되는지 본다.",
+        "importance": "high"
+      },
+      {
+        "time": "09:00 CT",
+        "title": "Carnival FY2026 4분기 실적 콜",
+        "detail": "회사 공식 일정에 10:00 ET 컨퍼런스콜이 예정돼 있다.[9]",
+        "importance": "medium"
+      },
+      {
+        "time": "장중",
+        "title": "전일 반도체 급등분 후속 검증",
+        "detail": "MU $806.60 장전 저점권 방어와 SOXX $141.65 지지 여부가 지수 방향보다 중요하다.",
+        "importance": "high"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "반도체 (SOXX)",
+        "move": "-2.22% 장전",
+        "tone": "negative",
+        "driver": "MU -6.19%, NVDA -1.37%, AMD -1.54%로 실적 후 차익실현[2]"
+      },
+      {
+        "name": "기술 (XLK)",
+        "move": "-0.87% 장전",
+        "tone": "negative",
+        "driver": "Nasdaq 100 선물 -0.59%와 반도체 약세[1][2]"
+      },
+      {
+        "name": "에너지 (XLE)",
+        "move": "+0.55% 장전",
+        "tone": "positive",
+        "driver": "WTI -0.70%에도 전일 대비 상대강도 유지[2]"
+      },
+      {
+        "name": "금융 (XLF)",
+        "move": "+0.11% 장전",
+        "tone": "neutral",
+        "driver": "장단기 금리 고점권에서 지수 대비 방어[2][3]"
+      },
+      {
+        "name": "헬스케어 (XLV)",
+        "move": "+0.14% 장전",
+        "tone": "neutral",
+        "driver": "기술주 차익실현 속 방어적 순환[2]"
+      },
+      {
+        "name": "필수소비재 (XLP)",
+        "move": "+0.15% 장전",
+        "tone": "neutral",
+        "driver": "위험선호 둔화 속 소폭 상대강도[2]"
+      }
+    ],
+    "watchlist": [
+      {
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "stance": "caution",
+        "thesis": "07:31 CT $145.48(-2.22%)로 전일 +8.73% 급등분 일부를 반납했다.[2]",
+        "trigger": "$149.05 회복·유지와 QQQ $667.68 상회가 동시에 확인",
+        "invalidation": "$141.65 이탈 시 이틀 반등 지속 가설 약화, $136.84 이탈 시 무효"
+      },
+      {
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "stance": "caution",
+        "thesis": "기록적 분기와 성장 가이던스에도 07:31 CT $806.60(-6.19%)로 밀렸다.[2][5]",
+        "trigger": "$816 회복 후 $859.81 재돌파와 SOXX $149.05 상회가 확인",
+        "invalidation": "$801.79 이탈 지속 시 실적 후 매도 확대, $790 이탈 시 반등 가설 무효"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "stance": "watch",
+        "thesis": "전일 +11.75% 뒤 07:30 CT $135.88(-1.37%)로 조정 중이다.[2]",
+        "trigger": "$138.46 돌파·유지와 SOXX $149.05 회복",
+        "invalidation": "$130.35 이탈 시 전일 모멘텀 훼손, $123.28 이탈 시 무효"
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "stance": "watch",
+        "thesis": "전일 +11.60% 뒤 07:30 CT $499.37(-1.54%)였다.[2]",
+        "trigger": "$509.38 돌파 후 유지와 Nasdaq 시장 폭 개선",
+        "invalidation": "$471.92 이탈 시 가속 랠리 가설 무효"
+      },
+      {
+        "ticker": "NKE",
+        "name": "NIKE",
+        "stance": "caution",
+        "thesis": "FY2027 2분기 매출 $11.0B(-11%) 발표 뒤 07:30 CT $33.00(-2.97%)였다.[2][6]",
+        "trigger": "$34.01 회복·유지와 소비재 섹터 상대강도 확인",
+        "invalidation": "$31.97 이탈 시 실적 후 하락 추세 재개"
+      }
+    ],
+    "risks": [
+      "10년물은 4.974%로 5.00% 문턱 바로 아래였다.[3] 5.00% 돌파는 전일 급등한 고밸류 반도체의 차익실현을 가속할 수 있다.",
+      "MU는 강한 실적에도 장전 -6.19%였고 수출 규제·중국 수요·데이터센터 규제 위험을 경고했다.[2][10] MU가 $801.79 아래에 머물면 SOXX 전반의 실적 기대가 재조정될 수 있다.",
+      "장전 공식 상승·하락 종목 수는 데이터 없음이다. RSP·IWM의 보합권 방어가 개장 후 사라지면 현재의 '반도체만 조정' 해석은 무효다."
+    ],
+    "bottomLine": "전일 랠리의 약한 고리는 바로 드러났다. SOXX $149.05 회복, QQQ $667.68 회복, 10년물 4.95% 하회 중 최소 두 가지가 확인되기 전에는 반도체 갭다운을 저가매수하지 않는다.",
+    "sources": [
+      {
+        "label": "[1] U.S. premarket report",
+        "publisher": "Reuters / StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/US+stock+futures+dip+as+chip+rally+pauses%3B+Micron%2C+Nike+slide+after+results/27493053.html"
+      },
+      {
+        "label": "[2] Futures, ETF and stock premarket quotes",
+        "publisher": "Yahoo Finance",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d&includePrePost=true"
+      },
+      {
+        "label": "[3] December 18 Treasury market update",
+        "publisher": "CNBC / Tradeweb",
+        "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+      },
+      {
+        "label": "[4] December 17 official Treasury curve",
+        "publisher": "U.S. Department of the Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "[5] Micron fiscal Q1 2027 results",
+        "publisher": "Micron Investor Relations",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "label": "[6] Nike fiscal Q2 2027 results",
+        "publisher": "Nike Investor Relations",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"
+      },
+      {
+        "label": "[7] Darden fiscal Q2 2027 results",
+        "publisher": "Darden Investor Relations",
+        "url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-reports-fiscal-2027-second-quarter-results"
+      },
+      {
+        "label": "[8] BEA release schedule",
+        "publisher": "U.S. Bureau of Economic Analysis",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "label": "[9] Carnival fourth-quarter 2026 earnings event",
+        "publisher": "Carnival Corporation",
+        "url": "https://www.carnivalcorp.com/event/fourth-quarter-2026-earnings"
+      },
+      {
+        "label": "[10] Micron demand headwinds and premarket reaction",
+        "publisher": "Reuters / Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-close",
     "date": "2026.12.17 THU",
     "type": "close",
